@@ -11,5 +11,5 @@ Your men will often flee to join the rebellion, who knows what this says about y
 * Rebel Lord
 
 **Named Units**
-* Rhesus the Slayer (general)
+* [Rhesus the Slayer](https://github.com/Huw2k8/warsim/wiki/Rhesus-the-Slayer) (general)
 * Faradal the Kinslayer (ruler)
