@@ -4,10 +4,13 @@ The Bandit horde raid your lands each year and will often take more money that a
 
 **Units**
 Bandit
+
 Bandit Warlord
+
 
 **Special Units**
 Disgraced Hero
+
 Slayer
 
 **Named Units**
