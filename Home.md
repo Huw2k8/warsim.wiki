@@ -1,1 +1,1 @@
-Welcome to the warsim wiki!
+Welcome to the Warsim Wiki, home to a half-baked guide to an ever changing alpha indie kingdom management game... what a mouthful.
