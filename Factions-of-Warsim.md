@@ -18,7 +18,7 @@
 * The Five Goblin Clans
 * The Five Mercenary Groups
 * The Brawl Pit
-* The Holy Order of Roses
+* [The Holy Order of Roses](https://github.com/Huw2k8/warsim/wiki/The-Holy-Order-of-Roses)
 * The Black Market Guard
 * The Black Bank
 * The Kobold Kingdom
