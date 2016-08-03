@@ -18,3 +18,5 @@ There are numerous game modes for Warsim that can be accessed in the difficulty 
 * 15 - Debug Mode 15 - Plague Mode (easy difficulty normal game with the plague active from the first turn)
 * 16 - Debug Mode 16 - Mad Mode (super insane hard mode)
 * 17 - Fight Test Arena (this is a special tool that allows you to simulate battles)
+* 18 - Challenge Mode 1 - Double Lands for all enemies
+* 19 - Challenge Mode 2 - Triple Lands for all enemies
