@@ -9,3 +9,4 @@ There are numerous cheats that can be entered into the cheats menu
 * 1995    - unlocks all locations
 * 777     - 777 million gold added to your coffers
 * 331     - enter a number and skip that amount of turns time travelling
+* 616     - Sets demon hordes demons to 2000
