@@ -26,4 +26,5 @@
 * The Pest Group
 * The Slave Revolt
 * The Artifact Market
-* The Minotaurs
+* The Green-Skin Mining Company
+* The Great House of Dumble
