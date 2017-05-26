@@ -62,11 +62,11 @@ The Iron Door
 **Lyrical Archives** (req 25 relation)
 The Lyrical Archives which are another place you can visit in the guildhall, if you relation with the guild is less than 25 this area will show up as 'There is a sealed iron Door here' once inside you have access to the lyrics of 8 songs, some that are known outside of the guild such as 'Willy Willy wonder king' and 'Deserter Deserter' but most being unique to the guild, the are all readable.
 
-* The Song of Demons
-* The God of Goblins
-* Willy Willy Wonder King
-* Deserter Deserter
-* Fair Orcish Maiden
-* The King of the Dwarves
-* The Lord of Ice
-* Phenor the Black
+* [The Song of Demons](https://github.com/Huw2k8/warsim/wiki/The-Song-of-Demons)
+* [The God of Goblins](https://github.com/Huw2k8/warsim/wiki/The-God-of-Goblins)
+* [Willy Willy Wonder King](https://github.com/Huw2k8/warsim/wiki/Willy-Willy-Wonder-King)
+* [Deserter Deserter](https://github.com/Huw2k8/warsim/wiki/Deserter-Deserter)
+* [Fair Orcish Maiden](https://github.com/Huw2k8/warsim/wiki/Fair-Orcish-Maiden)
+* [The King of the Dwarves](https://github.com/Huw2k8/warsim/wiki/The-King-of-the-Dwarves)
+* [The Lord of Ice](https://github.com/Huw2k8/warsim/wiki/The-Lord-of-Ice)
+* [Phenor the Black](https://github.com/Huw2k8/warsim/wiki/Phenor-the-Black)
