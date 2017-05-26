@@ -1,1 +1,3 @@
 Academy Champions are unique fighting units found in the [Combat Academy](https://github.com/Huw2k8/warsim/wiki/Combat-Academy) in the North, They are non hireable units and will only be found fighting to defend the Combat Academy
+
+They are tremendously stronger than average units having a battlescore of 210 which compared to the highest Vanilla Aslona unit (A knight) of 150 battlescore makes them a worthy foe, meaning the only real way to take them down is with greater numbers
