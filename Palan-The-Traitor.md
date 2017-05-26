@@ -1,0 +1,1 @@
+Palan the Traitor is the ruler of Fort Northwatch, not much is know of him but he is assumed to have been some kind of deserter or turncoat, he cannot be found in battle and will either flee once his army is defeated or will flee when bribed and leave his fort to you.
