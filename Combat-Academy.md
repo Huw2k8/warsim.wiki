@@ -8,6 +8,6 @@ The Academy can be captured through combat, though it is worth noting that you c
 
 The Combat Academy Holds two unique units
 - Academy Soldier (115 Battlescore)
-- Academy Champion (210 Battlescore)
+- [Academy Champion](https://github.com/Huw2k8/warsim/wiki/Academy-Champion) (210 Battlescore)
 
 ![Screenshot of the fort without player intervention](http://i.imgur.com/25nakcX.png)
