@@ -1,10 +1,15 @@
 The Musicians Guild is a location in the West in the region of Songwood, it is the 15th Area of the west and is a non capturable location.
 
+![Visiting the Guild with 100 relation](http://i.imgur.com/KYsKsgi.png)
+
 When you enter the Musicians Guild you may get a different greeting message based on your relationship with the guild, your relationship is formed by how you treat travelling musicians who visit your throne room, if you treat them badly then the guild won't like you, and if you do it enough they won't let you inside the building
+
+![Visiting the Guild with -100 relation](http://i.imgur.com/QFUYuB7.png)
 
 Once inside the building you have the option of doing a number of things:
 
 **Watch A performance**
+
 This takes you to a second menu where you can listen to any of the 6 different kind of musicians, [Orc Gunters](https://github.com/Huw2k8/warsim/wiki/Orc-Gunters), Luteplayers, Gnome Whistlers, Goblin Drummers, Clickers, and the exclusive to the guild 'Chanters', Each of these musicians will choose a random skill level and song length and play for you offering you a description of how long they have been at the guild.
 
 There are also two special unlocks here, the first is a unique lute song that is unlocked at 25 relation with the guild, this is a fixed track that will be the same each time. And at 50 relation with the guild you unlock a song called sea shanty which includes an experimental animation of multiple faces on screen at the same time.
