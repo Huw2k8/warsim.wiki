@@ -19,7 +19,7 @@ There is no limit to the amount of times you can listen to musicians here bar yo
 **Speak with the guildmaster**
 The Second option allows you to discuss five topics with the guildmaster, you can ask about the guilds financial situation, its purpose, its history or you can request a tribute from him, additionally if you relationship is below 25 you can ask him about the strange iron door. 
 
-Taking tribute from the guild will reduce your relation with the by 15 however undoing this brings it back up by 15 meaning unlike most tributes and taxes the consequences can be completely reversed.
+Taking tribute from the guild will reduce your relation with the by 15 however undoing this brings it back up by 15 meaning unlike most tributes and taxes the consequences can be completely reversed. Taking tribute will gain you between 100 and 850 gold per turn.
 
 His responses to each question are the same each time:
 
