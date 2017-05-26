@@ -29,4 +29,4 @@
 * The Green-Skin Mining Company
 * The Great House of Dumble
 * The Blackmarket Scum
-* The Musicians Guild
+* [The Musicians Guild](https://github.com/Huw2k8/warsim/wiki/The-Musicians-Guild)
