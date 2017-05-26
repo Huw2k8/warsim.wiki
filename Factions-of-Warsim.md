@@ -28,3 +28,5 @@
 * The Artifact Market
 * The Green-Skin Mining Company
 * The Great House of Dumble
+* The Blackmarket Scum
+* The Musicians Guild
