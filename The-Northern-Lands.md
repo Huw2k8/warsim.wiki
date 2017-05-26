@@ -1,4 +1,4 @@
-The Northern Lands are home to the hardy northerners, a land of cold and harsh winds and even colder men, once home of the great northern clans, Clan Thickblood, Clan Redblood, Clan Deepsnow, Clan Swiftwind and Clan Blackblood, the ancient clans collapsed and the north is now populated by little more than wildermen, necromancers and bandits.
+The Northern Lands are home to the hardy northerners, a land of cold and harsh winds and even colder men, once home of the great northern clans, [Clan Thickblood](https://github.com/Huw2k8/warsim/wiki/Clan-Thickblood), Clan Redblood, Clan Deepsnow, Clan Swiftwind and Clan Blackblood, the ancient clans collapsed and the north is now populated by little more than wildermen, necromancers and bandits.
 
 The north is split into three areas, 
 
