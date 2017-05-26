@@ -1,0 +1,1 @@
+The wagon man's post is the home of the Wagon Mans trading company, you can open trade routes with them or attack them
