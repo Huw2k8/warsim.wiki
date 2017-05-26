@@ -1,0 +1,3 @@
+The Wagon Man's Trading Company is a faction based in Denland, Based out of the wagon man's post they offer trade caravans to the player and can be approached towards the end of Denland though may also approach you through the throne room or through exploration of the realm.
+
+They are led by a figure known as the wagon man, a wiry man with a funny hat who commands around 150 traders and caravanners
