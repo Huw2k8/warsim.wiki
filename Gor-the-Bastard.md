@@ -1,0 +1,1 @@
+Gor the Bastard is the ruler of Forth Gorthmek, he leads an army of bandits and is believed to be independent from the bandit horde or any other minor bandit gangs, he cannot be found in combat
