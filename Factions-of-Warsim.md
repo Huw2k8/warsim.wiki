@@ -25,8 +25,8 @@
 * The Deserters
 * The Pest Group
 * The Slave Revolt
-* The Artifact Market
+* [The Artifact Market](https://github.com/Huw2k8/warsim/wiki/The-Artifact-Market)
 * The Green-Skin Mining Company
-* The Great House of Dumble
-* The Blackmarket Scum
+* [The Great House of Dumble](https://github.com/Huw2k8/warsim/wiki/The-Great-House-of-Dumble)
+* [The Blackmarket Scum](https://github.com/Huw2k8/warsim/wiki/The-Blackmarket-Scum)
 * [The Musicians Guild](https://github.com/Huw2k8/warsim/wiki/The-Musicians-Guild)
