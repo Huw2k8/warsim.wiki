@@ -10,4 +10,4 @@ King Ooolak is known to be quite the eccentric king, his whole castle contains n
 * Goblin Berserker
 
 **Named Units**
-* King Ooolak (king)
+* [King Ooolak](https://github.com/Huw2k8/warsim/wiki/King-Ooolak) (king)
