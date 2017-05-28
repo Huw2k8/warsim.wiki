@@ -1,0 +1,1 @@
+The Artifact market is a location in the East, they sell various powerful markets and are protected by an extremely powerful force (the orb of protection), the market sells powerful things from all regions of the land and attracts kings and rulers from around the realm.
