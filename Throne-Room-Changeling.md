@@ -1,4 +1,4 @@
-The 'Changeling' is the 24th encounter in the throneroom, it's the only reference in the entire game to changelings and was originally much more commonly occurring so was made rarer.
+The 'Changeling' is the 24th encounter in the throneroom, it's the only reference in the entire game to [changelings](https://github.com/Huw2k8/warsim/wiki/Changelings)and was originally much more commonly occurring so was made rarer.
 
 The encounter text is as follows "A cloaked man arrives in your court and claims to be a changeling, he says for a gold coin he can change his face"
 
