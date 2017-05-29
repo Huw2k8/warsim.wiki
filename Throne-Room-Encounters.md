@@ -30,7 +30,7 @@ There are various throne room encounters available, some are restricted for cert
 27. * Gold giving goblin (Rarity: 11)
 28. * Arena Fighter Sealed Pit (Rarity: 17)
 29. * Independent Refugee (Rarity: 5)
-30. * Christmas Present (Rarity: 0)
+30. * [Christmas Present (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Christmas-Gift)
 31. * Rebel Plotter (Rarity: 8)
 32. * Magic Orb (Rarity: 25)
 33. * Wagon Man (Rarity: 25)
