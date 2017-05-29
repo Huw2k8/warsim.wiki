@@ -4,3 +4,4 @@ There are various throne room encounters available, some are restricted for cert
 
 * [Young Boy Wants Coin](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Boy-Wants-Coin)
 * [Army Joiner](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Joiner)
+* [Army Payrise](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Payrise)
