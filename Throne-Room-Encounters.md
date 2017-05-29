@@ -5,7 +5,7 @@ There are various throne room encounters available, some are restricted for cert
 * [Army Payrise (Rarity: 30)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Payrise)
 * [Smallhaven Tribute Request (Rarity: 25)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Smallhaven-Tribue)
 * Complaining Farmer (Rarity: 0)
-* Coin Wanting Goblin (Rarity: 11)
+* [Coin Wanting Goblin (Rarity: 11)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Coin-Goblin)
 * Passing Knight (Rarity: 5)
 * Novice Explorer (Rarity: 20)
 * Forgive Outlaws (Rarity: 30)
