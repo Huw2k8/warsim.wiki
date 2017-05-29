@@ -3,3 +3,4 @@ There are various throne room encounters available, some are restricted for cert
 * [Young Boy Wants Coin (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Boy-Wants-Coin)
 * [Army Joiner (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Joiner)
 * [Army Payrise (Rarity: 30)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Payrise)
+* [Smallhaven Tribute Request (Rarity: 25)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Smallhaven-Tribue)
