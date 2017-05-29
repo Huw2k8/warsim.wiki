@@ -1,7 +1,5 @@
-There are various throne room encounters available, some are restricted for certain types of rulers and certain levels of public opinion.
+There are various throne room encounters available, some are restricted for certain types of rulers and certain levels of public opinion. Each encounter has its own rarity level, the way this works is for 100 encounters available, you imagine a 100 sided dice, throw the dice and it lands on 29, which has a rarity level of 10, now there is a 1 in 10 chance the game will run the encounter, if the 1 in 10 chance is a fail, which it most likely will be, the game rolls the 100 sided dice again until it gets to an encounter it can run, this system makes sure that special and rare encounters don't pop up as often and common ones do.
 
-(Have each of these encounters have their own page including an in depth description of the variants and the requirements of getting into those encounters involve)
-
-* [Young Boy Wants Coin](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Boy-Wants-Coin)
-* [Army Joiner](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Joiner)
-* [Army Payrise](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Payrise)
+* [Young Boy Wants Coin (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Boy-Wants-Coin)
+* [Army Joiner (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Joiner)
+* [Army Payrise (Rarity: 30)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Payrise)
