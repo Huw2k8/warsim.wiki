@@ -13,3 +13,4 @@ you can flip the coin until he runs out of gold, whereby the encounter text "the
 
 There is also a 0.5% chance that the coin will land on it's side, displaying the following text "The Coin lands on it's side, you are both in awe of it for a moment... No gold changes hands" though this is extremely rare
 
+Worth noting that the game is 1% more likely to give you tails than heads as the coin used is heavier on one side, this will generally not make much of a difference but in the long run it will leave you better off.
