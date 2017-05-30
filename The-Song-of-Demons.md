@@ -1,4 +1,4 @@
-The Song of demons is both found being sung in the throne room and can be read in the lyrical archives of [The Musicians Guild](https://github.com/Huw2k8/warsim/wiki/The-Musicians-Guild), the song is based on one of the historic Demonic invasions of the mainland where the living were almost completely decimated.
+The Song of demons is both found being sung in the [throne room](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Song-of-Demons) and can be read in the lyrical archives of [The Musicians Guild](https://github.com/Huw2k8/warsim/wiki/The-Musicians-Guild), the song is based on one of the historic Demonic invasions of the mainland where the living were almost completely decimated.
 
 >        THE TALE OF DEMONS
 > Well all was over when the demons came by
