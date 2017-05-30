@@ -9,3 +9,5 @@ the player is given three choices
 * To the dungeons (+1 prisoner)(50% chance of -1 public opinion)
 
 (fun fact: the developer re-recorded it 4 times but gave up accepting the 5th recording of the song as it was 3am and he had work the next day... is it weird talking about myself in the third person... sure)
+
+The [lyrics](https://github.com/Huw2k8/warsim/wiki/The-Song-of-Demons) to the song can be found here.
