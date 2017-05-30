@@ -27,7 +27,7 @@ There are various throne room encounters available, some are restricted for cert
 24. * Man and Sons (Rarity: 5)
 25. * Slave Agitator (Rarity: 11)
 26. * Goblin Cheiftain and small tribe (Rarity: 150)
-27. * [Gold giving goblin (Rarity: 11)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Gifting-Goblin]
+27. * [Gold giving goblin (Rarity: 11)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Gifting-Goblin)
 28. * [Arena Fighter Sealed Pit (Rarity: 17)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Sealed-Pit)
 29. * Independent Refugee (Rarity: 5)
 30. * [Christmas Present (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Christmas-Gift)
