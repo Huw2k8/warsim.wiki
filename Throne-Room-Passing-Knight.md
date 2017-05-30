@@ -4,7 +4,7 @@ The encounter text reads "you are visited by a knight, he claims he is here to p
 
 giving you the following options
 * Thank him (nothing happens)
-* Request him join your ranks (1 in 3 chance he joins you)
+* Request him join your ranks (1 in 3 chance he joins you (+1 knight)
 * Have him removed from court (nothing happens)
 * To the dungeons with him (+1 prisoner)(50% chance of -1 public opinion)
 
