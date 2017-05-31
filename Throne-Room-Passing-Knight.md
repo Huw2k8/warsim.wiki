@@ -20,3 +20,6 @@ when asking the knight to join you, should your request fail you will be given o
 * the knight politely declines your service claiming to you that he is already on a quest
 * the knight politely declines your service claiming to you that he is currently traversing the realm in search of wonder
 * the knight politely declines your service claiming to you that he is currently on a secret mission
+* the knight politely declines your service claiming that he is far to busy, but offers you a small gift instead of 100 gold coins (+100 gold)
+* the knight politely declines your service claiming to you that he is busy hunting for a damsel
+* the knight politely declines your service as he states he is not a fighting knight
