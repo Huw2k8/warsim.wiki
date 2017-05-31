@@ -4,7 +4,7 @@ There are two separate encounters it can be:
 
 * "you are visited by a townman who claims to have come in possession of a magical fruit, he claims it can be fed to soldiers to make them stronger and asks for 10 gold for it, he calls it bluetrii and claims it has come from a magical farm
 
-*"you are visited by a townman who claims to have come in possession of a basket full of magical fruit, he claims it can be fed to soldiers to make them stronger and asks for 50 gold for it, he calls it bluetrii and claims it has come from a magical farm"
+* "you are visited by a townman who claims to have come in possession of a basket full of magical fruit, he claims it can be fed to soldiers to make them stronger and asks for 50 gold for it, he calls it bluetrii and claims it has come from a magical farm"
 
 Your options are
 
