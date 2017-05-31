@@ -17,7 +17,7 @@ There are various throne room encounters available, some are restricted for cert
 14. Townsman Saying Hello (Rarity: 13)
 15. [Travelling Jester (Rarity: 3)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Travelling-Jester)
 16. [Hungry Old Man (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Hungry-Old-Man)
-17. Old Hag (Rarity: 30)
+17. [Old Hag (Rarity: 30](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Old-Hag)
 18. [Cursed Demon (Rarity: 50)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Cursed-Demon)
 19. Magic Fruit Townsman (Rarity: 10)
 20. [Wise man (Rarity: 3)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Wise-Man)
