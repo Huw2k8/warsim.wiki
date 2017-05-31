@@ -71,7 +71,7 @@ There are various throne room encounters available, some are restricted for cert
 68. General Payrise (Rarity: 45)
 69. Demon Warder (Rarity: 45)
 70. Demon Worshipper Insult (Rarity: 1)
-71. [Knight for the Horde (Rarity: 1](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Knight-For-Horde)
+71. [Knight for the Horde (Rarity: 1)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Knight-For-Horde)
 72. Band of Warriors for the Horde (Rarity: 1)
 73. Shadow Assassin (Rarity: 50)
 74. Tyranny Confronted (Rarity: 35)
