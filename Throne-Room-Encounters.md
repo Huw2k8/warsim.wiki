@@ -19,7 +19,7 @@ There are various throne room encounters available, some are restricted for cert
 16. [Hungry Old Man (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Hungry-Old-Man)
 17. [Old Hag (Rarity: 30](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Old-Hag)
 18. [Cursed Demon (Rarity: 50)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Cursed-Demon)
-19. [Magic Fruit Townsman (Rarity: 10](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Magic-Fruit)
+19. [Magic Fruit Townsman (Rarity: 10)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Magic-Fruit)
 20. [Wise man (Rarity: 3)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Wise-Man)
 21. Slave Friend (Rarity: 4)
 22. [Coin Flipper (Rarity: 15)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Coin-Flipper)
