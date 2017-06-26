@@ -88,3 +88,4 @@ There are various throne room encounters available, some are restricted for cert
 85. [Bard(Higher relation 1) (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Bard-Extras)
 86. [Bard(Higher relation 2) (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Bard-Extras)
 87. [Bard(Higher relation 3) (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Bard-Extras)
+88. [Silver-Tongue (Rarity: 30)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Silver-Tongue)
