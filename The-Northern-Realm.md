@@ -16,3 +16,29 @@ The Northern realm is one of the four primary realms of the world, The North has
 * Black Market
 * Old Ruined Fort
 * Strength Stone
+
+### Locations of the Wild North
+
+* Mystic Hut
+* Black Bank
+* Mercenary Post
+* Harvest Stone
+* Wilderman Village
+* Animal Fight Pit
+* Skullfields
+* The Mountain of Saaroth
+* Doomstone
+* Wildhome
+
+### Locations of the Far North
+
+* Northern Carving
+* Hlok Mine
+* Explorer Stone
+* Northern Ruin
+* Snowfolk Village
+* Icewatch Keep
+* Old Stone
+* Forest of Bones
+* Ice Lord's Tower
+* The End
