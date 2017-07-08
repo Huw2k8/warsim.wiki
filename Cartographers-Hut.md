@@ -1,0 +1,1 @@
+The cartographers hut is a location in the Near North that allows you to buy maps to various areas, you can destroy the hut by which you will be unable to buy anymore maps
