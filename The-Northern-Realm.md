@@ -10,12 +10,12 @@ The Northern realm is one of the four primary realms of the world, The North has
 * [Fort Northwatch](https://github.com/Huw2k8/warsim/wiki/Fort-Northwatch)
 * The Brawlers Pit
 * Shallowrock Mine
-* Cartographers Hut
-* The Thickblood Tavern
+* [Cartographers Hut](https://github.com/Huw2k8/warsim/wiki/Cartographers-Hut)
+* [The Thickblood Tavern](https://github.com/Huw2k8/warsim/wiki/The-Thickblood-Tavern)
 * [Combat Academy](https://github.com/Huw2k8/warsim/wiki/Combat-Academy)
 * Black Market
 * Old Ruined Fort
-* Strength Stone
+* [Strength-Stone](https://github.com/Huw2k8/warsim/wiki/Strength-Stone)
 
 ### Locations of the Wild North
 
