@@ -1,0 +1,3 @@
+Wilderman village is the smallest of the three wilderman settlements in the Wild North, it can be visited and attacked but visiting it just looks at it closer, by default there are 60 of them in the population.
+
+their population goes up by 2 each turn until it hits a maximum population cap at 150 where no more will be added, once attacked and beaten the village will be destroyed and will remain a ruin for the rest of the game.
