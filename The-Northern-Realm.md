@@ -23,12 +23,12 @@ The Northern realm is one of the four primary realms of the world, The North has
 * Black Bank
 * Mercenary Post
 * Harvest Stone
-* Wilderman Village
+* [Wilderman Village](https://github.com/Huw2k8/warsim/wiki/Wilderman-Village)
 * Animal Fight Pit
 * Skullfields
 * The Mountain of Saaroth
 * Doomstone
-* Wildhome
+* [Wildhome](https://github.com/Huw2k8/warsim/wiki/Wildhome)
 
 ### Locations of the Far North
 
