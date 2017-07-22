@@ -92,3 +92,6 @@ There are various throne room encounters available, some are restricted for cert
 89. Slum Gold Collector (Rarity: 30)
 90. Painter (Rarity: 80)
 91. Destroy the Black Market (Rarity: 40)
+92. Gambler Needs gold (Rarity: 40)
+93. Warrior Needs sword (Rarity: 80)
+94. Militiaman joiner (Rarity: 30)
