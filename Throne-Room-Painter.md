@@ -1,4 +1,4 @@
-The 'Painter' Encounter is the 81st encounter made for the throne room,
+The 'Painter' Encounter is the 91st encounter made for the throne room,
 
 the encounter text is as follows 'you are visited by a man who claims to be a famous painted and wants to paint a portrait of you' 
 
