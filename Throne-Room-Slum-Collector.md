@@ -6,4 +6,8 @@ you have the option to either
 
 * Donate 1 gold (-1 public opinion)
 * Donate 10 gold (1 in 30 chance of +1 public opinion)
-* Donate 10 gold (1 in 30 chance of +1 public opinion)
+* Donate 100 gold (50% chance of +1 public opinion)
+* Donate 1000 gold (+2 public opinion)
+* Donate 10000 gold (+5 public opinion)
+* Refuse
+* To the dungeons (+1 prisoner)(-1 public opinion)
