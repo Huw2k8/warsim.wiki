@@ -7,7 +7,7 @@ There are various throne room encounters available, some are restricted for cert
 4.  [Complaining Farmer (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Farmer-Complaint)
 5.  [Coin Wanting Goblin (Rarity: 11)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Coin-Goblin)
 6.  [Passing Knight (Rarity: 5)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Passing-Knight)
-7.  Novice Explorer (Rarity: 20)
+7.  [Novice Explorer (Rarity: 20)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Novice-Explorer)
 8.  [Forgive Outlaws (Rarity: 30)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Forgive-Outlaws)
 9.  Nervous Rebel (Rarity: 30 if rebels have more land than Player otherwise 6)
 10. Gift Giving Townsman (Rarity: 0)
