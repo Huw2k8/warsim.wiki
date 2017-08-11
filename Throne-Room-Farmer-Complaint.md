@@ -16,3 +16,7 @@ This encounter is dynamic and can start in 12 different ways
 * you are visited by a farmer  who claims one of your soldiers broke his fence, he seeks reparations for the broken fence saying it was passed down his family for generations (cost between 10-109 gold)
 
 your options are
+
+* Pay the requested gold in compensation (if you can afford it, 1 in 3 chance of +1 public opinion)(if you can't afford it 1 in 2 chance of -1 public opinion)
+* Refuse (1 in 3 chance of -1 public opinion)
+* To the dungeons with him (1 in 2 chance of -1 public opinion +1 prisoner)
