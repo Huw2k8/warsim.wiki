@@ -12,7 +12,7 @@ There are various throne room encounters available, some are restricted for cert
 9.  [Nervous Rebel (Rarity: 30 if rebels have more land than Player otherwise 6)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Nervous-Rebel)
 10. [Gift Giving Townsman (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Gift-Giver)
 11. [Independent Kingdom Messenger (Rarity: 5)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Independent-Messenger)
-12. [Army Joiner II (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Joiner)
+12. [Army Joiner II (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Joiner-2)
 13. [Independent Army Joiner (Rarity: 5)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Independent-Joiner)
 14. [Townsman Saying Hello (Rarity: 13](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Hello)
 15. Travelling Jester (Rarity: 3)
