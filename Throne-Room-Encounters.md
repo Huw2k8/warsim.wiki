@@ -15,7 +15,7 @@ There are various throne room encounters available, some are restricted for cert
 12. [Army Joiner II (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Army-Joiner-2)
 13. [Independent Army Joiner (Rarity: 5)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Independent-Joiner)
 14. [Townsman Saying Hello (Rarity: 13)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Hello)
-15. Travelling Jester (Rarity: 3)
+15. [Travelling Jester (Rarity: 3)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Travelling-Jester)
 16. [Hungry Old Man (Rarity: 0)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Hungry-Old-Man)
 17. [Old Hag (Rarity: 30](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Old-Hag)
 18. [Cursed Demon (Rarity: 50)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Cursed-Demon)
