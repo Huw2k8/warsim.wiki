@@ -35,7 +35,7 @@ There are various throne room encounters available, some are restricted for cert
 32. [Magic Orb (Rarity: 25)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Magic-Orb)
 33. [Wagon Man (Rarity: 25)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Wagon-Man)
 34. Farmer Joiner (Rarity: 0)
-35. Knight Payrise (Rarity: 35)
+35. [Knight Payrise (Rarity: 35)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Knights-Payrise)
 36. [Wedding Blessings (Rarity: 35)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Wedding-Blessings)
 37. Road Robber (Rarity: 2)
 38. Crappy Jester (Rarity: 15)
