@@ -38,7 +38,7 @@ There are various throne room encounters available, some are restricted for cert
 35. [Knight Payrise (Rarity: 35)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Knights-Payrise)
 36. [Wedding Blessings (Rarity: 35)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Wedding-Blessings)
 37. Road Robber (Rarity: 2)
-38. Crappy Jester (Rarity: 15)
+38. [Crappy Jester (Rarity: 15)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-crappy-jester)
 39. Bad King Goblin (Rarity: 30)
 40. [Pee Pee (Rarity: 30)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Pee-Pee)
 41. Slave Escaped (Rarity: 9)
