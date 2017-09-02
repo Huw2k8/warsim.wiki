@@ -46,7 +46,7 @@ There are various throne room encounters available, some are restricted for cert
 43. [Green Skin Mining (Rarity: 39)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Greenskins)
 44. [Cattleless farmer (Rarity: 15)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Cattleless-Farmer)
 45. [Coin of Fate (Rarity: 35)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Coin-of-Fate)
-46. Insulter (Rarity: 20)
+46. [Insulter (Rarity: 20)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-insulter)
 47. Crazy Man (Rarity: 7)
 48. Sudden Death Dice Gamemaster (Rarity: 5)
 49. Two Mothers (Rarity: 35)
