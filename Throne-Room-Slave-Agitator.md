@@ -8,5 +8,5 @@ your options are as follows
 2) To the Dungeons with him (+1 prisoner)
 3) Refuse
 4) Charge him 20 gold (this has three possible outcomes, either he cannot afford it and leaves, he claims his vendetta is not worth that much and leaves or he pays the gold and you have the slave executed) if the slave is executed there is a 1 in 100 chance that this triggers a slave revolt with all of your slaves and slave soldiers riling up, displaying the following text "a short while later after hearing about the execution the slaves are riled up, it seems as though the slave you killed was some what of a defacto slave leader, before you know it there is a moment of weakness and every slave is free in revolt!"
-
+5) Make him a slave (+1 slave)(10% chance of -1 public opinion)
 
