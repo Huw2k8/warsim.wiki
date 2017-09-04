@@ -5,3 +5,5 @@ The encounter text is as follows "you are visited by warrior who leads a small b
 1) Accept the band of warriors (+3 to 30 soldiers)
 2) Reject the offer
 3) To the dungeons with him (+1 prisoner)(50% chance of -1 public opinion)
+
+This encounter occurs commonly when the demon horde arises and is one of the methods that helps defeat them, as every man counts in the fight against the horde
