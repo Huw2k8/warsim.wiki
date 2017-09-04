@@ -1,4 +1,4 @@
-The General Payrise encounter is the 68th encounter in the throne room, this encounter can only occur if you have a Spymaster in your court
+The General Payrise encounter is the 69th encounter in the throne room, this encounter can only occur if you have a Spymaster in your court
 
 The payrise cost is randomly generated and can be as low as 1 gold coin and as high as 45 gold coins
 
