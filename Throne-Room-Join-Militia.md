@@ -25,6 +25,7 @@ The second encounter has the following texts (regardless of this encounters outc
 * "you are visited by a ex-member of the Aslona Militia who says the militia banned him for no reason and he wants to fight for you"
 * "you are visited by a ex-member of the Aslona Militia who says he was banned after getting into a fistfight with another militia member over battle loot"
 
+your choices are:
 
 * Accept him (you gain a soldier)(10% chance of -1 public opinion for accepting rogues into your army)
 * Reject him
