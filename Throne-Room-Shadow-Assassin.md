@@ -15,4 +15,4 @@ if you choose to hire the assassin for a job you are given multiple targets,
 3) Gaius the traitor, right hand of the bandit horde (25000 gold)
 4) Kolt the unrelenting, left hand of the bandit horde (20000 gold)
 
-You can also assassinate any leader of an independent kingdom, the cost of killing them is calculated on the size of their territory multiplied by 15000 gold, so a king of a kingdom that holds 10 lands would cost 150'000 but a ruler of a small single landed kingdom would cost 15000 gold.
+You can also assassinate any leader of an independent kingdom, the cost of killing them is calculated on the size of their territory multiplied by 5000 gold, so a king of a kingdom that holds 10 lands would cost 50'000 but a ruler of a small single landed kingdom would cost 5000 gold.
