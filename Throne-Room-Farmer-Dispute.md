@@ -1,4 +1,4 @@
-The 'Order Joiner' Encounter is the 99th encounter made for the throne room, it can only occur if you allow no rabble in your court,
+The 'Farmer Dispute' Encounter is the 99th encounter made for the throne room, it can only occur if you allow no rabble in your court,
 
 The encounter text is variable as the encounter is split into 6 different sub-encounters, they are as follows:
 
