@@ -97,5 +97,5 @@ There are various throne room encounters available, some are restricted for cert
 94. [Militiaman joiner (Rarity: 30)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Join-Militia)
 95. [Golden Telescope (Rarity: 100)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Golden-Telescope)
 96. [Order Joiner (Rarity: 49)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Order-Joiner)
-97. Questing Knight (Rarity: 30)
-98. Farmer Dispute (Rarity: 10)
+97. [Questing Knight (Rarity: 30)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Questing-Knight)
+98. [Farmer Dispute (Rarity: 10)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Farmer-Dispute)
