@@ -18,6 +18,8 @@ A magical wall created to protect the coast from Demonic influence
 
 # The Farthest Stretch
 
+The southern most tip of the continent
+
 # Notable Coastmen
 * The Coastal King
 * Rall, the Harbour Master
