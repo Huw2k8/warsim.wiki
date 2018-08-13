@@ -102,3 +102,25 @@ There are various throne room encounters available, some are restricted for cert
 99. [Invisible Cloak (Rarity: 100)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Invisible-Cloak)
 100. [Sick Mother (Rarity: 90)](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Sick-mother)
 101. [Soldier Bonus (Rarity: 60](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Pay-soldier-bonus)
+102. Party of mercenaries for hire
+103. Slave killed master
+104. Old Warrior Challenge
+105. Coastal Explorer
+106. Koova's Warning
+107. Knight wants to join
+108. Peasant hates goblins #1
+109. Peasant hates goblins #2
+110. Peasant hates bandits
+111. Acrobat
+112. Juggler
+113. Celebration gift encounter
+114. Drunk Celebration encounter #1
+115. Drunk Celebration encounter #2
+116. Independent kingdoms Celebration message
+117. Best beard in the land
+118. Slaver wants to buy slaves
+119. Slaver wants to sell slaves
+120. Goblin mining venture
+121. Love Cultist
+122. Shallowrock Problems
+123. Random Criminal Encounters
