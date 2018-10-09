@@ -1,3 +1,5 @@
+The Following are all possible dialogues when speaking to slum folk, those marked with 1. are normal slum people and those marked with 2. are children speaking.
+
 * 1.I hate the slums, we've got slavers and scum always snooping around
 * 1.There's always local scum and folk looking for work here
 * 1.Them hired scum work for cheap, only thing cheaper are slaves I think
