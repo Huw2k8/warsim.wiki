@@ -13,7 +13,7 @@ The Northern realm is one of the four primary realms of the world, The North has
 * [Cartographers Hut](https://github.com/Huw2k8/warsim/wiki/Cartographers-Hut)
 * [The Thickblood Tavern](https://github.com/Huw2k8/warsim/wiki/The-Thickblood-Tavern)
 * [Combat Academy](https://github.com/Huw2k8/warsim/wiki/Combat-Academy)
-* Black Market
+* [Black Market](https://github.com/Huw2k8/warsim/wiki/The-Blackmarket)
 * Old Ruined Fort
 * [Strength-Stone](https://github.com/Huw2k8/warsim/wiki/Strength-Stone)
 
