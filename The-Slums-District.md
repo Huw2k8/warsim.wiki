@@ -4,11 +4,11 @@ There are several possible random encounters as you enter the slums district.
 
 ### Locations inside the district
 * Old Wizards Tower
-* The Slavers Post
+* [The Slavers Post](https://github.com/Huw2k8/warsim/wiki/Slums-Slavers-Post)
 * Chelob's Well
 * The Abandoned Building
-* The Watchtower
-* The Bug Hunter's Hut
+* [The Watchtower](https://github.com/Huw2k8/warsim/wiki/Slums-Watchtower)
+* [The Bug Hunter's Hut](https://github.com/Huw2k8/warsim/wiki/Bug-Hunters-Hut)
 * The Smoking Hut
 
 ### Notable Slumfolk
@@ -17,9 +17,9 @@ There are several possible random encounters as you enter the slums district.
 * [Erkland the Leaf Burner](https://github.com/Huw2k8/warsim/wiki/Erkland)
 
 ### Things to do
-* Speak to a random local
+* [Speak to a random local](https://github.com/Huw2k8/warsim/wiki/Slums-Dialogues)
 * Take Chelob's Quiz
-* Hire some slaves
+* [Hire some slaves](https://github.com/Huw2k8/warsim/wiki/Slums-Slavers-Post)
 * Hire so local scum
 * Donate gold to the slums
 
