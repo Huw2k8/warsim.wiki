@@ -21,7 +21,7 @@ There are [several possible random encounters](https://github.com/Huw2k8/warsim/
 * [Speak to a random local](https://github.com/Huw2k8/warsim/wiki/Slums-Dialogues)
 * Take Chelob's Quiz
 * [Hire some slaves](https://github.com/Huw2k8/warsim/wiki/Slums-Slavers-Post)
-* Hire so local scum
+* Hire some local scum
 * Donate gold to the slums
 
 ### Development and Changes to the Slums
