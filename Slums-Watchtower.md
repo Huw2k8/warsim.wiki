@@ -1,0 +1,3 @@
+The Slums watch tower can appear in a variety of states, if the slums is not owned by yourself and the market has less than 200 men overall, the tower will appear as a ruin, if it has enough men it will appear as normal, however if the market leader is a goblin it will gain a special goblin decoration across it. If the market is owned by you and you have 200 or more soldiers garrisoned in the market, the tower will appear built and will have the banner of Aslona draped on it using either the standard 'A' symbol or whatever replacement you choose in the kingdom reports 'replace kingdom symbol' menu.
+
+![Watchtower of a goblin leader](https://i.imgur.com/FUUaRgO.png)
