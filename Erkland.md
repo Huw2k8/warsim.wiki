@@ -1,5 +1,7 @@
 Erkland is an npc who lives in the [slums district](https://github.com/Huw2k8/warsim/wiki/The-Slums-District) of the [blackmarket](https://github.com/Huw2k8/warsim/wiki/The-Blackmarket) in his [hut](https://github.com/Huw2k8/warsim/wiki/The-Smoking-Hut).
 
+![Erkland](https://i.imgur.com/0ayefUN.png)
+
 He is notable for his red eyes and pale white skin and is a reference to a stoner.
 
 ### Trivia
