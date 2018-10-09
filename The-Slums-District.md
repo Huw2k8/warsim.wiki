@@ -12,9 +12,9 @@ There are several possible random encounters as you enter the slums district.
 * The Smoking Hut
 
 ### Notable Slumfolk
-* Niklas the Bug Hunter
+* [Niklas the Bug Hunter](https://github.com/Huw2k8/warsim/wiki/Niklas)
 * Chelob the Well-Beast
-* Erkland the Leaf Burner
+* [Erkland the Leaf Burner](https://github.com/Huw2k8/warsim/wiki/Erkland)
 
 ### Things to do
 * Speak to a random local
