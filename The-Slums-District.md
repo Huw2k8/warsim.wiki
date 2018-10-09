@@ -3,13 +3,13 @@ The slums district is the first of the six districts of the Blackmarket, it is t
 There are several possible random encounters as you enter the slums district.
 
 ### Locations inside the district
-* Old Wizards Tower
+* [Old Wizards Tower](https://github.com/Huw2k8/warsim/wiki/Old-Wizard-Tower)
 * [The Slavers Post](https://github.com/Huw2k8/warsim/wiki/Slums-Slavers-Post)
 * Chelob's Well
-* The Abandoned Building
+* [The Abandoned Building](https://github.com/Huw2k8/warsim/wiki/Slums-Abandoned-Building)
 * [The Watchtower](https://github.com/Huw2k8/warsim/wiki/Slums-Watchtower)
 * [The Bug Hunter's Hut](https://github.com/Huw2k8/warsim/wiki/Bug-Hunters-Hut)
-* The Smoking Hut
+* [The Smoking Hut](https://github.com/Huw2k8/warsim/wiki/The-Smoking-Hut)
 
 ### Notable Slumfolk
 * [Niklas the Bug Hunter](https://github.com/Huw2k8/warsim/wiki/Niklas)
