@@ -42,23 +42,23 @@ These numbers aren't the direct gold you earn however, the figure is randomised 
 The following are the tax rewards
 
 **Blackmaket Unupgraded**
-Slums Default with slavery ban (150 gold)
-Slums Default with slavery legal (550 gold)
-Slums Upgraded with slavery ban (250 gold)
-Slums Upgraded with slavery legal (650 gold)
+* Slums Default with slavery ban (150 gold)
+* Slums Default with slavery legal (550 gold)
+* Slums Upgraded with slavery ban (250 gold)
+* Slums Upgraded with slavery legal (650 gold)
 
-Celebration Boost Slums Default with slavery ban (350 gold)
-Celebration Boost Slums Default with slavery legal (800 gold)
-Celebration Boost Slums Upgraded with slavery ban (450 gold)
-Celebration Boost Slums Upgraded with slavery legal (1050 gold)
+* Celebration Boost Slums Default with slavery ban (350 gold)
+* Celebration Boost Slums Default with slavery legal (800 gold)
+* Celebration Boost Slums Upgraded with slavery ban (450 gold)
+* Celebration Boost Slums Upgraded with slavery legal (1050 gold)
 
 **Blackmaket Upgraded**
-Slums Default with slavery ban (300 gold)
-Slums Default with slavery legal (750 gold)
-Slums Upgraded with slavery ban (450 gold)
-Slums Upgraded with slavery legal (900 gold)
+* Slums Default with slavery ban (300 gold)
+* Slums Default with slavery legal (750 gold)
+* Slums Upgraded with slavery ban (450 gold)
+* Slums Upgraded with slavery legal (900 gold)
 
-Celebration Boost Slums Default with slavery ban (600 gold)
-Celebration Boost Slums Default with slavery legal (1200 gold)
-Celebration Boost Slums Upgraded with slavery ban (650 gold)
-Celebration Boost Slums Upgraded with slavery legal (1300 gold)
+* Celebration Boost Slums Default with slavery ban (600 gold)
+* Celebration Boost Slums Default with slavery legal (1200 gold)
+* Celebration Boost Slums Upgraded with slavery ban (650 gold)
+* Celebration Boost Slums Upgraded with slavery legal (1300 gold)
