@@ -8,4 +8,4 @@ Niklas is visitable in his hut in the slums and is also mentioned in the book 'T
 
 Niklas is also the first badge rewarded through the steam version of the game for collecting all of the warsim trading cards
 
-![Picture of the Niklas Badge](https://imgur.com/dnmWdCB)
+![Picture of the Niklas Badge](https://i.imgur.com/dnmWdCB.png)
