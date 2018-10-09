@@ -32,3 +32,33 @@ The Slums watch tower can also appear in a variety of states, if the slums is no
 The biggest change to the slums will happen if they collect 25000 gold, which is enough to upgrade their buildings from mostly tents, to actual buildings, you will see the architecture of all the buildings as well as the bug hunters hut and the smoking hut change.
 
 During the 100 year century festival, the wizards tower gets decorated with colourful banners.
+
+### Tax Information
+
+The Slums is taxed based on what condition it's in, the best yield is a slum that has been donated 25000 gold, in a full upgraded blackmarket during the century festival, with slavery legal, this results in a total of 1300 gold, the lowest yield is a banned slavery, unupgraded, undonated, non celebration time market with a yield of 150 gold.
+
+These numbers aren't the direct gold you earn however, the figure is randomised from between 0 and itself, so 1300 could be 189, 1021, or 0.
+
+The following are the tax rewards
+
+**Blackmaket Unupgraded**
+Slums Default with slavery ban (150 gold)
+Slums Default with slavery legal (550 gold)
+Slums Upgraded with slavery ban (250 gold)
+Slums Upgraded with slavery legal (650 gold)
+
+Celebration Boost Slums Default with slavery ban (350 gold)
+Celebration Boost Slums Default with slavery legal (800 gold)
+Celebration Boost Slums Upgraded with slavery ban (450 gold)
+Celebration Boost Slums Upgraded with slavery legal (1050 gold)
+
+**Blackmaket Upgraded**
+Slums Default with slavery ban (300 gold)
+Slums Default with slavery legal (750 gold)
+Slums Upgraded with slavery ban (450 gold)
+Slums Upgraded with slavery legal (900 gold)
+
+Celebration Boost Slums Default with slavery ban (600 gold)
+Celebration Boost Slums Default with slavery legal (1200 gold)
+Celebration Boost Slums Upgraded with slavery ban (650 gold)
+Celebration Boost Slums Upgraded with slavery legal (1300 gold)
