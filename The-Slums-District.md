@@ -1,6 +1,6 @@
 The slums district is the first of the six districts of the Blackmarket, it is the district of the poor and unfortunate, but was once the centre of the blackmarket when the market was much smaller.
 
-There are several possible random encounters as you enter the slums district.
+There are [several possible random encounters](https://github.com/Huw2k8/warsim/wiki/Slums-Encounters) as you enter the slums district.
 
 ### Locations inside the district
 * [Old Wizards Tower](https://github.com/Huw2k8/warsim/wiki/Old-Wizard-Tower)
