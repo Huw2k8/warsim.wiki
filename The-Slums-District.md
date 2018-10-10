@@ -5,7 +5,7 @@ There are [several possible random encounters](https://github.com/Huw2k8/warsim/
 ### Locations inside the district
 * [Old Wizards Tower](https://github.com/Huw2k8/warsim/wiki/Old-Wizard-Tower)
 * [The Slavers Post](https://github.com/Huw2k8/warsim/wiki/Slums-Slavers-Post)
-* Chelob's Well
+* [Chelob's Well](https://github.com/Huw2k8/warsim/wiki/Chelobs-Well)
 * [The Abandoned Building](https://github.com/Huw2k8/warsim/wiki/Slums-Abandoned-Building)
 * [The Watchtower](https://github.com/Huw2k8/warsim/wiki/Slums-Watchtower)
 * [The Bug Hunter's Hut](https://github.com/Huw2k8/warsim/wiki/Bug-Hunters-Hut)
@@ -13,16 +13,16 @@ There are [several possible random encounters](https://github.com/Huw2k8/warsim/
 
 ### Notable Slumfolk
 * [Niklas the Bug Hunter](https://github.com/Huw2k8/warsim/wiki/Niklas)
-* Chelob the Well-Beast
+* [Chelob the Well-Beast](https://github.com/Huw2k8/warsim/wiki/Chelob)
 * [Erkland the Leaf Burner](https://github.com/Huw2k8/warsim/wiki/Erkland)
-* Randomly Generated Roughian Gang
+* [Randomly Generated Roughian Gang](https://github.com/Huw2k8/warsim/wiki/Roughian-Gang)
 
 ### Things to do
 * [Speak to a random local](https://github.com/Huw2k8/warsim/wiki/Slums-Dialogues)
-* Take Chelob's Quiz
+* [Take Chelob's Quiz](https://github.com/Huw2k8/warsim/wiki/Chelob)
 * [Hire some slaves](https://github.com/Huw2k8/warsim/wiki/Slums-Slavers-Post)
-* Hire some local scum
-* Donate gold to the slums
+* [Hire some local scum](https://github.com/Huw2k8/warsim/wiki/Slums-Scum)
+* [Donate gold to the slums](https://github.com/Huw2k8/warsim/wiki/Slum-Gold)
 
 ### Development and Changes to the Slums
 The slums can change a lot during your play, for example slavery can be outlawed either by the leader of the market (more likely if they have a kind personality) or by yourself if you own it, this will increase the population of the slums but will significantly decrease the income the slums produces as they have basically no other 'industries', if the slavers are outlawed then instead of 'The Slavers Post' you have the option to 'Visit the Ruins of the Slavers Post'
