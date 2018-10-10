@@ -1,4 +1,4 @@
-The slums district is the first of the six districts of the Blackmarket, it is the district of the poor and unfortunate, but was once the centre of the blackmarket when the market was much smaller.
+The slums district is the first of the six districts of the Blackmarket, it is the district of the poor and unfortunate, but was once the centre of the blackmarket when the market was much smaller. The slums has a total population cap of 1500 but this increases to 2500 if enough gold is donated to improve the slums.
 
 There are [several possible random encounters](https://github.com/Huw2k8/warsim/wiki/Slums-Encounters) as you enter the slums district.
 
