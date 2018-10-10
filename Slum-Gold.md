@@ -1,7 +1,7 @@
 Slums Gold is the gold that is collected to improve the slums from mostly cheap tents into actual buildings, doing so increases the slums tax output and changes its look and description among other things once 25000 gold is reached.
 
 ### How is the gold collected
-* A man collecting gold for the slums may appear in the throne room.
+* [A man collecting gold for the slums may appear in the throne room](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Slum-Collector)
 * You may donate gold using option 6 in the slums
 *The leader of the blackmarket if kind can donate up to 1000 gold at random to the market, he can do this multiple times until the slums have collected 10000
 
