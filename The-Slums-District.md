@@ -15,7 +15,7 @@ There are [several possible random encounters](https://github.com/Huw2k8/warsim/
 * [Niklas the Bug Hunter](https://github.com/Huw2k8/warsim/wiki/Niklas)
 * [Chelob the Well-Beast](https://github.com/Huw2k8/warsim/wiki/Chelob)
 * [Erkland the Leaf Burner](https://github.com/Huw2k8/warsim/wiki/Erkland)
-* [Randomly Generated Roughian Gang](https://github.com/Huw2k8/warsim/wiki/Roughian-Gang)
+* Randomly Generated Roughian Gang
 
 ### Things to do
 * [Speak to a random local](https://github.com/Huw2k8/warsim/wiki/Slums-Dialogues)
