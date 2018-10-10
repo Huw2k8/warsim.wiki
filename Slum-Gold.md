@@ -5,6 +5,8 @@ Slums Gold is the gold that is collected to improve the slums from mostly cheap 
 * You may donate gold using option 6 in the slums
 *The leader of the blackmarket if kind can donate up to 1000 gold at random to the market, he can do this multiple times until the slums have collected 10000
 
+![A throne room gold collector](https://i.imgur.com/Rv0jtb2.png)
+
 ### Negative events
 20 Gold can be stolen from the slums fund in a random end of turn event reported in the blackmarket herald newspaper, this can only happen if the gold is between 20 and 20000, any higher and it won't happen
 
