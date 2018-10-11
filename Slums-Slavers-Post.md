@@ -6,7 +6,7 @@ Slaves are by default sold at 5 gold per head, which is more expensive then the 
 
 If slavery is outlawed then you can visit the ruins of the slavers post in the blackmarket and the slums population will be untouched.
 
-Slavery will be mentioned in every issue of the Blackmarket Herald, the local procedurally generated newspaper, it is reported in a negatively light implying the herald's editors do not like the slavers.
+Slavery will be mentioned in every issue of the Blackmarket Herald, the local procedurally generated newspaper, it is reported in a negative light implying the herald's editors do not like the slavers.
 
 During the century festival the slavers will discount their slaves to 3 gold each, almost 50% off, making them the same price as the slaves in the slavers fort.
 
