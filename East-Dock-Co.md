@@ -4,7 +4,8 @@ Here you can talk to the owner of the company Aerondiir or you can arrange one o
 
 Here are some of the ventures you can run through the company:
 
-* Trade Coal (cost 100 gold, very easy)                                                                                              * Trade Steel Goblets (cost 350 gold, easy)
+* Trade Coal (cost 100 gold, very easy)                                                                                        
+* Trade Steel Goblets (cost 350 gold, easy)
 * Trade Goblin Jewellery (cost 600 gold, easy)
 * Trade Orcish Ale (cost 1500 gold, medium)
 * Trade Mage Tomes (cost 3200 gold, medium)
