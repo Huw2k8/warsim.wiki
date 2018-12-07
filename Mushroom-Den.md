@@ -1,0 +1,1 @@
+The mushroom den is a hidden location in the Blackmarket's Dockrow, its a small ruined building filled with people consuming magic mushrooms.
