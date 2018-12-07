@@ -1,0 +1,1 @@
+The seer of minds is a location in the Blackmarket's Dockrow where a strange fortune tellers gives readings for 100 gold (or during the century festival 50 gold) readings vary but can only be done once per turn.
