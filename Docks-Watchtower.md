@@ -1,0 +1,1 @@
+The Docks watch tower is a location in the Dockrow district, it will only be occupied if there are 150 or more men located in the Blackmarkets garrison. If you own the Blackmarket the tower will have the banner of Aslona across it.
