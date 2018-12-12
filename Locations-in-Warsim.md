@@ -3,4 +3,4 @@ There are many locations to discover through exploration, the exploration screen
 * [Locations of the North](https://github.com/Huw2k8/warsim/wiki/The-Northern-Realm)
 * Locations of the East
 * Locations of the South
-* Locations of the West
+* [Locations of the West](https://github.com/Huw2k8/warsim/wiki/The-Western-Realm)
