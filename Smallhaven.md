@@ -1,0 +1,1 @@
+Smallhaven or Small Haven, is a settlement based in the west, in Denland. The settlement is ruled by [Darmok the Elder](https://github.com/Huw2k8/warsim/wiki/Darmok-The-Elder) and the [Smallhaven Militia](https://github.com/Huw2k8/warsim/wiki/Smallhaven-Militia).
