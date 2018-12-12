@@ -124,3 +124,14 @@ There are various throne room encounters available, some are restricted for cert
 121. Love Cultist
 122. Shallowrock Problems
 123. Random Criminal Encounters
+124. Cursed Frog man
+125. Travelling Poet
+126. Most Ugly face in the land
+127. Re-Establish Dead Kingdom
+128. Young boy gives coin
+129. Market Scum Joiner
+130. Market Scum Joiners
+131. Market Guard Joiner
+132. Market Mercenaries
+133. Market Crier
+134. Goblin Trainer
