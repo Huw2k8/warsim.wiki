@@ -4,6 +4,8 @@ Smallhaven is most notable for it's bright red roof tiles, giving it unique arch
 
 Inside the village of smallhaven you can do a few things, you can recruit units, speak to the village elder, speak to random locals, visit the local tavern, visit the trade post, challenge the champion or take hostile actions against the village.
 
+If you decide to take a tribute from the village you will trigger the chance of a new throne room encounter - [Smallhaven tribute protestor](https://github.com/Huw2k8/warsim/wiki/Throne-Room-Smallhaven-Tribute)
+
 ### The Ox Head Tavern
 
 The Ox Head tavern is a location within the village of Smallhaven, it is similar to other taverns in the game world but it also doubles as a museum of the feats of the tavern's owner, Karald.
