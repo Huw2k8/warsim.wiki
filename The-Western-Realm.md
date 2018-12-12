@@ -11,7 +11,7 @@ The Western realm is one of the four primary realms of the world, The West has 4
 * Magic Theatre
 * Wishing Well
 * Gibbering Monk
-* Smallhaven
+* [Smallhaven](https://github.com/Huw2k8/warsim/wiki/Smallhaven)
 * Magical Fruit Farm
 * Militia Watchtower
 * The Gift Tree
