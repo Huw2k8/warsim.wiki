@@ -1,47 +1,26 @@
-The Ox Head tavern is a village tavern, it is owned by [Eswin Elf-Hater](https://github.com/Huw2k8/warsim/wiki/Eswin-Elf-Hater) and is located in the village of [Smallhaven](https://github.com/Huw2k8/warsim/wiki/Smallhaven) in [Denland](https://github.com/Huw2k8/warsim/wiki/Denland).
+The Ox Head tavern is a village tavern, it is owned by [Eswin Elf-Hater](https://github.com/Huw2k8/warsim/wiki/Eswin-Elf-Hater) and is located in the village of [Smallhaven](https://github.com/Huw2k8/warsim/wiki/Smallhaven) in [Denland](https://github.com/Huw2k8/warsim/wiki/Denland). The Ox Head is mentioned in '[The Comprehensive Tavern Guide](https://github.com/Huw2k8/warsim/wiki/The-Comprehensive-Tavern-Guide)' as the best tavern in the world.
 
-![The Dragon's Kneecap Tavern](https://i.imgur.com/yOuyd2C.png)
+![The Tavern](https://i.imgur.com/0z09H6b.png)
 
 # Drinks
 
 There are two drinks available at the tavern:
 
-* Local Northern Ale (Priced at 2 gold each)
-* [Icewraith Brew](https://github.com/Huw2k8/warsim/wiki/Icewraith-Brew) (Priced at 12 gold each)
-
-It is noted that the Dragon's Kneecap is the most expensive place to get a standard ale in the Blackmarket, with it costing 1 gold in both the Blackrow Tavern and the Pitside Tavern.
+* Local Ale (Priced at 2 gold each)
+* Karald's Strong Brewed Ale (Priced at 3 gold each) (this a special reskin of Strong Northern Ale)
 
 # Things to do
 
-There are several things to do in the Dragon's Kneecap:
+There are several things to do in the Ox head:
 
 * You can drink one of the two drinks for sale (with multiple random events possible)
-* You can speak to the Bartender (11 unique dialogues)
+* You can speak to the Bartender (6 unique dialogues)
 * You can speak to a customer (many random unique dialogues)
-* You can start the ['Blackmarket Pub Crawl'](https://github.com/Huw2k8/warsim/wiki/Blackmarket-Pub-Crawl) here 
-* You can watch a Brawl (and hire the winner if you wish)
-* You can watch a [Goblin Dancer](https://github.com/Huw2k8/warsim/wiki/Goblin-Dancer)
-* You can play a game called [Dragon, Wench, Knight](https://github.com/Huw2k8/warsim/wiki/Dragon-Wench-Knight)
-* You can watch a performance by the ['Wild Skalds'](https://github.com/Huw2k8/warsim/wiki/Wild-Skalds) travelling band
-
-# Dragon's Kneecap World-Events and Reactions
-
-The Dragon's Kneecap can be effected by many different world events, if the Blackmarket is under a goblin ban then the Dancing goblin will not be available, and the Blackmarket pub crawl poster will be slightly longer and will say 'and no goblins!' on it.
-
-The Wild Skalds band will only appear in the Dragon's Kneecap once every fifth year, so the year 80, 85, 90, and so on.
-
-If you own the Blackmarket [Eswin Elf-Hater](https://github.com/Huw2k8/warsim/wiki/Eswin-Elf-Hater)'s response to 'Who runs the Blackmarket?' will be 'Well, It's you? is this a trick question.'
-
-During the Century festival the tavern will undergo several changes, the intro dialogue will be different, saying 'you enter the Dragon's Kneecap, a small tavern tucked away between the guildhalls, the Tavern's owner welcomes you 'Hail friend, happy century to you!'
-
-Eswin will also have a different introduction when you greet him to speak to him, and a new question will be available 'Tell me about the Century Festival'.
-
-You also will be unable to watch a brawl here during century festival as everyone is in good spirits and will instead get the following screen.
-
-![Two men shaking hands](https://i.imgur.com/qbuZjuE.png)
+* You can look at the Ox head (the namesake of the tavern)
+* You can enter Karald's Trophy Room (10 gold entry)
+* You can play Rock, paper, scissors
+* You can listen to a reading of 'The Goblin's Tale' (a local story)
 
 # Trivia
 
-The Dragon's Kneecap Tavern was named in reference to the tavern in the cancelled pilot series '[Korgoth of Barbaria](https://www.dailymotion.com/video/xnfdy)', in the intro to the episode a bunch of goblins stand outside of a tavern called the 'The Whores Nipple' with a man claiming the sign was mispelt and the tavern is actually called 'The Dragon's Kneecap'
-
-![A screenshot of the moment in the episode](https://i.imgur.com/gG36pzT.png)
+The Ox head was added much later than the rest of Smallhaven village, it was added to make the village feel more fun
