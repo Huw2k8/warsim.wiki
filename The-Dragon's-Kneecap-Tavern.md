@@ -43,3 +43,5 @@ You also will be unable to watch a brawl here during century festival as everyon
 # Trivia
 
 The Dragon's Kneecap Tavern was named in reference to the tavern in the cancelled pilot series '[Korgoth of Barbaria](https://www.dailymotion.com/video/xnfdy)', in the intro to the episode a bunch of goblins stand outside of a tavern called the 'The Whores Nipple' with a man claiming the sign was mispelt and the tavern is actually called 'The Dragon's Kneecap'
+
+![A screenshot of the moment in the episode](https://i.imgur.com/gG36pzT.png)
