@@ -6,3 +6,4 @@ The rules are simple:
 * Wench beats Knight
 * Knight beats Dragon
 
+https://i.imgur.com/zBy0SX0.png
