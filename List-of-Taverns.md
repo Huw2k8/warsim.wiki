@@ -24,6 +24,6 @@ These are the 15 currently available taverns, and one ruined tavern in Warsim.
 
 # Western Taverns
 
-* Ox Head (Smallhaven, Denland)
+* [The Ox Head](https://github.com/Huw2k8/warsim/wiki/The-Ox-Head) (Smallhaven, Denland)
 * Human's Toe Tavern (Market District, Goblinwood, Wildwood)
 * Rusty Dagger Inn (Warriors District, Goblinwood, Wildwood)
