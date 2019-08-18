@@ -12,3 +12,7 @@ Drinking an Icewraith brew will give you one of 10 random outcomes:
 * 1 of them will result in no change to Drunk Level
 
 And each has a different unique flavour text.
+
+# Other Information
+
+The Icewraith Brew is the join most alcoholic drink alongside the Strong Northern Ale in Icewatch Tavern. The drink is the first drink required to begin the unmarked sidequest 'Blackmarket Pub Crawl', the drink is named after the Icewraith npcs from Elderscrolls V: Skyrim but was originally going to be called Icewatch Brew named after the Icewatch Tavern.
