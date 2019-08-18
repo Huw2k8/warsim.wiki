@@ -6,7 +6,7 @@ The Dragon's Kneecap was the second Tavern made in the game after [The Thickbloo
 
 There are two drinks available at the tavern:
 
-* Local Northern Ale (Priced at 2 gold each)
+* [Local Northern Ale](https://github.com/Huw2k8/warsim/wiki/Standard-Ale) (Priced at 2 gold each)
 * [Icewraith Brew](https://github.com/Huw2k8/warsim/wiki/Icewraith-Brew) (Priced at 12 gold each)
 
 It is noted that the Dragon's Kneecap is the most expensive place to get a standard ale in the Blackmarket, with it costing 1 gold in both the Blackrow Tavern and the Pitside Tavern.
