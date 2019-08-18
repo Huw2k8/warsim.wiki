@@ -1,4 +1,4 @@
-Karald, or Karald One-Eye is an ex-adventurer and tavern owner, owner of the Ox Head Tavern in the village of Smallhaven.
+Karald, or Karald One-Eye is an ex-adventurer and tavern owner, owner of [the Ox Head Tavern](https://github.com/Huw2k8/warsim/wiki/The-Ox-Head) in the village of [Smallhaven](https://github.com/Huw2k8/warsim/wiki/Smallhaven) in [Denland](https://github.com/Huw2k8/warsim/wiki/Denland)
 
 ![](https://i.imgur.com/65dyukr.png)
 
