@@ -16,7 +16,7 @@ There are two drinks available at the tavern:
 There are several things to do in the Ox head:
 
 * You can drink one of the two drinks for sale (with multiple random events possible)
-* You can speak to the Bartender (6 unique dialogues)
+* You can speak to the Bartender (7 unique dialogues)
 * You can speak to a customer (many random unique dialogues)
 * You can look at the Ox head (the namesake of the tavern)
 * You can enter [Karald's Trophy Room](https://github.com/Huw2k8/warsim/wiki/Karalds-Trophy-Room) (10 gold entry)
