@@ -6,7 +6,7 @@ The Ox Head tavern is a village tavern, it is owned by [Karald One-Eye](https://
 
 There are two drinks available at the tavern:
 
-* Local Ale (Priced at 2 gold each)
+* [Local Ale](https://github.com/Huw2k8/warsim/wiki/Standard-Ale) (Priced at 2 gold each)
 * Karald's Strong Brewed Ale (Priced at 3 gold each) (this a special reskin of Strong Northern Ale)
 
 # Things to do
