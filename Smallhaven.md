@@ -8,7 +8,7 @@ If you decide to take a tribute from the village you will trigger the chance of 
 
 ### The Ox Head Tavern
 
-The Ox Head tavern is a location within the village of Smallhaven, it is similar to other taverns in the game world but it also doubles as a museum of the feats of the tavern's owner, Karald.
+[The Ox Head tavern](https://github.com/Huw2k8/warsim/wiki/The-Ox-Head) is a location within the village of Smallhaven, it is similar to other taverns in the game world but it also doubles as a museum of the feats of the tavern's owner, Karald.
 
 Inside the tavern you may play 'Rock, Paper, Scissors', listen to a reading of a popular local tale, gaze at the famed Ox's head, or pay 10 gold to enter Karald's Trophy room. you may also speak to Karald personally, as well as any of the patrons of the tavern.
 
