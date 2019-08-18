@@ -6,4 +6,14 @@ The rules are simple:
 * Wench beats Knight
 * Knight beats Dragon
 
-https://i.imgur.com/zBy0SX0.png
+Pre-game screen
+![](https://i.imgur.com/1y8zagL.png)
+
+Before a battle
+![](https://i.imgur.com/zBy0SX0.png)
+
+Knight vs Knight
+![](https://i.imgur.com/q1bz5LB.png)
+
+Knight vs Dragon
+![](https://i.imgur.com/7xpBKgo.png)
