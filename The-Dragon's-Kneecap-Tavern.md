@@ -18,11 +18,11 @@ There are several things to do in the Dragon's Kneecap:
 * You can drink one of the two drinks for sale (with multiple random events possible)
 * You can speak to the Bartender (11 unique dialogues)
 * You can speak to a customer (many random unique dialogues)
-* You can start the 'Blackmarket Pub Crawl' here 
+* You can start the ['Blackmarket Pub Crawl'](https://github.com/Huw2k8/warsim/wiki/Blackmarket-Pub-Crawl) here 
 * You can watch a Brawl (and hire the winner if you wish)
-* You can watch a Goblin Dancer
-* You can play a game called Dragon Wench Knight
-* You can watch a performance by the 'Wild Skalds' travelling band
+* You can watch a [Goblin Dancer](https://github.com/Huw2k8/warsim/wiki/Goblin-Dancer)
+* You can play a game called [Dragon, Wench, Knight](https://github.com/Huw2k8/warsim/wiki/Dragon-Wench-Knight)
+* You can watch a performance by the ['Wild Skalds'](https://github.com/Huw2k8/warsim/wiki/Wild-Skalds) travelling band
 
 # Dragon's Kneecap World-Events and Reactions
 
@@ -30,7 +30,7 @@ The Dragon's Kneecap can be effected by many different world events, if the Blac
 
 The Wild Skalds band will only appear in the Dragon's Kneecap once every fifth year, so the year 80, 85, 90, and so on.
 
-If you own the Blackmarket Eswin Elf-Hater's response to 'Who runs the Blackmarket?' will be 'Well, It's you? is this a trick question.'
+If you own the Blackmarket [Eswin Elf-Hater](https://github.com/Huw2k8/warsim/wiki/Eswin-Elf-Hater)'s response to 'Who runs the Blackmarket?' will be 'Well, It's you? is this a trick question.'
 
 During the Century festival the tavern will undergo several changes, the intro dialogue will be different, saying 'you enter the Dragon's Kneecap, a small tavern tucked away between the guildhalls, the Tavern's owner welcomes you 'Hail friend, happy century to you!'
 
