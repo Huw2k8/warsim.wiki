@@ -1,0 +1,13 @@
+Karald, or Karald One-Eye is an ex-adventurer and tavern owner, owner of the Ox Head Tavern in the village of Smallhaven.
+
+![](https://i.imgur.com/65dyukr.png)
+
+# Trivia
+
+* Karald has his own drink 'Karald's Strong Brewed Ale'
+* Karald battled against the Orcs of Fort Gorthmek (and lost)
+* Karald singlehandedly slew a reaving minotaur
+* Karald was blinded by the sharpnel of a smashed minotaur tooth as the minotaurs head fell to the ground
+* Karald has an Iron Bowl trophy meaning he won at least 5 fights in the Brawl pit in the North
+* Karald and a band of mercenaries killed a demon named 'Xeelor'
+* Karald took the eye of a reaving goblin chief
