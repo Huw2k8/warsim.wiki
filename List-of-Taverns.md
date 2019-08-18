@@ -2,10 +2,10 @@ These are the 15 currently available taverns in Warsim.
 
 # Northern Taverns
 
-* [The Dragons Kneecap (Guildrow, Blackmarket, Near North)](https://github.com/Huw2k8/warsim/wiki/The-Dragon's-Kneecap-Tavern)
+* [The Dragons Kneecap](https://github.com/Huw2k8/warsim/wiki/The-Dragon's-Kneecap-Tavern) (Guildrow, Blackmarket, Near North)
 * The Blackrow Tavern (Blackrow, Blackmarket, Near North)
 * The Pitside Tavern (Fighter's District, Blackmarket, Near North)
-* [The Thickblood Tavern (Near North)](https://github.com/Huw2k8/warsim/wiki/The-Thickblood-Tavern)
+* [The Thickblood Tavern](https://github.com/Huw2k8/warsim/wiki/The-Thickblood-Tavern) (Near North)
 * The Ice Watch Tavern (Ruins of Icewatch Keep, Far North)
 
 # Eastern Taverns
