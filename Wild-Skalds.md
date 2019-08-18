@@ -10,3 +10,5 @@ The Wild Skalds are a travelling band and an entertainment event that can be vie
 
 Here's the introductory screen to the band in [The Dragons Kneecap](https://github.com/Huw2k8/warsim/wiki/The-Dragon's-Kneecap-Tavern)
 ![](https://i.imgur.com/4z826ee.png)
+
+The band play a song from old times about defeating demons and merry men.
