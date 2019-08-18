@@ -8,6 +8,7 @@ There are several drinks available in the Taverns of the world, these include th
 * Local Salty Ale (Between 1-2 gold)
 * Local Goblin Ale (1 gold)
 * Imported Human Ale (4 gold)
+* Karald's Strong Brewed Ale (3 gold) (same as Strong Northern Ale)
 
 # Exotic Ale Stall Imports
 
