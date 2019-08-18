@@ -5,6 +5,7 @@ The Wild Skalds are a travelling band and an entertainment event that can be vie
 * As a hired musical act in your throne room (costs 300 gold) (**)
 
 *Only inside the Dragon's Kneecap if it's a 5th year (80, 85, 90, and so on)
+
 **Only inside throne room entertainment if you have a Grand Throne Room or higher
 
 Here's the introductory screen to the band in [The Dragons Kneecap](https://github.com/Huw2k8/warsim/wiki/The-Dragon's-Kneecap-Tavern)
