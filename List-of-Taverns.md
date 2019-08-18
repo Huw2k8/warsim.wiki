@@ -1,4 +1,4 @@
-These are the 15 currently available taverns in Warsim.
+These are the 15 currently available taverns, and one ruined tavern in Warsim.
 
 # Northern Taverns
 
