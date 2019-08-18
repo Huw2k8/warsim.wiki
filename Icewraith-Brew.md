@@ -1,4 +1,4 @@
-Icewraith brew is the most expensive drink in the game at 12 gold per drink, it can be found in the Dragon's Kneecap Tavern in the [Guildrow](https://github.com/Huw2k8/warsim/wiki/Guildrow) district of the [Blackmarket](https://github.com/Huw2k8/warsim/wiki/The-Blackmarket).
+Icewraith brew is the most expensive drink in the game at 12 gold per drink, it can be found in the [Dragon's Kneecap Tavern](https://github.com/Huw2k8/warsim/wiki/The-Dragon's-Kneecap-Tavern) in the [Guildrow](https://github.com/Huw2k8/warsim/wiki/Guildrow) district of the [Blackmarket](https://github.com/Huw2k8/warsim/wiki/The-Blackmarket).
 
 ![Icewraith Brew](https://i.imgur.com/cAHT5El.png)
 
