@@ -1,4 +1,4 @@
-The Dragon's Kneecap was the second Tavern made in the game after the Thickblood Tavern, it is owned by Eswin Elf-Hater and is located in the Guildrow district of the Blackmarket.
+The Dragon's Kneecap was the second Tavern made in the game after [The Thickblood Tavern](https://github.com/Huw2k8/warsim/wiki/The-Thickblood-Tavern), it is owned by [Eswin Elf-Hater](https://github.com/Huw2k8/warsim/wiki/Eswin-Elf-Hater) and is located in the [Guildrow](https://github.com/Huw2k8/warsim/wiki/Guildrow) district of the [Blackmarket](https://github.com/Huw2k8/warsim/wiki/The-Blackmarket).
 
 ![The Dragon's Kneecap Tavern](https://i.imgur.com/yOuyd2C.png)
 
