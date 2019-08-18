@@ -1,4 +1,4 @@
-The Ox Head tavern is a village tavern, it is owned by [Eswin Elf-Hater](https://github.com/Huw2k8/warsim/wiki/Eswin-Elf-Hater) and is located in the village of [Smallhaven](https://github.com/Huw2k8/warsim/wiki/Smallhaven) in [Denland](https://github.com/Huw2k8/warsim/wiki/Denland). The Ox Head is mentioned in '[The Comprehensive Tavern Guide](https://github.com/Huw2k8/warsim/wiki/The-Comprehensive-Tavern-Guide)' as the best tavern in the world.
+The Ox Head tavern is a village tavern, it is owned by [Karald One-Eye](https://github.com/Huw2k8/warsim/wiki/Karald) and is located in the village of [Smallhaven](https://github.com/Huw2k8/warsim/wiki/Smallhaven) in [Denland](https://github.com/Huw2k8/warsim/wiki/Denland). The Ox Head is mentioned in '[The Comprehensive Tavern Guide](https://github.com/Huw2k8/warsim/wiki/The-Comprehensive-Tavern-Guide)' as the best tavern in the world.
 
 ![The Tavern](https://i.imgur.com/0z09H6b.png)
 
