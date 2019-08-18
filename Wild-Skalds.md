@@ -12,3 +12,7 @@ Here's the introductory screen to the band in [The Dragons Kneecap](https://gith
 ![](https://i.imgur.com/4z826ee.png)
 
 The band play a song from old times about defeating demons and merry men.
+
+# Trivia
+
+The wild skalds song was recorded by Warsim's developer Huw Millward by recording his voice and layering it multiple times over itself in Audacity.
