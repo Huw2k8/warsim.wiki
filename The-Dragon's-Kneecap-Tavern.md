@@ -26,11 +26,20 @@ There are several things to do in the Dragon's Kneecap:
 
 # Dragon's Kneecap World-Events and Reactions
 
-Ban goblins = no goblin dancer
-travelling band
-century celebration
-eswin dialogue if you own the market
+The Dragon's Kneecap can be effected by many different world events, if the Blackmarket is under a goblin ban then the Dancing goblin will not be available, and the Blackmarket pub crawl poster will be slightly longer and will say 'and no goblins!' on it.
+
+The Wild Skalds band will only appear in the Dragon's Kneecap once every fifth year, so the year 80, 85, 90, and so on.
+
+If you own the Blackmarket Eswin Elf-Hater's response to 'Who runs the Blackmarket?' will be 'Well, It's you? is this a trick question.'
+
+During the Century festival the tavern will undergo several changes, the intro dialogue will be different, saying 'you enter the Dragon's Kneecap, a small tavern tucked away between the guildhalls, the Tavern's owner welcomes you 'Hail friend, happy century to you!'
+
+Eswin will also have a different introduction when you greet him to speak to him, and a new question will be available 'Tell me about the Century Festival'.
+
+You also will be unable to watch a brawl here during century festival as everyone is in good spirits and will instead get the following screen.
+
+![Two men shaking hands](https://i.imgur.com/qbuZjuE.png)
 
 # Trivia
 
-The Dragon's Kneecap Tavern was named in reference to the tavern in the cancelled pilot series 'Korgoth of Barbaria' 
+The Dragon's Kneecap Tavern was named in reference to the tavern in the cancelled pilot series '[Korgoth of Barbaria](https://www.dailymotion.com/video/xnfdy)', in the intro to the episode a bunch of goblins stand outside of a tavern called the 'The Whores Nipple' with a man claiming the sign was mispelt and the tavern is actually called 'The Dragon's Kneecap'
