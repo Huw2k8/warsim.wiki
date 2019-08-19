@@ -1,4 +1,4 @@
-Blackmarket Assassination is an unmarked quest started by speaking to the Cloaked man in the Blackrow Tavern in the Blackmarket.
+Blackmarket Assassination is an unmarked quest started by speaking to the [Cloaked man](https://github.com/Huw2k8/warsim/wiki/Cloaked-Man-Blackrow) in the [Blackrow Tavern](https://github.com/Huw2k8/warsim/wiki/Blackrow-Tavern) in the Blackmarket.
 
 # Criteria
 
@@ -13,6 +13,9 @@ The quest cannot happen if you have a chaos orb placed in the walls of the Black
 * Place the other at the Monument of Kings
 * Place 10'000 gold outside the burned shacks
 * The quest is complete and at the end of the turn the current incumbent of the Blackmarket will be assassinated
+
+Here's the Cloaked man giving the instructions.
+![](https://i.imgur.com/DtuhuIn.png)
 
 # Other Information
 
