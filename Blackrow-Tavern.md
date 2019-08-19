@@ -25,7 +25,7 @@ There are several things to do in the Blackrow Tavern:
 # Quests
 
 * You can continue the unmarked quest ['Blackmarket Pub Crawl'](https://github.com/Huw2k8/warsim/wiki/Blackmarket-Pub-Crawl) here by drinking two standard ales (after drinking a Icewraith Brew and two ales in the Dragon's Kneecap)
-* You can start the quest 'Blackmarket Assassination' here by speaking to the Cloaked Man
+* You can start the quest '[Blackmarket Assassination](https://github.com/Huw2k8/warsim/wiki/Blackmarket-Assassination)' here by speaking to the [Cloaked Man](https://github.com/Huw2k8/warsim/wiki/Cloaked-Man-Blackrow)
 
 # Blackrow Tavern World-Events and Reactions
 
