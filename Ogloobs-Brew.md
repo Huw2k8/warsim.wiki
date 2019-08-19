@@ -1,19 +1,13 @@
 Ogloob's Special Brew is a unique drink found only in the [Blackrow Tavern](https://github.com/Huw2k8/warsim/wiki/Blackrow-Tavern) in the [Blackrow](https://github.com/Huw2k8/warsim/wiki/Guildrow) district of the [Blackmarket](https://github.com/Huw2k8/warsim/wiki/The-Blackmarket).
 
-[Ogloob the Ogre](https://github.com/Huw2k8/warsim/wiki/Ogloob)
+It is brewed by the Blackrow Taverns owner [Ogloob the Ogre](https://github.com/Huw2k8/warsim/wiki/Ogloob) and is described through the game text as having numerous gross ingredients (toenails, hair, hair covered skin patches, a goblins toe, a human finger tip, a pigs ear, and so on) however also tasting acceptable.
 
 ![](https://i.imgur.com/toqTVS6.png)
 
 # Drinking Effects
 
-Drinking an Icewraith brew will give you one of 10 random outcomes:
-
-* 7 of them will result in +1 Drunk Level
-* 1 of them will result in +2 Drunk Level
-* 2 of them will result in no change to Drunk Level
-
-And each has a different unique flavour text.
+Ogloob's Brew is the only drink in the game with consistent alcohol content, each drink you have will always give you +2 Drunk level, however there are still 10 different texts for drinking the brew.
 
 # Other Information
 
-This is the most standard drink in the game and was the first and default drink added until it was decided to add variance to the drink selection in game.
+The drink was added to the game to spice up Ogloob's offerings, he was originally going to be left selling just ale but it was decided that as his personality was interesting, his tavern should be too!
