@@ -18,7 +18,7 @@ There are several things to do in the Blackrow Tavern:
 * You can speak to a customer (many random unique dialogues)
 * You can continue the ['Blackmarket Pub Crawl'](https://github.com/Huw2k8/warsim/wiki/Blackmarket-Pub-Crawl) here 
 * You can watch a Brawl (and hire the winner if you wish)
-* You can pay the dice game '[12](https://github.com/Huw2k8/warsim/wiki/dicegame12)'
+* You can pay the dice game '[12](https://github.com/Huw2k8/warsim/wiki/'12'-The-Dice-Game)'
 * You can view the strange statue
 * You can speak to the local [Blackrow Slaver](https://github.com/Huw2k8/warsim/wiki/Blackrow-Slaver)
 
