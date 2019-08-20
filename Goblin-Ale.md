@@ -12,3 +12,7 @@ Drinking a Salty ale will give you one of 10 random outcomes:
 * 6 of them will result in no change to drunk level
 
 And each has a different unique flavour text.
+
+# Trivia
+
+Goblin ale uses a smaller graphic for the mug compared to the other drinks, originally it was the same as a standard ale but coloured green however this was changed during development.
