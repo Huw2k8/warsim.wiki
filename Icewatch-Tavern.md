@@ -11,7 +11,7 @@ The Icewatch Tavern has only one drink, the joint strongest drink in the game, [
 There are several things to do in the Humans Toe Tavern:
 
 * You can have a drink (a bunch of random possible events)
-* You can speak to the Bartender (4 unique dialogues)
+* You can speak to the Bartender (5 unique dialogues)
 * You can speak to a customer (many random unique dialogues)
 * You can watch a Brawl (and possibly hire the winner of the brawl as a champion)
 * You can Listen to the local bard playing '[Icewatch Song](https://github.com/Huw2k8/warsim/wiki/Icewatch-Song)'
