@@ -20,6 +20,7 @@ There are several things to do in the Blackrow Tavern:
 * You can watch a Brawl (and hire the winner if you wish)
 * You can pay the dice game '[12](https://github.com/Huw2k8/warsim/wiki/'12'-The-Dice-Game)'
 * You can view the strange statue
+* You can step back and look at the bar in full to appreciate just how big Ogloob is
 * You can speak to the local [Blackrow Slaver](https://github.com/Huw2k8/warsim/wiki/Blackrow-Slaver)
 
 # Quests
