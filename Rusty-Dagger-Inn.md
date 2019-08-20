@@ -21,3 +21,5 @@ There are several things to do in the Humans Toe Tavern:
 # Trivia
 
 If you watch a brawl, speak to the bartender, or use the vomit hole, the bartender will say his classic phrase 'Me no speak human good, only pour drink'
+
+![](https://i.imgur.com/wgIEcOX.png)
