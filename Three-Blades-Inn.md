@@ -20,3 +20,7 @@ There are a handful of things to do in the Three Blades Inn:
 # Secrets
 
 If you speak to Doran and ask him 'Tell me about this Tavern' he will prompt you to speak to his father, taking you to dialogue with [Diran the Old](https://github.com/Huw2k8/warsim/wiki/Diran-the-Old).
+
+# Trivia
+
+The Inn was founded by the gold earned selling an obsidian sword and a blood-iron sword won in a bet, the counter stake on the bet was the sword of [Diran the Old](https://github.com/Huw2k8/warsim/wiki/Diran-the-Old), hence the name, the Three Blades Inn.
