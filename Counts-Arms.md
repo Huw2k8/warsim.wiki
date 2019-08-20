@@ -6,4 +6,4 @@ The tavern is marked as destroyed during a brawl in the docks over ship docking 
 
 The Count's Arms is a reference to the tavern of the same name in Elder Scrolls IV: Oblivion
 
-![](https://elderscrolls.fandom.com/wiki/File:The_Count%27s_Arms.jpg)
+![](https://i.imgur.com/vY0Y3M6.jpg)
