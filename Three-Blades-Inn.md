@@ -1,6 +1,6 @@
 The Three Blades Inn is a tavern nested in the Adventurer's district of the Artifact Market, it is owned by [Doran the Dim](https://github.com/Huw2k8/warsim/wiki/Doran-the-Dim).
 
-![The Tavern](https://i.imgur.com/1TBFFy7.png)
+![The Tavern](https://i.imgur.com/j0sPCWF.png)
 
 # Drinks
 
