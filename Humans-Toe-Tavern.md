@@ -1,4 +1,4 @@
-The Humans Toe Tavern is the biggest tavern in Goblinwood and is located in the market district of Goblinwood. It is watched over by a goblin known as Gboo. The tavern is shaped like a human's toe.
+The Humans Toe Tavern is the biggest tavern in Goblinwood and is located in the market district of Goblinwood. It is watched over by a goblin known as [Gboo](https://github.com/Huw2k8/warsim/wiki/Gboo). The tavern is shaped like a human's toe.
 
 ![The Tavern](https://i.imgur.com/C7zNqc2.png)
 
