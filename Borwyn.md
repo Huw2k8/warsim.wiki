@@ -3,3 +3,7 @@ Borwyn the Skullstomper is the tavern keep of the [Icewatch Tavern](https://gith
 He has 5 unique dialogues.
 
 ![](https://i.imgur.com/2TS1EFr.png)
+
+# Trivia
+
+Borwyn is the only character in the game with a mohican
