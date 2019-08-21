@@ -22,21 +22,36 @@ There are several things to do at the Thickblood Tavern:
 * You can view the blade of clan thickblood
 * You can buy the tavern and run it yourself
 * You can try to hire some local bandits
+* Attack the tavern
 
 The thickblood blade
 ![](https://i.imgur.com/YpBn2Hx.png)
 
+# Hiring Bandits
 
-
-# Speaking to the Bartender
-Speaking to the bartender allows you to ask four questions, you can ask about rumours, the history of the tavern, to buy the tavern and to close the tavern down, to buy the tavern you must pay 45000 gold and after this Ulfberth will disappear forever and the tavern will be yours.
-
-# Hire Bandits
 You may hire bandits from the Thickblood tavern as long as you don't have a public opinion of over 35 and dont have the bandit scourge law active, the bandits cost 40 gold each and you can buy as many as are available.
 
+# Attacking the Thickblood Tavern
+
+Attacking the Thickblood tavern is no easy task, firstly if Fort Northwatch stands independent and has more than 100 men, half of them will come to defend the Thickblood tavern.
+
+As well as a random number between 5-104 Thickblood Wildermen, between 2 and 21 Thickblood mercenaries, and between 20 and 269 misc Thickblood supporters.
+
+Any unhired Thickblood bandits will also take part in the fight as well.
+
+**Thickblood Tavern Units**
+  
+  Thickblood Tavernguard
+  Thickblood Clan-Claimer
+
 # Owning the Tavern
-If you own the black market you can upgrade it which dynamically changes the graphic for the tavern as well as increases the income, the income is based on the number of patrons you get each turn which varies depending on a number of factors, these are, the number of lands you hold, the upgrades you have and several random factors, you will get this income automatically every turn
+
+It is possible to buy and run the Thickblood tavern yourself, to do so you must speak to the bartender and pay 45'000 gold coins, afterwhich the tavernkeeper will disappear and the tavern will be yours.
+
+
 
 # Trivia
 
 The tavern keep 'Ulfberth the Unyeilding' is a light reference to Uthgerd the Unbroken from skyrim.
+
+The Thickblood tavern is the only bar that can be attacked directly.
