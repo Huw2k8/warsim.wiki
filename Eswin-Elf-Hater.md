@@ -6,3 +6,6 @@ There is a 1 in 25 chance that Eswin will appear as a special fighter in the Dra
 
 Eswin appearing for a brawl
 ![](https://i.imgur.com/3Xa8kHX.png)
+
+Eswin can also appear in the throne room's celebration event if you own the Blackmarket
+![](https://i.imgur.com/uJH1FrA.png)
