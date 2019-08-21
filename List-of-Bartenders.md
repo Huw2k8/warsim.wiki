@@ -1,0 +1,1 @@
+There are 15 taverns in Warsim and most of them have bartenders each with their own personalities and dialogues, some appear in special events and so on.
