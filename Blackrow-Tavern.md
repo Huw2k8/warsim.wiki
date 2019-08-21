@@ -1,4 +1,4 @@
-The Blackrow Tavern is noted as the seediest tavern in the Blackmarket, it is owned by [Ogloob the Ogre](https://github.com/Huw2k8/warsim/wiki/Ogloob) and is located in the [Blackrow](https://github.com/Huw2k8/warsim/wiki/Guildrow) district of the [Blackmarket](https://github.com/Huw2k8/warsim/wiki/The-Blackmarket).
+The Blackrow Tavern is noted as the seediest tavern in the Blackmarket, it is owned by [Ogloob the Ogre](https://github.com/Huw2k8/warsim/wiki/Ogloob) and is located in the [Blackrow](https://github.com/Huw2k8/warsim/wiki/Blackrow) district of the [Blackmarket](https://github.com/Huw2k8/warsim/wiki/The-Blackmarket).
 
 ![The Tavern](https://i.imgur.com/37UDswM.png)
 
