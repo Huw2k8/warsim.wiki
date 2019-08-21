@@ -6,7 +6,7 @@ There are 15 taverns in Warsim and most of them have bartenders each with their 
 * [Ogloob the Ogre](https://github.com/Huw2k8/warsim/wiki/Ogloob) is the bartender of [The Blackrow Tavern](https://github.com/Huw2k8/warsim/wiki/Blackrow-Tavern)
 * There is no bartender for [The Count's Arms](https://github.com/Huw2k8/warsim/wiki/Counts-Arms) as it's a ruin.
 * [Rass](https://github.com/Huw2k8/warsim/wiki/Rass) is the bartender of [The Pitside Tavern](https://github.com/Huw2k8/warsim/wiki/Pitside-Tavern)
-* [The Thickblood Tavern](https://github.com/Huw2k8/warsim/wiki/The-Thickblood-Tavern)
+* [Ulfberth the Unyeilding](https://github.com/Huw2k8/warsim/wiki/Ulfberth) is the bartender of [The Thickblood Tavern](https://github.com/Huw2k8/warsim/wiki/The-Thickblood-Tavern)
 * [Borwyn the Skullstomper](https://github.com/Huw2k8/warsim/wiki/Borwyn) is the bartender of [The Ice Watch Tavern](https://github.com/Huw2k8/warsim/wiki/Icewatch-Tavern)
 
 # Eastern Taverns
