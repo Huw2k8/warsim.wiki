@@ -40,8 +40,31 @@ Drunk events are things that happen while drinking in game. Once you've had a dr
 * You rest your head for a moment (must be drunk level 6 or higher)
 * You blackout (must be drunk level 8 or higher)
 * Someone spills a drink on you
+* A local takes notice of you (anywhere but Sandman tavern, Shaian taverns and Village taverns)
 
 # Blackout Events
 
+Blackout events are things that happen to you if you get the 'blackout' drunk event.
+
+* You awake and hear you slew one of your guards in a rage
+* You awake and hear you slew a peasant man in a rage
+* You awake and hear that you got naked and ran around
+* You awake and hear that you climbed a high point and drunkenly sang
+* You awake and hear that you tried to fight everyone
+
 # Sleeping Events
 
+Sleeping events are things that happen to you if you get the 'fall asleep' or 'rest your head' drunk events.
+
+* You wake up and life has gone on around you
+* You awake protected by 3 goblins (only in goblin taverns)
+* You awake protected by 3 Shaian guards (only in shaian taverns)
+* You awake protected by 3 locals
+* You awake with a lighter purse and a heavier head
+* You awake with a nasty note from a pickpocket who saw you had no gold
+* Local tells you 'you can't sleep here my lord'
+* Mysterious touch wakes you up but no one is there
+* Awoken by a goblin poking you in the face
+* You awake next to a big lady troll
+* You awake with a blanket over you
+* You awake holding a random artifact of random value
