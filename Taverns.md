@@ -1,5 +1,6 @@
-# Taverns and Drinking in the World of Warsim
 ![](https://i.imgur.com/2iAbwJv.png)
+
+# Taverns and Drinking in the World of Warsim
 
 The world of Warsim is home to 15 different taverns, each with their own special features and dialouges, bartenders and drinks.
 
