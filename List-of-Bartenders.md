@@ -11,19 +11,19 @@ There are 15 taverns in Warsim and most of them have bartenders each with their 
 
 # Eastern Taverns
 
-* [Silver Staff Tavern](https://github.com/Huw2k8/warsim/wiki/Silver-Staff-Tavern) (Main Trade Quarter, Artifact Market, Farrad Desert)
-* [Three Blades Inn](https://github.com/Huw2k8/warsim/wiki/Three-Blades-Inn) (Adventurer's Quarter, Artifact Market, Farrad Desert)
+* [Nugmeek the Elflike](https://github.com/Huw2k8/warsim/wiki/Nugmeek) is the bartender of the [Silver Staff Tavern](https://github.com/Huw2k8/warsim/wiki/Silver-Staff-Tavern)
+* [Doran the Dim](https://github.com/Huw2k8/warsim/wiki/Doran-the-Dim) is the bartender of the [Three Blades Inn](https://github.com/Huw2k8/warsim/wiki/Three-Blades-Inn)
 
 # Southern Taverns
 
-* [Sandman Tavern](https://github.com/Huw2k8/warsim/wiki/Sandman-Tavern) (Assurak Village, Oasis)
-* [Shades Bloom](https://github.com/Huw2k8/warsim/wiki/Shades-Bloom) Tavern (Baiaa, The Drylands)
-* [Thundil Tavern](https://github.com/Huw2k8/warsim/wiki/Thundil-Tavern) has only a hanging corpse, no bartender.
-* [The Fighting Coastman](https://github.com/Huw2k8/warsim/wiki/Fighting-Coastman) (Shaian, The South Coast)
-* [Shaian Tavern](https://github.com/Huw2k8/warsim/wiki/Shaian-Tavern) (Shaian, The South Coast)
+* [Sandman Tavern](https://github.com/Huw2k8/warsim/wiki/Sandman-Tavern)
+* [Shades Bloom Tavern](https://github.com/Huw2k8/warsim/wiki/Shades-Bloom)
+* [Thundil Tavern](https://github.com/Huw2k8/warsim/wiki/Thundil-Tavern)
+* [The Fighting Coastman](https://github.com/Huw2k8/warsim/wiki/Fighting-Coastman)
+* [Shaian Tavern](https://github.com/Huw2k8/warsim/wiki/Shaian-Tavern)
 
 # Western Taverns
 
-* [The Ox Head](https://github.com/Huw2k8/warsim/wiki/The-Ox-Head) (Smallhaven, Denland)
-* [Human's Toe Tavern](https://github.com/Huw2k8/warsim/wiki/Humans-Toe-Tavern) (Market District, Goblinwood, Wildwood)
-* [Rusty Dagger Inn](https://github.com/Huw2k8/warsim/wiki/Rusty-Dagger-Inn) (Warriors District, Goblinwood, Wildwood)
+* [The Ox Head](https://github.com/Huw2k8/warsim/wiki/The-Ox-Head)
+* [Human's Toe Tavern](https://github.com/Huw2k8/warsim/wiki/Humans-Toe-Tavern)
+* [Rusty Dagger Inn](https://github.com/Huw2k8/warsim/wiki/Rusty-Dagger-Inn)
