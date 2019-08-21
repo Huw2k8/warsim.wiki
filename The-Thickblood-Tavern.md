@@ -55,8 +55,13 @@ Any unhired Thickblood bandits will also take part in the fight as well.
 
 # Owning the Tavern
 
-It is possible to buy and run the Thickblood tavern yourself, to do so you must speak to the bartender and pay 45'000 gold coins, afterwhich the tavernkeeper will disappear and the tavern will be yours.
+It is possible to buy and run the Thickblood tavern yourself, to do so you must speak to the bartender and pay 45'000 gold coins, afterwhich the tavernkeeper will disappear and the tavern will be yours. Alternatively you can take the tavern by attacking it.
 
+Once the tavern is owned you will be able to drink anytime for free and get the below screen
+![](https://i.imgur.com/kfP7bzb.png)
+
+And you will be able to upgrade the taverns decor and size to increase profits and customer numbers, there will also be a flag placed next to the tavern with the symbol of Aslona 'A' or whichever symbol you choose in the kingdom reports menu.
+![](https://i.imgur.com/DTVd8MT.png)
 
 
 # Trivia
