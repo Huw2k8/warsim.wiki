@@ -16,14 +16,14 @@ There are 15 taverns in Warsim and most of them have bartenders each with their 
 
 # Southern Taverns
 
-* [Sandman Tavern](https://github.com/Huw2k8/warsim/wiki/Sandman-Tavern)
-* [Shades Bloom Tavern](https://github.com/Huw2k8/warsim/wiki/Shades-Bloom)
-* [Thundil Tavern](https://github.com/Huw2k8/warsim/wiki/Thundil-Tavern)
-* [The Fighting Coastman](https://github.com/Huw2k8/warsim/wiki/Fighting-Coastman)
-* [Shaian Tavern](https://github.com/Huw2k8/warsim/wiki/Shaian-Tavern)
+* An unnamed local is the bartender of the [Sandman Tavern](https://github.com/Huw2k8/warsim/wiki/Sandman-Tavern)
+* An unnamed vampire is the bartender of the [Shades Bloom Tavern](https://github.com/Huw2k8/warsim/wiki/Shades-Bloom)
+* There is no bartender of the [Thundil Tavern](https://github.com/Huw2k8/warsim/wiki/Thundil-Tavern) only a hanging corpse.
+* [Nanall the Coastman](https://github.com/Huw2k8/warsim/wiki/Nanall) is the bartender of [The Fighting Coastman](https://github.com/Huw2k8/warsim/wiki/Fighting-Coastman)
+* [Anaan the Coastman](https://github.com/Huw2k8/warsim/wiki/Shaian-Tavern) is the bartender of the [Shaian Tavern](https://github.com/Huw2k8/warsim/wiki/Shaian-Tavern)
 
 # Western Taverns
 
-* [The Ox Head](https://github.com/Huw2k8/warsim/wiki/The-Ox-Head)
-* [Human's Toe Tavern](https://github.com/Huw2k8/warsim/wiki/Humans-Toe-Tavern)
-* [Rusty Dagger Inn](https://github.com/Huw2k8/warsim/wiki/Rusty-Dagger-Inn)
+* [Karald One-Eye](https://github.com/Huw2k8/warsim/wiki/Karald) is the bartender of [The Ox Head](https://github.com/Huw2k8/warsim/wiki/The-Ox-Head)
+* [Gboo](https://github.com/Huw2k8/warsim/wiki/Gboo) is the bartender of the [Human's Toe Tavern](https://github.com/Huw2k8/warsim/wiki/Humans-Toe-Tavern)
+* An unknown goblin is the bartender of the [Rusty Dagger Inn](https://github.com/Huw2k8/warsim/wiki/Rusty-Dagger-Inn)
