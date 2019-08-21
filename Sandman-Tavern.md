@@ -8,7 +8,7 @@ The Sandman Tavern serves only [Warm Local Ale](https://github.com/Huw2k8/warsim
 
 # Things to do
 
-There are several things to do in the Blackrow Tavern:
+There are several things to do in the Sandman Tavern:
 
 * You can have a drink
 * You can speak to the Bartender (7 unique dialogues)
