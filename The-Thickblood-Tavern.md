@@ -40,9 +40,18 @@ As well as a random number between 5-104 Thickblood Wildermen, between 2 and 21 
 Any unhired Thickblood bandits will also take part in the fight as well.
 
 **Thickblood Tavern Units**
-  
-  Thickblood Tavernguard
-  Thickblood Clan-Claimer
+
+    Thickblood Tavernguard
+    Thickblood Clan-Claimer
+    Thickblood Wilderman
+    Retired Northern Mercenary
+    Northern Mercenary
+    Northern Sellsword
+    Northern Sellspear
+    Thickblood Bandit Mercenary
+    Thickblood Bandit Sellsword
+    Thickblood Bandit Sellspear
+    Thickblood Bandit Warrior-for-hire
 
 # Owning the Tavern
 
