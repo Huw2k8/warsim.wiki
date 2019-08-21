@@ -1,15 +1,15 @@
 Drunk events are things that happen while drinking in game. Once you've had a drink there is a one in three chance a drinking event will happen, these can be specific to your location or level of drunkness or they can be random and generic.
 
-    //DrunkLevel = 0; //sober
-    //DrunkLevel = 1; //first drink
-    //DrunkLevel = 2; //buzzed
-    //DrunkLevel = 3; //tipsy
-    //DrunkLevel = 4; //a bit drunk
-    //DrunkLevel = 5; //drunk
-    //DrunkLevel = 6; //very drunk
-    //DrunkLevel = 7; //hammered
-    //DrunkLevel = 8; //blackout
-    //DrunkLevel = 9; //Death
+    DrunkLevel 0 is sober
+    DrunkLevel = 1 is first drink
+    DrunkLevel = 2 is buzzed
+    DrunkLevel = 3 is tipsy
+    DrunkLevel = 4 is a bit drunk
+    DrunkLevel = 5 is drunk
+    DrunkLevel = 6 is very drunk
+    DrunkLevel = 7 is hammered
+    DrunkLevel = 8 is blackout
+    DrunkLevel = 9 is Death
 
 # Drinking Events
 
