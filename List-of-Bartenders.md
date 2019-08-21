@@ -3,7 +3,7 @@ There are 15 taverns in Warsim and most of them have bartenders each with their 
 # Northern Taverns
 
 * [Eswin Elf-Hater](https://github.com/Huw2k8/warsim/wiki/Eswin-Elf-Hater) is the bartender of [The Dragons Kneecap](https://github.com/Huw2k8/warsim/wiki/The-Dragon's-Kneecap-Tavern)
-* [The Blackrow Tavern](https://github.com/Huw2k8/warsim/wiki/Blackrow-Tavern)
+* [Ogloob the Ogre](https://github.com/Huw2k8/warsim/wiki/Ogloob) is the bartender of [The Blackrow Tavern](https://github.com/Huw2k8/warsim/wiki/Blackrow-Tavern)
 * There is no bartender for [The Count's Arms](https://github.com/Huw2k8/warsim/wiki/Counts-Arms) as it's a ruin.
 * [Rass](https://github.com/Huw2k8/warsim/wiki/Rass) is the bartender of [The Pitside Tavern](https://github.com/Huw2k8/warsim/wiki/Pitside-Tavern)
 * [The Thickblood Tavern](https://github.com/Huw2k8/warsim/wiki/The-Thickblood-Tavern)
