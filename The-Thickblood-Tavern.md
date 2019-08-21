@@ -63,6 +63,8 @@ Once the tavern is owned you will be able to drink anytime for free and get the 
 And you will be able to upgrade the taverns decor and size to increase profits and customer numbers, there will also be a flag placed next to the tavern with the symbol of Aslona 'A' or whichever symbol you choose in the kingdom reports menu.
 ![](https://i.imgur.com/DTVd8MT.png)
 
+Some of the possible dynamic upgrade graphics of the developing Thickblood Tavern
+![](https://i.imgur.com/Enu8P5I.png)
 
 # Trivia
 
