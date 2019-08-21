@@ -8,8 +8,9 @@ There are several things to do in the Thundil Tavern:
 
 * You can speak to a customer (many random unique dialogues)
 * You can Play the game '[Thrall's Finger](https://github.com/Huw2k8/warsim/wiki/Thrall's-Finger)'
-* You can Listen to a Thundil Vampire Bard
-* You can View the corpse sculpture
+* You can speak to the Bartender
+* You can look at the slave cages
+* You can listen to a local vampire bard
 
 The tavern keeper
 ![The Tavernkeep](https://i.imgur.com/guIPsF5.png)
