@@ -40,7 +40,8 @@ Drunk events are things that happen while drinking in game. Once you've had a dr
 * You rest your head for a moment (must be drunk level 6 or higher)
 * You blackout (must be drunk level 8 or higher)
 * Someone spills a drink on you
-* A local takes notice of you (anywhere but Sandman tavern, Shaian taverns and Village taverns)
+* You throw up a little (must be drunk level 2 or higher)
+* A local takes notice of you (anywhere but Sandman tavern and vampire taverns)
 
 # Blackout Events
 
