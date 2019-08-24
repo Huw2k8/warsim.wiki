@@ -14,6 +14,8 @@ There are several drinks available in the Taverns of the world, these include th
 
 # Exotic Ale Stall Imports
 
+![](https://i.imgur.com/1HYX2Nj.png)
+
 The below are imported versions of the above ales, these are all found in the stall of exotic ale in the Blackmarket instead of their respective locations out in the world, however they cost much more than usual. The double imported human ale for example is a standard northern ale exported to Goblinwood and then back again and marked up 6x the price.
 
 * [Double Imported Human Ale](https://github.com/Huw2k8/warsim/wiki/Standard-Ale) (6 gold)
