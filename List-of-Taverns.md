@@ -8,6 +8,7 @@ These are the 15 currently available taverns, and one ruined tavern in Warsim.
 * [The Pitside Tavern](https://github.com/Huw2k8/warsim/wiki/Pitside-Tavern) (Fighter's District, Blackmarket, Near North)
 * [The Thickblood Tavern](https://github.com/Huw2k8/warsim/wiki/The-Thickblood-Tavern) (Near North)
 * [The Ice Watch Tavern](https://github.com/Huw2k8/warsim/wiki/Icewatch-Tavern) (Ruins of Icewatch Keep, Far North)
+* [The Dirt Den](https://github.com/Huw2k8/warsim/wiki/Dirt-Den) (Blackmarket Sewers, Blackrow, Blackmarket, Near North)
 
 # Eastern Taverns
 
