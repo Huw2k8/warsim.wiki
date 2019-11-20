@@ -8,3 +8,4 @@ The world of Warsim is home to 15 different taverns, each with their own special
 * [List of Taverns](https://github.com/Huw2k8/warsim/wiki/List-of-Taverns)
 * [List of Drinks](https://github.com/Huw2k8/warsim/wiki/List-of-Drinks)
 * [List of Random Drinking Events](https://github.com/Huw2k8/warsim/wiki/Drunk-Events)
+* [Special Drinking Events](https://github.com/Huw2k8/warsim/wiki/Special-Drunk-Events)
