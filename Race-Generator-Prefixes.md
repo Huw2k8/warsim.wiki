@@ -207,6 +207,47 @@ Here are all of Warsim's race generator prefixes split into Primary and Secondar
 | Eyeless   | -12 Battlescore | -10 Pop Lvl  |   |   | No eye part on their face |
 | Eastern   |   |   |   |   |   |
 | Evil   | +6 Battlescore |   |   | Evil | Leaders always Hostile personality |
+| Free   |   |   |   |   | INACTIVE ANTI-SLAVERY CODE |
+| Free   | +5 Battlescore  |   |   |   | INACTIVE ANTI-SLAVERY CODE  |
+| Faceless   |   |   |   |   |   |
+| Feral   | +7 Battlescore |   | Civ Lvl set to 1 |   |   |
+| Frozen   | -10 Battlescore | Half Pop |   |   | Head is frozen in ice in graphic |
+| Fake   |   |   |   |   | 50/50 chance of spawning as demon supporters |
+| Fertile   |   | 3x Pop Lvl |   |   |   |
+| Four-Eyed   | +5 Battlescore |   |   |   | Has an additional eye section on head |
+| Freckled   |   |   |   |   |   |
+| Furious   | +15 Battlescore |   |   |   |   |
+| Fragile   | Battlescore set to 5 |   |   |   |   |
+| Great   | +22 Battlescore |   |   |   |   |
+| Grand   | +21 Battlescore |   |   |   |   |
+| Glowing   | +5 Battlescore |   |   |   |   |
+| Ghostly   | +10 Battlescore |   |   |   | White Skin |
+| Goliath   | 11x Battlescore | /15 Pop Lvl |   |   |   |
+| Gentle   | -10 Battlescore |   |   |   |   |
+| Grey   |   |   |   |   | Dark-Grey Skin  |
+| Green   |   |   |   |   | Light-Green Skin |
+| Gold   | +12 Battlescore |   |   |   | Yellow Skin |
+| Grim   | +5 Battlescore |   |   |   | Supports the demon horde with troops each turn |
+| Hairless   |   |   |   |   |   |
+| Happy   |   | +5 Pop Lvl |   | Good | Leaders always Friendly personality |
+| Horned   | +16 Battlescore |   |   |   | Pair of horns |
+| Horned   | +19 Battlescore  |   |   |   | Covered with horns |
+| Horned   | +23 Battlescore  |   |   |   | Covered with large horns |
+| Hulking   | +10 Battlescore |   |   |   | Has slightly bigger head |
+| Hermit   | -10 Battlescore |   |   |   | Half as much yearly income |
+| Harmless   | Half Battlescore |   |   |   |   |
+| Holy   | 2x Battlescore |   | +1 Civ Lvl | Good |   |
+| Hollow   | -10 Battlescore |   | Civ Lvl set to 2 | Evil | Leaders always Hostile personality |
+| Inbred  | Half Battlescore | Double Pop | -2 Civ Lvl |   | Faces missing a random part |
+| Invincible   | 9x Battlescore | Quarter Pop |   |   |   |
+| Immortal  | 10x Battlescore | Quarter Pop |   |   |   |
+| Infected   | Half Battlescore |   |   |   |   |
+| Invisible   | +3 Battlescore |   |   |   | They have invisible faces |
+| Invisible   | +5 Battlescore |   |   |   | They have invisible faces |
+| Ivory   |   |   |   |   | White Skin |
+| Iron   | +10 Battlescore |   |   |   | Light-Grey Skin |
+| Imperial   | +8 Battlescore |   |   |   |   |
+| Infernal   | +5 Battlescore |   |   |   | Red Skin |
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
