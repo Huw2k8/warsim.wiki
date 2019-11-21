@@ -9,7 +9,7 @@ Primary Prefixes
 | Autumn   |   |   |   |   |   |
 | Ash   |   |   |   |   |   |
 | Bog   |   |   |   |   |   |
-| Blood-   | x2 Battlescore  |   |   | Evil | Leaders always Hostile personality |
+| Blood-   | x2 Battlescore  |   |   | Evil | Leaders always Hostile personality & Dark Red Skin |
 | Bogland |   |   |   |   |   |
 | Battle | +35 Battlescore |   |   |   |   |
 | Bone  | +5 Battlescore |   |   | Evil | White Skin |
@@ -93,49 +93,48 @@ Primary Prefixes
 | Pit   | +10 Battlescore | -4 Population | -1 Civ Lvl |   |   |
 | Ravine   |   |   |   |   |   |
 | Rock   |   |   |   |   | Dark Grey Skin |
-| Subterranian   |   |   |   |   |   |
+| Subterranian   | +12 Battlescore |   |   |   |   |
 | Surface   |   |   |   |   |   |
-| Sun   |   |   |   |   |   |
-| Sunlight  |   |   |   |   |   |
-| Sunset   |   |   |   |   |   |
-| Sunlight  |   |   |   |   |   |
-| Stout  |   |   |   |   |   |
+| Sun   | +20 Battlescore |   |   |   | Yellow Skin |
+| Sunset   | +16 Battlescore |   |   |   |   |
+| Sunlight  | +10 Battlescore |   |   |   |   |
+| Stout  | +3 Battlescore | Half Population |   |   |   |
 | Sand   |   |   |   |   |   |
 | Sea   |   |   |   |   |   |
-| Salt   |   |   |   |   |   |
-| Shell   |   |   |   |   |   |
-| Snow   |   |   |   |   |   |
-| Space   |   |   |   |   |   |
-| Star   |   |   |   |   |   |
-| Swamp   |   |   |   |   |   |
+| Salt   | -1 Battlescore |   |   |   | White Skin |
+| Shell   | +10 Battlescore |   |   |   |   |
+| Snow   | +6 Battlescore |   |   |   | White Skin |
+| Space   | +31 Battlescore |   | +2 Civ Lvl |   | Possible random event where the race gets in a ship and flies away forever |
+| Star   | +30 Battlescore |   | +2 Civ Lvl |   |   |
+| Swamp   | +5 Battlescore |  |  -2 Civ Lvl |   |   |
 | Shore   |   |   |   |   |   |
-| Slime   |   |   |   |   |   |
-| Storm   |   |   |   |   |   |
+| Slime   |   |   |   |   | Light Green Skin |
+| Storm   | +10 Battlescore |   |   |   |   |
 | Summer   |   |   |   |   |   |
 | Spring   |   |   |   |   |   |
-| Spark   |   |   |   |   |   |
-| Shadow   |   |   |   |   |   |
-| Shadow   |   |   |   |   |   |
+| Spark   | +6 Battlescore |   |   |   |   |
+| Shadow   | +10 Battlescore |   |   | Evil | Hides in shadow |
+| Shadow   | +25 Battlescore |   |   | Evil | Made of shadow |
 | Solar   |   |   |   |   |   |
-| Stone   |   |   |   |   |   |
+| Stone   | +30 Battlescore |   |   |   | Dark Grey Skin |
 | Stoneland   |   |   |   |   |   |
 | Tundra   |   |   |   |   |   |
 | Taiga   |   |   |   |   |   |
-| Tunnel   |   |   |   |   |   |
+| Tunnel   | +10 Battlescore |   |   |   |   |
 | Tropical   |   |   |   |   |   |
 | Trench   |   |   |   |   |   |
 | Tomb   |   |   |   |   |   |
-| Thunder   |   |   |   |   |   |
+| Thunder   | +10 Battlescore |   |   |   |   |
 | Tideland   |   |   |   |   |   |
 | Tree   |   |   |   |   |   |
 | Treetop   |   |   |   |   |   |
-| Underworld   |   |   |   |   |   |
-| Underground   |   |   |   |   |   |
+| Underworld   | +15 Battlescore |   |   | Evil |   |
+| Underground   | +2 Battlescore |   |   |   |   |
 | Underpass   |   |   |   |   |   |
-| Volcanic   |   |   |   |   |   |
-| Valley   |   |   |   |   |   |
-| Void   |   |   |   |   |   |
-| Water   |   |   |   |   |   |
+| Volcanic   | +34 Battlescore |   |   |   | Dark Red Skin |
+| Valley   | +5 Battlescore |   |   |   |   |
+| Void   | +100 Battlescore | Pop Lvl Set to 5 | Civ Lvl Set to 7 | Evil | Has chance to spawn with a void gate kingdom building, if built then chance of the Void Army faction being spawned into the game |
+| Water   |   |   |   |   | Blue Skin |
 | Wood   |   |   |   |   |   |
 | Woodland   |   |   |   |   |   |
 | Wetland   |   |   |   |   |   |
