@@ -146,7 +146,7 @@ Here are all of Warsim's race generator prefixes split into Primary and Secondar
 
 | Prefix Name     | Strength Change | Pop Change | Civ Change | Alignment | Bonus Effect |
 | --------------- |:---------------:|------------|------------|-----------|--------------|
-| Academic |   |   | +4 Civ Lvl |   |   |
+| Academic |   |   | +4 Civ Lvl |   | They will have a grand library location in their kingdoms locations menu |
 | Abyssal   | x3 Battlescore | /2 Pop Lvl | -3 Civ Lvl | Evil | Leaders always Hostile personality |
 | Ancient   | x5 Battlescore | /4 Pop Lvl |   |   |   |
 | Ascended   | x2 Battlescore |   | Civ Lvl set to 10 (Max) | Good | Leaders always Neutral personality |
