@@ -12,7 +12,7 @@ Primary Prefixes
 | Blood-   | x2 Battlescore  |   |   | Evil | Leaders always Hostile personality |
 | Bogland |   |   |   |   |   |
 | Battle | +35 Battlescore |   |   |   |   |
-| Bone  | +5 Battlescore |   |   | Evil |   |
+| Bone  | +5 Battlescore |   |   | Evil | White Skin |
 | Combat  | +34 Battlescore |   |   |   |   |
 | Chasm  | +12 Battlescore |   |   |   |   |
 | Cliff | +1 Battlescore |   |   |   |   |
@@ -26,7 +26,18 @@ Primary Prefixes
 | Clockwork | +10 Battlescore |   |   |   | INACTIVE CLOCKWORK CODE |
 | Canyon |   |   |   |   |   |
 | Chaos | x2 Battlescore |   |   | Evil | Support the Demon Horde |
-
+| Deep   | +15 Battlescore |   |   |   |   |
+| Dust   |   |   |   |   |   |
+| Desert   | +7 Battlescore | -5 Population Level |   |   |   |
+| Dune   |   |   |   |   |   |
+| Ditch  | -4 Battlescore |   |   |   |   |
+| Day |   |   |   |   |   |
+| Dark | +4 Battlescore |   |   | Evil | Leaders always Hostile personality |
+| Death | +50 Battlescore |   |   | Evil | 50/50 chance of spawning as demon supporters |
+| Dire | +36 Battlescore |   |   |   |   |
+| Dusk | +2 Battlescore |   |   |   |   |
+| Dawn | +5 Battlescore |   |   |   |   |
+| Earthen |   |   |   |   |   |
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
