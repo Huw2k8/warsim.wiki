@@ -72,4 +72,12 @@ Primary Prefixes
 | Lowland   |   |   |   |   |   |
 
 |    |   |   |   |   |   |
+|    |   |   |   |   |   |
+|    |   |   |   |   |   |
+|    |   |   |   |   |   |
+|    |   |   |   |   |   |
+|    |   |   |   |   |   |
+|    |   |   |   |   |   |
+
+|    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
