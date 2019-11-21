@@ -58,7 +58,18 @@ Primary Prefixes
 | Hive   |   |   |   |   | Tiny Faces |
 | Hedge | -5 Battlescore |   |   |   |   |
 | Highland  | +3 Battlescore |   |   |   |   |
-
+| Ice   | +5 Battlescore |   |   |   | Blue Skin |
+| Island   |   |   |   |   |   |
+| Jungle   |   |   |   |   |   |
+| Lesser  | -10 Battlescore |   |   |   | Tiny Faces |
+| Lava   | +19 Battlescore |   |   |   | Light-Red Skin |
+| Lagoon   |   |   |   |   |   |
+| Low   |   |   | -1 Civ Lvl |   |   |
+| Lunar   |   |   |   |   |   |
+| Lightning   | +11 Battlescore |   |   |   | Yellow Skin |
+| Light   |   |   |   | Good |   |
+| Lake  |   |   |   |   |   |
+| Lowland   |   |   |   |   |   |
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
