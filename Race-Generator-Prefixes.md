@@ -46,6 +46,19 @@ Primary Prefixes
 | Fog  | +3 Battlescore |   |   |   | Light grey foggy background for character portraits|
 | Forest   |   |   |   |   |   |
 | Fungus   |   |   |   |   | Dark Green |
+| Greater   | +15 Battlescore |   |   |   |   |
+| Grassland   |   |   |   |   |   |
+| Glacial   |   |   |   |   | Blue Skin |
+| Gorge   | +13 Battlescore | Half Population |   |   |   |
+| Golden   | +20 Battlescore |   |   |   | Yellow Skin |
+| Garden   | 3/ Battlescore | Half Population |   |   | Green Coloured Smaller Faces |
+| High   | +5 Battlescore |   | +1 Civ Lvl |   |   |
+| Hell   | +55 Battlescore |   | Lowest Civ Lvl | Evil | 50/50 chance of spawning as demon supporters |
+| Hill   |   |   |   |   |   |
+| Hive   |   |   |   |   | Tiny Faces |
+| Hedge | -5 Battlescore |   |   |   |   |
+| Highland  | +3 Battlescore |   |   |   |   |
+
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
