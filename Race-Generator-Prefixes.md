@@ -4,4 +4,29 @@ Primary Prefixes
 | --------------- |:---------------:|------------|------------|-----------|--------------|
 | Arch-           | x3 Battlescore  |            | +1 Civ Lvl |       |       |
 | Albino          | -5 Battlescore |      |       |       | White Skin      |
+| Action   | +12 Battlescore |   |   |   |   |
 | Arctic   | +5 Battlescore  |   |   |   | Blue Skin   |
+| Autumn   |   |   |   |   |   |
+| Ash   |   |   |   |   |   |
+| Bog   |   |   |   |   |   |
+| Blood-   | x2 Battlescore  |   |   | Evil | Leaders always Hostile personality |
+| Bogland |   |   |   |   |   |
+| Battle | +35 Battlescore |   |   |   |   |
+| Bone  | +5 Battlescore |   |   | Evil |   |
+| Combat  | +34 Battlescore |   |   |   |   |
+| Chasm  | +12 Battlescore |   |   |   |   |
+| Cliff | +1 Battlescore |   |   |   |   |
+| Cave | +5 Battlescore  |   |   |   |   |
+| Cavern | +10 Battlescore |   |   |   |   |
+| Coast |   |   |   |   |   |
+| Cove | +3 Battlescore |   |   |   |   |
+| Clan | +12 Battlescore |   |   |   |   |
+| Cloud | +2 Battlescore |   |   |   |   |
+| Crater | +2 Battlescore |   |   |   |   |
+| Clockwork | +10 Battlescore |   |   |   | INACTIVE CLOCKWORK CODE |
+| Canyon |   |   |   |   |   |
+| Chaos | x2 Battlescore |   |   | Evil | Support the Demon Horde |
+
+
+|    |   |   |   |   |   |
+|name |bscore   |pop   |civ   |align   |bonus   |
