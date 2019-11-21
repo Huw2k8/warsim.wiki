@@ -201,6 +201,12 @@ Here are all of Warsim's race generator prefixes split into Primary and Secondar
 | Divine   | +30 Battlescore |   |   | Good |   |
 | Deatheater   | +5 Battlescore |   |   |   | Race gains +1 Battlescore per 100 kills in battle (this gets out of hand if left unchecked) |
 | Demonic   | +60 Battlescore |   |   |   | Supports the demon horde with troops each turn |
+| Eldritch  | x5 Battlescore | -5 Pop Lvl | Civ Lvl set to 1 | Evil | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
+| Elite   | +40 Battlescore | Half Pop |   |   | Most of their units are of the best of their troop tree |
+| Ever-Young   | Half Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
+| Eyeless   | -12 Battlescore | -10 Pop Lvl  |   |   | No eye part on their face |
+| Eastern   |   |   |   |   |   |
+| Evil   | +6 Battlescore |   |   | Evil | Leaders always Hostile personality |
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
