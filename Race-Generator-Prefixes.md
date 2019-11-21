@@ -4,4 +4,4 @@ Primary Prefixes
 | --------------- |:---------------:|------------|------------|-----------|--------------|
 | Arch-           | x3 Battlescore  |            | +1 Civ Lvl |       |       |
 | Albino          | -5 Battlescore |      |       |       | White Skin      |
-| zebra stripes   | are neat        |    $1 |       |       |       |
+| Arctic   | +5 Battlescore  |   |   |   | Blue Skin   |
