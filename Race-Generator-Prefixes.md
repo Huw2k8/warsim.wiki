@@ -1,3 +1,5 @@
+Here are all of Warsim's race generator prefixes split into Primary and Secondary. These prefixes effect gameplay and also can be stacked. The primary prefixes are used closest to the name of the race, for example (Secondary)(Primary)(Core race) would be something like Hermit Arch-Trolls, Reaving Fire Gnomes, Scaly Frost Orcs.
+
 # Primary Prefixes
 
 | Prefix Name     | Strength Change | Pop Change | Civ Change | Alignment | Bonus Effect |
@@ -139,6 +141,57 @@
 | Woodland   |   |   |   |   |   |
 | Wetland   |   |   |   |   |   |
 | Winter   |   |   |   |   |   |
+
+# Secondary Prefixes
+
+| Prefix Name     | Strength Change | Pop Change | Civ Change | Alignment | Bonus Effect |
+| --------------- |:---------------:|------------|------------|-----------|--------------|
+| Academic |   |   | +4 Civ Lvl |   |   |
+| Abyssal   | x3 Battlescore | /2 Pop Lvl | -3 Civ Lvl | Evil | Leaders always Hostile personality |
+| Ancient   | x5 Battlescore | /4 Pop Lvl |   |   |   |
+| Ascended   | x2 Battlescore |   | Civ Lvl set to 10 (Max) | Good | Leaders always Neutral personality |
+| Aerial  |   |   |   |   |   |
+| Azure   | +1 Battlescore |   |   |   | Blue Skin |
+| Arcane   | +40 Battlescore |   |   |   | Holds Arcane Powers |
+| Arcane   | +60 Battlescore |   |   |   | Holds Great Arcane Powers |
+| Aquatic  |   |   |   |   | Blue Skin |
+| Awoken  | +12 Battlescore | /2 Pop Lvl |  |   | 50/50 chance of spawning as demon supporters |
+| Blind  | -3 Battlescore |   |   |   | No Eyes on their faces |
+| Banished  | -5 Battlescore | /2 Pop Lvl |   |   |   |
+| Breeding  | -10 Battlescore | x5 Pop Lvl |   |   |   |
+| Brooding  | -8 Battlescore  | x4 Pop Lvl |   |   |   |
+| Beastly  | +10 Battlescore | -2 Pop Lvl | -2 Civ Lvl |   |   |
+| Barbaric  | +9 Battlescore |   |   | -2 Civ Lvl |   |
+| Brutish  | +6 Battlescore |   |   | -1 Civ Lvl | Has slightly bigger head |
+| Berserk   | +11 Battlescore |   | Civ Lvl set to 2 |   |   |
+| Behemoth   | x12 Battlescore | /15 Pop Lvl |   |   |   |
+| Big-Eared   | +1 Battlescore |   |   |   |   |
+| Baby   | /2 Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
+| Blighted   | -10 Battlescore |   |   | Evil | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
+| Black   | +10 Battlescore |   |   |   |   |
+| Blue   |   |   |   |   | Blue Skin |
+| Brown   |   |   |   |   | Brown Skin |
+| Bandit   | +5 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
+| Bronze   | +9 Battlescore |   |   |   | Bronze Skin |
+| Colourful   | +3 Battlescore |   |   |   | Skin colour changes at random to anything |
+| Crying   | -10 Battlescore |   |   |   | Before battle when attacked they will cry, displaying a unique screen for them |
+| Chanting   | +4 Battlescore |   | +1 Civ Lvl |   | Before battle when attacked they will chant, displaying a unique screen for them |
+| Cackling   | +5 Battlescore |   |   |   | Before battle when attacked they will laugh, displayed a unique screen for them |
+| Cretinous  | -10 Battlescore |   |   | Evil |   |
+| Corrupt   | +2 Battlescore |   |   | Evil | Leaders always Hostile personality |
+| Crested  |   |   |   |   |   |
+| Cowardly   | -15 Battlescore |   |   |   |   |
+| Childlike   | Half Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
+| Cold   | +5 Battlescore |   |   |   | Blue Skin |
+| Common   |   |   |   |   |   |
+| Corsair   | +7 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
+| Colossal   | 9x Battlescore  | /10 Pop Lvl |   |   |   |
+| Cursed   | Quarter Battlescore |   |   |   | Cursed to be weak, Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
+| Cursed   |   |   |   | Evil | Cursed to be evil, Date is set in the future where the civ will collapse and die completely leaving all their lands barren  |
+| Cursed   |   |   | Civ Lvl set to 1 |   | Cursed to be savage, Date is set in the future where the civ will collapse and die completely leaving all their lands barren  |
+| Cruel   |   |   |   | Evil | Leaders always Hostile personality |
+| Chaotic   | 4x Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions |
+| Confused   | -3 Battlescore |   |   |   | Every turn forget and randomise realtions with all factions |
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
