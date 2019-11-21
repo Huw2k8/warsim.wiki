@@ -257,6 +257,27 @@ Here are all of Warsim's race generator prefixes split into Primary and Secondar
 | Little   | -3 Battlescore |   |   |   | Tiny Faces |
 | Legendary   | 10x Battlescore | Half Pop | +4 Civ Lvl |   |   |
 | Lost   | +6 Battlescore |   |   |   |   |
+| Mad   |   | -5 Pop Lvl | -1 Civ Lvl |   | Every turn randomise relation with all factions |
+| Majestic   | +1 Battlescore |   |   |   |   |
+| Metal   | +10 Battlescore | -5 Pop Lvl |   |   | Dark-Grey Skin |
+| Mutated   | -6 Battlescore | Half Pop | -1 Civ Lvl |   | Faces missing a random part & Light-Green Skin |
+| Magic   | +50 Battlescore |   | +1 Civ Lvl |   | INACTIVE POWERFUL MAGIC CODE |
+| Magic   | +30 Battlescore |   | +1 Civ Lvl |   | INACTIVE MAGIC CODE |
+| Mystic   | +20 Battlescore |   | +1 Civ Lvl |   | INACTIVE MAGIC CODE |
+| Mouthless   | -8 Battlescore |   | -1 Civ Lvl |   | Mouth part of face is removed |
+| Marauding   | +8 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
+| Marauder   | +8 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
+| Mercantile   |   |   | +1 Civ Lvl |   | Leaders always Mercantile personality |
+| Masked   | +10 Battlescore |   |   |   | Race wears randomly generated masks (for class division) |
+| Masked   | +15 Battlescore |   |   |   | Race wears randomly generated masks |
+| Many-Eyed   | +7 Battlescore |   |   |   | Has two additional eye sections on head |
+| New   |   |   |   |   |   |
+| Nomadic   | +3 Battlescore |   |   |   |   |
+| Noseless  | -3 Battlescore |   |   |   | Nose part of face removed |
+| Northwestern   |   |   |   |   |   |
+| Northeastern   |   |   |   |   |   |
+| Northern   |   |   |   |   |   |
+| Orange   |   |   |   |   | Orange Skin |
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
