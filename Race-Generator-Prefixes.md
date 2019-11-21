@@ -1,6 +1,5 @@
-local l1 Cat
-local l2 Dog
-local l3 Soccer
-local l4 Basketball
-local l5 Apple 
-local l6 Orange
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
