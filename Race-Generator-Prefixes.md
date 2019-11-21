@@ -248,6 +248,15 @@ Here are all of Warsim's race generator prefixes split into Primary and Secondar
 | Iron   | +10 Battlescore |   |   |   | Light-Grey Skin |
 | Imperial   | +8 Battlescore |   |   |   |   |
 | Infernal   | +5 Battlescore |   |   |   | Red Skin |
+| Juggernaut   | x7 Battlescore | Quarter Pop |   |   |   |
+| Juvenile   | Half Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
+| Laughing  | +2 Battlescore |   |   |   | Before battle when attacked they will laugh, displayed a unique screen for them |
+| Loremaster   | +1 Battlescore |   | +2 Civ Lvl |   | They will have a grand library location in their kingdoms locations menu |
+| Longneck   |   |   |   |   | Have an extra neck part |
+| Longhead   | +2 Battlescore  |   |   |   | Has slightly bigger head |
+| Little   | -3 Battlescore |   |   |   | Tiny Faces |
+| Legendary   | 10x Battlescore | Half Pop | +4 Civ Lvl |   |   |
+| Lost   | +6 Battlescore |   |   |   |   |
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
