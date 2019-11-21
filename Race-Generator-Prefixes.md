@@ -70,14 +70,76 @@ Primary Prefixes
 | Light   |   |   |   | Good |   |
 | Lake  |   |   |   |   |   |
 | Lowland   |   |   |   |   |   |
-
-|    |   |   |   |   |   |
-|    |   |   |   |   |   |
-|    |   |   |   |   |   |
-|    |   |   |   |   |   |
-|    |   |   |   |   |   |
-|    |   |   |   |   |   |
-|    |   |   |   |   |   |
+| Mire   |   |   |   |   |   |
+| Mini   | -35 Battlescore | +80 Population Level |   |   | Tiny Faces |
+| Marsh   | +3 Battlescore | -2 Population Level |   |   |   |
+| Mountain   | +12 Battlescore |   |   |   |   |
+| Mine   | +2 Battlescore |   |   |   |   |
+| Mud   |   |   |   |   | Brown Skin |
+| Moon   | +19 Battlescore |   |   |   |   |
+| Magma  | +19 Battlescore |   |   |   | Red Skin |
+| Mist   | -9 Battlescore |   |   |   |   |
+| Minor   | +11 Battlescore |   |   |   |   |
+| Metal   |   |   |   |   | Dark Grey Skin |
+| Nocturnal   | +3 Battlescore |   |   |   |   |
+| Night   |   | +14 Battlescore |   |   |   |
+| Nightfall   | +14 Battlescore |   |   |   |   |
+| Old   |   |   |   |   |   |
+| Ocean   |   |   |   |   | Blue Skin |
+| Omega   | +22 Battlescore | -5 Population Level |   |   |   |
+| Plains   |   |   |   |   |   |
+| Plateau   | +5 Battlescore | -1 Population Level |   |   |   |
+| Pond   | -1 Battlescore |   |   |   |   |
+| Pit   | +10 Battlescore | -4 Population | -1 Civ Lvl |   |   |
+| Ravine   |   |   |   |   |   |
+| Rock   |   |   |   |   | Dark Grey Skin |
+| Subterranian   |   |   |   |   |   |
+| Surface   |   |   |   |   |   |
+| Sun   |   |   |   |   |   |
+| Sunlight  |   |   |   |   |   |
+| Sunset   |   |   |   |   |   |
+| Sunlight  |   |   |   |   |   |
+| Stout  |   |   |   |   |   |
+| Sand   |   |   |   |   |   |
+| Sea   |   |   |   |   |   |
+| Salt   |   |   |   |   |   |
+| Shell   |   |   |   |   |   |
+| Snow   |   |   |   |   |   |
+| Space   |   |   |   |   |   |
+| Star   |   |   |   |   |   |
+| Swamp   |   |   |   |   |   |
+| Shore   |   |   |   |   |   |
+| Slime   |   |   |   |   |   |
+| Storm   |   |   |   |   |   |
+| Summer   |   |   |   |   |   |
+| Spring   |   |   |   |   |   |
+| Spark   |   |   |   |   |   |
+| Shadow   |   |   |   |   |   |
+| Shadow   |   |   |   |   |   |
+| Solar   |   |   |   |   |   |
+| Stone   |   |   |   |   |   |
+| Stoneland   |   |   |   |   |   |
+| Tundra   |   |   |   |   |   |
+| Taiga   |   |   |   |   |   |
+| Tunnel   |   |   |   |   |   |
+| Tropical   |   |   |   |   |   |
+| Trench   |   |   |   |   |   |
+| Tomb   |   |   |   |   |   |
+| Thunder   |   |   |   |   |   |
+| Tideland   |   |   |   |   |   |
+| Tree   |   |   |   |   |   |
+| Treetop   |   |   |   |   |   |
+| Underworld   |   |   |   |   |   |
+| Underground   |   |   |   |   |   |
+| Underpass   |   |   |   |   |   |
+| Volcanic   |   |   |   |   |   |
+| Valley   |   |   |   |   |   |
+| Void   |   |   |   |   |   |
+| Water   |   |   |   |   |   |
+| Wood   |   |   |   |   |   |
+| Woodland   |   |   |   |   |   |
+| Wetland   |   |   |   |   |   |
+| Winter   |   |   |   |   |   |
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
