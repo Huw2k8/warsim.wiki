@@ -38,6 +38,14 @@ Primary Prefixes
 | Dusk | +2 Battlescore |   |   |   |   |
 | Dawn | +5 Battlescore |   |   |   |   |
 | Earthen |   |   |   |   |   |
+| Elder | +15 Battlescore |   | +1 Civ Lvl |   |   |
+| Edge | +2 Battlescore |   |   |   |   |
+| Flame | +12 Battlescore |   |   |   | Red Skin |
+| Fire   | +13 Battlescore |   |   |   | Red Skin |
+| Frost   | +5 Battlescore |   |   |   | Blue Skin |
+| Fog  | +3 Battlescore |   |   |   | Light grey foggy background for character portraits|
+| Forest   |   |   |   |   |   |
+| Fungus   |   |   |   |   | Dark Green |
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
