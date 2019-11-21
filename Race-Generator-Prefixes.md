@@ -1,4 +1,4 @@
-Primary Prefixes
+# Primary Prefixes
 
 | Prefix Name     | Strength Change | Pop Change | Civ Change | Alignment | Bonus Effect |
 | --------------- |:---------------:|------------|------------|-----------|--------------|
