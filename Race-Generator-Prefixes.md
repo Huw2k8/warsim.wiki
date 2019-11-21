@@ -192,6 +192,15 @@ Here are all of Warsim's race generator prefixes split into Primary and Secondar
 | Cruel   |   |   |   | Evil | Leaders always Hostile personality |
 | Chaotic   | 4x Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions |
 | Confused   | -3 Battlescore |   |   |   | Every turn forget and randomise realtions with all factions |
+| Doomed  |   |   |   |   | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
+| Damned   | -5 Battlescore |   |   |   | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
+| Dirty   | -2 Battlescore |   |   |   | Brown Skin |
+| Deformed   | -5 Battlescore | Half Pop | -1 Civ Lvl |   | Faces missing a random part |
+| Disfigured   | -10 Battlescore |   |   |   | Faces missing a random part |
+| Dreaded   | +35 Battlescore |   | -1 Civ Lvl | Evil |   |
+| Divine   | +30 Battlescore |   |   | Good |   |
+| Deatheater   | +5 Battlescore |   |   |   | Race gains +1 Battlescore per 100 kills in battle (this gets out of hand if left unchecked) |
+| Demonic   | +60 Battlescore |   |   |   | Supports the demon horde with troops each turn |
 
 |    |   |   |   |   |   |
 |name |bscore   |pop   |civ   |align   |bonus   |
