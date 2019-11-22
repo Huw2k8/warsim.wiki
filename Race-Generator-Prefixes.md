@@ -1,5 +1,12 @@
 Here are all of Warsim's race generator prefixes split into Primary and Secondary. These prefixes effect gameplay and also can be stacked. The primary prefixes are used closest to the name of the race, for example (Secondary)(Primary)(Core race) would be something like Hermit Arch-Trolls, Reaving Fire Gnomes, Scaly Frost Orcs.
 
+# Explaining Prefixes
+
+Each prefix is split into several bits of data as an example here is an actual prefix pulled from the file that contains them.
+
+`2.Paragon .0.15.1.3.1.2.1.0.21.its people are the paragon, the best of their kind in every way
+`
+
 # Primary Prefixes
 
 | Prefix Name     | Strength Change | Pop Change | Civ Change | Alignment | Bonus Effect |
