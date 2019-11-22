@@ -272,7 +272,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Invincible   | 9x Battlescore | Quarter Pop |   |   |   |
 | Immortal  | 10x Battlescore | Quarter Pop |   |   |   |
 | Infected   | Half Battlescore |   |   |   |   |
-| Invisible   | +3 Battlescore |   |   |   | They have invisible faces |
+| Invisible   | +3 Battlescore |   |   |   | Character portraits are invisible (unless special artifact is found which can help see ghosts and the invisible) |
 | Ivory   |   |   |   |   | White Skin |
 | Iron   | +10 Battlescore |   |   |   | Light-Grey Skin |
 | Imperial   | +8 Battlescore |   |   |   |   |
