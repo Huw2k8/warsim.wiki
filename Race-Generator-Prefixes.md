@@ -168,6 +168,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Valley   | +5 Battlescore |   |   |   |   |
 | Void   | +100 Battlescore | Pop Lvl Set to 5 | Civ Lvl Set to 7 | Evil | Has chance to spawn with a void gate kingdom building, if built then chance of the Void Army faction being spawned into the game |
 | Water   |   |   |   |   | Blue Skin |
+| Wasteland | +24 Battlescore | Half Pop | -1 Civ Lvl |   |   |
 | Wood   |   |   |   |   |   |
 | Woodland   |   |   |   |   |   |
 | Wetland   |   |   |   |   |   |
