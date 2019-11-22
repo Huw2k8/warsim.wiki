@@ -354,6 +354,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Skinned   |   |   |   |   |   |
 | Strange   | +2 Battlescore |   |   |   | Leaders always Strange personality |
 | Scaly   | +2 Battlescore |   |   |   |   |
+| Scrawny   | 1/3rd Battlescore |   |   |   | Tiny Faces |
 | Sightless   | -15 Battlescore | -10 Pop Lvl |   |   | No eye part on their face |
 | Striped   | +3 Battlescore |   |   |   |   |
 | Shamanist   | +5 Battlescore |   |   |   | INACTIVE MAGIC CODE |
