@@ -106,7 +106,7 @@ Here are all of Warsim's race generator prefixes split into Primary and Secondar
 | Salt   | -1 Battlescore |   |   |   | White Skin |
 | Shell   | +10 Battlescore |   |   |   |   |
 | Snow   | +6 Battlescore |   |   |   | White Skin |
-| Space   | +31 Battlescore |   | +2 Civ Lvl |   | Possible random event where the race gets in a ship and flies away forever |
+| Space   | +31 Battlescore |   | +2 Civ Lvl |   | Possible random event where the race gets in a ship and flies away forever, also gives them special leader name 'Stellar Captain' and for lords 'Sub Stellar Captain' |
 | Star   | +30 Battlescore |   | +2 Civ Lvl |   |   |
 | Swamp   | +5 Battlescore |  |  -2 Civ Lvl |   |   |
 | Shore   |   |   |   |   |   |
@@ -243,7 +243,6 @@ Here are all of Warsim's race generator prefixes split into Primary and Secondar
 | Immortal  | 10x Battlescore | Quarter Pop |   |   |   |
 | Infected   | Half Battlescore |   |   |   |   |
 | Invisible   | +3 Battlescore |   |   |   | They have invisible faces |
-| Invisible   | +5 Battlescore |   |   |   | They have invisible faces |
 | Ivory   |   |   |   |   | White Skin |
 | Iron   | +10 Battlescore |   |   |   | Light-Grey Skin |
 | Imperial   | +8 Battlescore |   |   |   |   |
@@ -278,6 +277,97 @@ Here are all of Warsim's race generator prefixes split into Primary and Secondar
 | Northeastern   |   |   |   |   |   |
 | Northern   |   |   |   |   |   |
 | Orange   |   |   |   |   | Orange Skin |
-
-|    |   |   |   |   |   |
-|name |bscore   |pop   |civ   |align   |bonus   |
+| Psychotic   | +21 Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions |
+| Purple   |   |   |   |   | Purple Skin |
+| Primal   | +10 Battlescore |   | Civ Lvl set to 1 |   |   |
+| Primordial   |   |   |   |   |   |
+| Primitive   |   |   | Civ Lvl set to 1 |   |   |
+| Purging   | +3 Battlescore |   |   | Evil |   |
+| Pygmy   | -50 Battlescore | +100 Pop Lvl |   |   | Tiny Faces |
+| Pirate   | +6 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
+| Paragon   | +15 Battlescore | +3 Pop Lvl | +2 Civ Lvl |   | Most of their units are of the best of their troop tree |
+| Pacifist   | -10 Battlescore |   |   |   | Will never attack (will still defend) |
+| Pale   |   |   |   |   | White skin |
+| Quiet   | -5 Battlescore |   |   |   |   |
+| Red   |   |   |   |   | Red Skin |
+| Resurrecting   | -10 Battlescore |   |   |   | In battle their units can come back from the dead |
+| Resurrected   | +4 Battlescore |   |   |   |   |
+| Royal   | +21 Battlescore |   |   |   |   |
+| Rainbow   | +3 Battlescore |   |   |   | Skin colour changes at random to anything |
+| Roving   | +1 Battlescore |   |   |   |   |
+| Rotting   | -5 Battlescore |   |   | Evil | 50/50 chance of spawning as demon supporters |
+| Ransacking   | +3 Battlescore |   |   |   | Has ability to raid you like a bandit group |
+| Rabid   | +4 Battlescore | -3 Pop Lvl | Civ Lvl set to 1 |   |   |
+| Raiding   | +6 Battlescore |   |   |   | Has ability to raid you like a bandit group |
+| Raider   | +6 Battlescore |   |   |   | Has ability to raid you like a bandit group |
+| Reaving   | +7 Battlescore |   |   |   | Has ability to raid you like a bandit group |
+| Reaver   | +7 Battlescore |   |   |   | Has ability to raid you like a bandit group |
+| Soul   | +8 Battlescore |   |   |   |   |
+| Steel   | +15 Battlescore | -6 Pop Lvl |   |   | Light-Grey Skin (Made of Steel) |
+| Steel   | +2 Battlescore |   |   |   | Light-Grey Skin (extensive use of steel) |
+| Silver   | +10 Battlescore |   |   |   | Light-Grey Skin |
+| Shrouded   | +25 Battlescore |   |   |   | Dark-Grey smog around all character portraits of this race |
+| Stupid   | -10 Battlescore |   |   |   | Leaders always Stupid personality |
+| Super   | 3x Battlescore | Half Pop |   |   |   |
+| Short   | -2 Battlescore |   |   |   | Tiny Heads |
+| Skeletal   | Half Battlescore |   |   | Evil | 50/50 chance of spawning as demon supporters |
+| Sacred   | +15 Battlescore | -20 Pop Lvl |   |   |   |
+| Souleater   | +10 Battlescore | Half Pop |  | Evil | Race gains +1 Battlescore per 100 kills in battle (this gets out of hand if left unchecked) |
+| Sparse   |  | Quarter Pop |   |   |   |
+| Silent   |   |   |   |   |   |
+| Spectral   | +10 Battlescore |   |   |   |   |
+| Seafaring   | +1 Battlescore |   |   |   |   |
+| Swarming   | -50 Battlescore | +200 Pop lvl |   |   |   |
+| Supernatural   | +28 Battlescore |   |   |   |   |
+| Skinned   |   |   |   |   |   |
+| Strange   | +2 Battlescore |   |   |   | Leaders always Strange personality |
+| Scaly   | +2 Battlescore |   |   |   |   |
+| Sightless   | -15 Battlescore | -10 Pop Lvl |   |   | No eye part on their face |
+| Striped   | +3 Battlescore |   |   |   |   |
+| Shamanist   | +5 Battlescore |   |   |   | INACTIVE MAGIC CODE |
+| Sentinel   |   | +26 Battlescore | -5 Pop Lvl |   | It's people protect a great and mighty artifact which you can capture if you destroy them yourself |
+| Southeastern   |   |   |   |   |   |
+| Southwestern   |   |   |   |   |   |
+| Stretch-Head   | +5 Battlescore |   |   |   | They have strange and stretched out heads with duplicate facial features making weird and long stretched out heads |
+| Savage   | +3 Battlescore |   | Civ lvl set to 1 |   |   |
+| Southern   |   |   |   |   |   |
+| Tusked   | +18 Battlescore |   |   |   |   |
+| Tall   | +3 Battlescore |   |   |   | Has slightly bigger head |
+| Terestrial   |   |   |   |   |   |
+| Tormented   | -5 Battlescore |   |   |   |   |
+| Translucent   | +1 Battlescore |   |   |   | Character portraits are invisible (unless special artifact is found which can help see ghosts and the invisible) |
+| Two-Headed   | +10 Battlescore |   |   |   | Has Two-Heads |
+| Two-Headed Masked   | +12 Battlescore |   |   |   | Has Two-Heads with procedurally generated masks on them  |
+| Three-Headed   | +50 Battlescore | Half Pop |   |   | Has Three-Heads |
+| Toothy   | +1 Battlescore |   |   |   | Has a second tooth/mouth part in face generation |
+| Three-Headed Masked   | +52 Battlescore | Half Pop |   |   | Has Three-Heads with procedurally generated masks on them |
+| Tattooed   | +5 Battlescore |   | -1 Civ Lvl |   | (Tribal tattoos) |
+| Tattooed   | +12 Battlescore |   | -1 Civ Lvl |   | (Ancient talismanic magical tattoos) INACTIVE MAGIC CODE |
+| Thoughtless   | -10 Battlescore |   | -1 Civ Lvl |   | Leaders always Stupid personality |
+| Titan   | x10 Battlescore | /10 Pop Lvl |   |   |   |
+| Tribal   | +3 Battlescore |   | Civ lvl set to 2 |   |   |
+| Three-Eyed   | +25 Battlescore |   |   |   |   |
+| Unborn   |   |   |   |   |   |
+| Ungovernable   |   |   | -1 Civ Lvl |   | Every turn this race will get rid of its incumbent leader and replace them with a different leader who in turn will be removed the year following |
+| Undead   | -10 Battlescore |   | Civ lvl set to 1 | Evil |   |
+| Unholy   | -5 Battlescore |   |   | Evil |   |
+| Vile   | +2 Battlescore |   | -1 Civ Lvl | Evil | Leaders always Hostile personality |
+| Violet   |   |   |   |   | Purple Skin |
+| Vicious   | +29 Battlescore |   | -1 Civ Lvl | Evil |   |
+| Warborn   | +18 Battlescore | +5 Pop Lvl |   |   |   |
+| Weeping   | -5 Battlescore |   |   |   | Before battle when attacked they will cry, displaying a unique screen for them |
+| White  |   |   |   |   | White Skin |
+| Wasting   | -5 Battlescore | -5 Pop Lvl |   |   | Date is set in the future where the civ will collapse and die completely leaving all their lands barren & 1 in 3 chance of losing a territory per turn to a special wasting event, lost territory becomes barren and claimable by the player |
+| Winged   | +15 Battlescore |   |   |   |   |
+| Wandering   | +2 Battlescore |   |   |   |   |
+| Warped   |   |   |   | Evil | Every turn randomise relation with all factions |
+| Warty   |   |   |   | Evil |   |
+| Weak   | Half Battlescore |   |   |   |   |
+| Wise   | +2 Battlescore | -2 Pop Lvl | +3 Civ Lvl |   |   |
+| Warrior   | +19 Battlescore |   |   |   |   |
+| Wild   |   |   | Civ lvl set to 2 |   |   |
+| Western   |   |   |   |   |   |
+| Wretched   | +1 Battlescore |   | -1 Civ Lvl | Evil | Leaders always Hostile personality |
+| Wraith   | +25 Battlescore |   |   | Evil | Leaders always Hostile personality |
+| Yellow   |   |   |   |   | Yellow Skin |
+| Youthful   | Half Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
