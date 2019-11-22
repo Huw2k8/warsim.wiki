@@ -4,8 +4,31 @@ Here are all of Warsim's race generator prefixes split into Primary and Secondar
 
 Each prefix is split into several bits of data as an example here is an actual prefix pulled from the file that contains them.
 
-`2.Paragon .0.15.1.3.1.2.1.0.21.its people are the paragon, the best of their kind in every way
-`
+`2.Paragon .0.15.1.3.1.2.1.0.21.its people are the paragon, the best of their kind`
+
+This is mostly numbers and some data but it's actually a complex breakdown of what makes this race prefix different to the others. The initial number '2' indicates that this is a secondary prefix which helps let the game know where to put it if a 2-prefix race is spawned.
+
+Then of course is the name of the prefix followed by a space, then the 0 here is from an old irrelevant variable so this is often left blank. Then the next two numbers, in this case 15 and 1 are the battlescore modifiers, 15 and 1 mean that we are adding 15 to the total battlescore of the race, this is split with +15 battlescore to the middle tier unit, +7 Battlescore on the lower tier unit (half) and +30 Battlescore on the highest tier unit in their army (double).
+
+The reason we can tell that the +15 is being added is by the number 1 that follows it, the number in this slot corresponds to a command, for battlescore we have the following:
+
+* 1 means add the previous number to the battlescore
+* 2 means take it away
+* 3 means divide battlescore by it
+* 4 means multiply battlescore by it
+* 5 means set battlescore to previous number
+
+Following that we have '3' and '1', these two numbers represent the population level of the race, ie how numerous they are and how many troops they gain per turn, 100 is the standard for humans so this number can be modified slightly, Paragons as we see get a little bonus of +3 to the population level, The rules for modifying population level follow the same commands as the above 5 used for battlescore.
+
+Next we have the '2' and '1', these are our civilization variables, this tells us that a Paragon race will have +2 Civilization level, meaning they will be more diplomatic and intelligent. As a standard anything below 3 civilization level will be too savage to speak to. The rules for setting civ level are a little different to the two above as there are no multiplication or division powers:
+
+* 1 means add to the civ level
+* 2 means minus from the civ level
+* 3 means set civ level to prev number
+
+After this we have a number which in this case is '0' but can be either '1' or '2' indicating a set alignment, 1 being good and 2 being Evil. This just helps if the prefix would make the race evil, here we see Paragon has no real effect on alignment.
+
+And finally the last variable is the bonus effect '21' in this case. There are many special race effects assigned to various numbers, 21 here means that this faction will have a higher concentration of elite level units and less of the lower tier ones, making their armies much stronger.
 
 # Primary Prefixes
 
