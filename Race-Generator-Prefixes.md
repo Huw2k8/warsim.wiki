@@ -45,6 +45,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Bogland |   |   |   |   |   |
 | Battle | +35 Battlescore |   |   |   |   |
 | Bone  | +5 Battlescore |   |   | Evil | White Skin |
+| Bush | Half Battlescore | Half Pop |   |   | Tiny Faces |
 | Combat  | +34 Battlescore |   |   |   |   |
 | Chasm  | +12 Battlescore |   |   |   |   |
 | Cliff | +1 Battlescore |   |   |   |   |
@@ -290,6 +291,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Lost   | +6 Battlescore |   |   |   |   |
 | Mad   |   | -5 Pop Lvl | -1 Civ Lvl |   | Every turn randomise relation with all factions |
 | Majestic   | +1 Battlescore |   |   |   |   |
+| Mighty   | Double Battlescore |   |   |   |   |
 | Metal   | +10 Battlescore | -5 Pop Lvl |   |   | Dark-Grey Skin |
 | Mutated   | -6 Battlescore | Half Pop | -1 Civ Lvl |   | Faces missing a random part & Light-Green Skin |
 | Magic   | +50 Battlescore |   | +1 Civ Lvl |   | INACTIVE POWERFUL MAGIC CODE |
