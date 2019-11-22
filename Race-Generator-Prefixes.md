@@ -380,6 +380,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Titan   | x10 Battlescore | /10 Pop Lvl |   |   |   |
 | Tribal   | +3 Battlescore |   | Civ lvl set to 2 |   |   |
 | Three-Eyed   | +25 Battlescore |   |   |   |   |
+| Ugly  | -2 Battlescore | Half Pop |  |   | Faces missing a random part |
 | Unborn   |   |   |   |   |   |
 | Ungovernable   |   |   | -1 Civ Lvl |   | Every turn this race will get rid of its incumbent leader and replace them with a different leader who in turn will be removed the year following |
 | Undead   | -10 Battlescore |   | Civ lvl set to 1 | Evil |   |
