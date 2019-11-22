@@ -220,6 +220,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Cursed   |   |   |   | Evil | Cursed to be evil, Date is set in the future where the civ will collapse and die completely leaving all their lands barren  |
 | Cursed   |   |   | Civ Lvl set to 1 |   | Cursed to be savage, Date is set in the future where the civ will collapse and die completely leaving all their lands barren  |
 | Cruel   |   |   |   | Evil | Leaders always Hostile personality |
+| Celibate  | +2 Battlescore | /5 Pop Lvl |   |  |  |
 | Chaotic   | 4x Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions |
 | Confused   | -3 Battlescore |   |   |   | Every turn forget and randomise realtions with all factions |
 | Doomed  |   |   |   |   | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
