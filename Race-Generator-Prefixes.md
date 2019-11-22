@@ -224,6 +224,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Celibate  | +2 Battlescore | /5 Pop Lvl |   |  |  |
 | Chaotic   | 4x Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions |
 | Confused   | -3 Battlescore |   |   |   | Every turn forget and randomise realtions with all factions |
+| Conjoined   | +5 Battlescore | Half Pop |   |   | Has Two-Heads |
 | Doomed  |   |   |   |   | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
 | Damned   | -5 Battlescore |   |   |   | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
 | Dastardly   | +4 Battlescore |   |   |   | Has ability to raid you like a bandit group |
@@ -378,6 +379,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Three-Headed Masked   | +52 Battlescore | Half Pop |   |   | Has Three-Heads with procedurally generated masks on them |
 | Tattooed   | +5 Battlescore |   | -1 Civ Lvl |   | (Tribal tattoos) |
 | Tattooed   | +12 Battlescore |   | -1 Civ Lvl |   | (Ancient talismanic magical tattoos) INACTIVE MAGIC CODE |
+| Twin   | +15 Battlescore | Half Pop |   |   | Has Two-Heads |
 | Thoughtless   | -10 Battlescore |   | -1 Civ Lvl |   | Leaders always Stupid personality |
 | Titan   | x10 Battlescore | /10 Pop Lvl |   |   |   |
 | Tribal   | +3 Battlescore |   | Civ lvl set to 2 |   |   |
