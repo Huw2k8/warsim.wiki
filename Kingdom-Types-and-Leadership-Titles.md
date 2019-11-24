@@ -1,8 +1,4 @@
-Stellar Captain' and for lords 'Sub Stellar Captain'
-
-Mention the special versions
-mention space title
-mention proc gen animal doms
+In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can be chosen, each with their own requirements and titles for the lords and kings of them, there are also additional rare bonus types and animal based kingdom names.
 
 # Kingdom Types and Lord Titles
 
@@ -104,3 +100,4 @@ Rare lord titles, each of these has a one in 1000 chance of being spawned so the
 # Special override titles
 
 * If an independent kingdom has the prefix 'Space' then their ruler will be a Stellar Captain and their lords will be Sub Stellar Captains.
+* It is possible for any procedurally generated animal based race to have a custom kingdom name coinciding with their race, for example a group of Evolved Dogs might live in a Dogdom, or a kingdom of Were-Crabs might live in a Crabdom.
