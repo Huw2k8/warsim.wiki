@@ -1,8 +1,10 @@
+Stellar Captain' and for lords 'Sub Stellar Captain'
+
 Mention the special versions
 mention space title
 mention proc gen animal doms
 
-# Primary Prefixes
+# Kingdom Types and Lord Titles
 
 | Kingdom Name     | Leader Title | Lord Title| Civ Lvl Req |
 | --------------- |:---------------:|------------|------------|
@@ -70,3 +72,35 @@ mention proc gen animal doms
 | Archonate | Archon | Justiciar | 6 |
 | Earldom | Earl | Lord | 5 |
 | Fiefdom | King | Lord | 4 |
+
+# Rare Kingdom Types and Lord Titles
+
+These are titles that have a 1 in 60 chance of being used when a faction is spawned, however they will only replace the kingdom name and leave the previous king and lord title as they were.
+
+| Kingdom Name     | Leader Title | Lord Title| Civ Lvl Req |
+| --------------- |:---------------:|------------|------------|
+| Horde          | N/A  | N/A | 3 |
+| Legion | N/A  | N/A | 0 |
+| City-State | N/A  | N/A | 0 |
+| Circle | N/A  | N/A | 0 |
+| Society | N/A  | N/A | 5 |
+| RANDOMNAMES's Domain | N/A  | N/A | 5 |
+
+Rare lord titles, each of these has a one in 1000 chance of being spawned so they are super rare.
+
+| Kingdom Name     | Leader Title | Lord Title| Civ Lvl Req |
+| --------------- |:---------------:|------------|------------|
+| N/A | The Great One | N/A | 0 |
+| N/A | The Chosen One  | N/A | 0 |
+| N/A | The Dark One  | N/A | 0 |
+| N/A | The Almighty One  | N/A | 0 |
+| N/A | The Mighty One  | N/A | 0 |
+| N/A | The One  | N/A | 0 |
+| N/A | The Living God  | N/A | 0 |
+| N/A | The God of War | N/A | 0 |
+| N/A | The God of Love | N/A | 0 |
+| N/A | The God of Luck | N/A | 0 |
+
+# Special override titles
+
+* If an independent kingdom has the prefix 'Space' then their ruler will be a Stellar Captain and their lords will be Sub Stellar Captains.
