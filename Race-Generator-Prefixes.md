@@ -42,6 +42,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Ash   |   |   |   |   |   |
 | Bog   |   |   |   |   |   |
 | Blood-   | x2 Battlescore  |   |   | Evil | Leaders always Hostile personality & Dark Red Skin |
+| Boulder   | +4 Battlescore |   |   |   |   |
 | Bogland |   |   |   |   |   |
 | Battle | +35 Battlescore |   |   |   |   |
 | Bone  | +5 Battlescore |   |   | Evil | White Skin |
@@ -300,6 +301,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Magic   | +30 Battlescore |   | +1 Civ Lvl |   | INACTIVE MAGIC CODE |
 | Mystic   | +20 Battlescore |   | +1 Civ Lvl |   | INACTIVE MAGIC CODE |
 | Mouthless   | -8 Battlescore |   | -1 Civ Lvl |   | Mouth part of face is removed |
+| Monstrous   | 3x Battlescore | Half Pop | Civ Lvl set to 1 | Evil | Three sets of eyes and three mouths |
 | Marauding   | +8 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
 | Marauder   | +8 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
 | Mercantile   |   |   | +1 Civ Lvl |   | Leaders always Mercantile personality |
@@ -312,6 +314,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Northwestern   |   |   |   |   |   |
 | Northeastern   |   |   |   |   |   |
 | Northern   |   |   |   |   |   |
+| Nightmare   | 4x Battlescore | /3 Pop Lvl | Civ Lvl set to 1 | Evil | Three sets of eyes and three mouths and red skin |
 | Orange   |   |   |   |   | Orange Skin |
 | Psychotic   | +21 Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions |
 | Purple   |   |   |   |   | Purple Skin |
