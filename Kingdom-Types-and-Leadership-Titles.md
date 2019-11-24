@@ -18,5 +18,25 @@
 | Nation | King | Lord | 3 |
 | Chiefdom | High Chief | Chief | 0 |
 | Hold | Jarl | Theign | 4 |
+| City | Mayor | Lord | 3 |
+| Barony | Baron | Lord | 5 |
+| Duchy | Grand-Duke | Lord | 5 |
+| Land | Captain | Sub-Captain | 0 |
+| Land | Overseer | Lord | 3 |
+| Council | High-Chancellor | Chancellor | 6 |
+| Dynasty | Emperor | Lord | 4 |
+| Tsardom | Tsar | Boyar | 4 |
+| Commune | Leader | Lord | 4 |
+| Community | Master | Follower | 0 |
+| Dynasties | Emperor | Lord | 5 |
+| Communities | Master | Follower | 0 |
+| Colony | Lord | Low-Lord | 4 |
+| Colonies | King | Lord | 5 |
+| Communes | Leader | Lord | 4 |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 
 |  |  |  |  |
