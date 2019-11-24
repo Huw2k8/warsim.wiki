@@ -43,5 +43,26 @@
 | Masterdom | Great Master | Master | 0 |
 | Sultanate | Sultan | Emir | 4 |
 | Kingdom | Elder | Warlord | 3 |
-
-|  |  |  |  |
+| Kingdom | King | Sir | 4 |
+| Consortium | King | Lord | 5 |
+| Sultanate | Grand Vizier | Vizier | 5 |
+| Clanlands | Great Chief | Warlord | 0 |
+| Shogunate | Shogun | Samurai-Lord | 4 |
+| Imamate | Imam | Lord | 4 |
+| Theocracy | High-Priest | Lord | 3 |
+| City | Lord-Mayor | Champion | 3 |
+| Archbishopric | Archbishop | Bishop | 4 |
+| Confederacy | Commander | Captain | 4 |
+| Viceroyalty | Viceroy | Lord | 4 |
+| Order | Grand-Master | Master | 5 |
+| Empire | Imperator  | General | 4 |
+| Blood Clan | Blood-Chief | Blood-Champion | 2 |
+| Triarchy | Triarch | Lord | 4 |
+| Republic | Emperor | Senator | 5 |
+| Overland | Overlord | Lord | 5 |
+| Underland | Underlord | Lord | 3 |
+| Archonate | Archon | Justiciar | 6 |
+| Kingdom | Archon | Lord | 6 |
+| Land | Marshal | Warlord | 4 |
+| Earldom | Earl | Lord | 5 |
+| Fiefdom | King | Lord | 4 |
