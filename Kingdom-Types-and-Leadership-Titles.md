@@ -33,10 +33,15 @@
 | Colony | Lord | Low-Lord | 4 |
 | Colonies | King | Lord | 5 |
 | Communes | Leader | Lord | 4 |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Tribe | High Chief | Chief | 0 |
+| Exarchate | Exarch | Lord | 5 |
+| Clan | Chief | Warlord | 0 |
+| Kingdom | God-King | Low-King | 4 |
+| Principality | Grand-Prince | Lord | 5 |
+| Kingdom | King | Landgrave | 5 |
+| Margravite | Margrave | Champion | 5 |
+| Masterdom | Great Master | Master | 0 |
+| Sultanate | Sultan | Emir | 4 |
+| Kingdom | Elder | Warlord | 3 |
 
 |  |  |  |  |
