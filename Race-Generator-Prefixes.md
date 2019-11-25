@@ -47,6 +47,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Battle | +35 Battlescore |   |   |   |   |
 | Bone  | +5 Battlescore |   |   | Evil | White Skin |
 | Bush | Half Battlescore | Half Pop |   |   | Tiny Faces |
+| Bridge   | -2 Battlescore  |   |   |   |   |
 | Combat  | +34 Battlescore |   |   |   |   |
 | Chasm  | +12 Battlescore |   |   |   |   |
 | Cliff | +1 Battlescore |   |   |   |   |
