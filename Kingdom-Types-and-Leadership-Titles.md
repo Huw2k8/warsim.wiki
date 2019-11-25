@@ -68,6 +68,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Archonate | Archon | Justiciar | 6 |
 | Earldom | Earl | Lord | 5 |
 | Fiefdom | King | Lord | 4 |
+| Poohbahdom| Grand Poohbah | Lord | 4 |
 
 # Rare Kingdom Types and Lord Titles
 
