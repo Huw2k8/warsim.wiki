@@ -5,10 +5,13 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Kingdom Name     | Leader Title | Lord Title| Civ Lvl Req |
 | --------------- |:---------------:|------------|------------|
 | Kingdom | King  | Lord | 4 |
+| Kingdom | Steward | Lord | 3 |
+| Kingdom | Majesty | Lord | 4 |
 | Kingdom | Archon | Lord | 6 |
 | Kingdom | King | Sir | 4 |
 | Kingdom | God-King | Low-King | 4 |
 | Kingdom | King | Landgrave | 5 |
+| Divine-Kingdom | Pope | Cardinal | 4 |
 | Elderdom | Elder | Warlord | 3 |
 | Land | Lord | Low-Lord | 4 |
 | Land | Captain | Sub-Captain | 0 |
@@ -19,6 +22,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Commune | Leader | Lord | 4 |
 | Communes | Leader | Lord | 4 |
 | Community | Master | Follower | 0 |
+| Community | Guru | Follower | 3 |
 | Communities | Master | Follower | 0 |
 | City | Mayor | Lord | 3 |
 | City | Lord-Mayor | Champion | 3 |
@@ -35,6 +39,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Nation | King | Lord | 3 |
 | Chiefdom | High Chief | Chief | 0 |
 | Hold | Jarl | Theign | 4 |
+| Khanate | Khan | Warlord | 3 |
 | Barony | Baron | Lord | 5 |
 | Duchy | Grand-Duke | Lord | 5 |
 | Council | High-Chancellor | Chancellor | 6 |
@@ -59,6 +64,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Imamate | Imam | Lord | 4 |
 | Theocracy | High-Priest | Priest | 3 |
 | Theocracy | God-King | Low-King | 3 |
+| Theocracy | Patriarch | Pious-Lord | 3 |
 | Archbishopric | Archbishop | Bishop | 4 |
 | Confederacy | Commander | Captain | 4 |
 | Viceroyalty | Viceroy | Lord | 4 |
