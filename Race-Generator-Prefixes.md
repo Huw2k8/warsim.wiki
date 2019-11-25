@@ -185,6 +185,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Ancient   | x5 Battlescore | /4 Pop Lvl |   |   |   |
 | Ascended   | x2 Battlescore |   | Civ Lvl set to 10 (Max) | Good | Leaders always Neutral personality |
 | Aerial  |   |   |   |   |   |
+| Alpha  | x2 Battlescore | +10 Pop Lvl |   |   | Has slightly bigger head |
 | Azure   | +1 Battlescore |   |   |   | Blue Skin |
 | Arcane   | +40 Battlescore |   |   |   | Holds Arcane Powers |
 | Arcane   | +60 Battlescore |   |   |   | Holds Great Arcane Powers |
@@ -195,8 +196,8 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Breeding  | -10 Battlescore | x5 Pop Lvl |   |   |   |
 | Brooding  | -8 Battlescore  | x4 Pop Lvl |   |   |   |
 | Beastly  | +10 Battlescore | -2 Pop Lvl | -2 Civ Lvl |   |   |
-| Barbaric  | +9 Battlescore |   |   | -2 Civ Lvl |   |
-| Brutish  | +6 Battlescore |   |   | -1 Civ Lvl | Has slightly bigger head |
+| Barbaric  | +9 Battlescore |   | -2 Civ Lvl |  |   |
+| Brutish  | +6 Battlescore |   | -1 Civ Lvl |  | Has slightly bigger head |
 | Berserk   | +11 Battlescore |   | Civ Lvl set to 2 |   |   |
 | Behemoth   | x12 Battlescore | /15 Pop Lvl |   |   |   |
 | Big-Eared   | +1 Battlescore |   |   |   |   |
