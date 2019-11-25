@@ -9,6 +9,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Kingdom | Majesty | Lord | 4 |
 | Kingdom | Archon | Lord | 6 |
 | Kingdom | King | Sir | 4 |
+| Kingdom | Rex | Dominus | 4 |
 | Kingdom | God-King | Low-King | 4 |
 | Kingdom | King | Landgrave | 5 |
 | Divine-Kingdom | Pope | Cardinal | 4 |
@@ -19,6 +20,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Land | Marshal | Warlord | 4 |
 | Empire | Emperor | Legate | 4 |
 | Empire | Imperator  | General | 4 |
+| Empire | Kaiser  | Lord | 4 |
 | Commune | Leader | Lord | 4 |
 | Communes | Leader | Lord | 4 |
 | Community | Master | Follower | 0 |
@@ -39,6 +41,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Nation | King | Lord | 3 |
 | Chiefdom | High Chief | Chief | 0 |
 | Hold | Jarl | Theign | 4 |
+| Shahdom | Shah | Lord | 4 |
 | Khanate | Khan | Warlord | 3 |
 | Barony | Baron | Lord | 5 |
 | Duchy | Grand-Duke | Lord | 5 |
@@ -50,16 +53,19 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Colonies | King | Lord | 5 |
 | Tribe | High Chief | Chief | 0 |
 | Tribe | Chieftain | Warlord | 0 |
+| Tribe | Alpha | Warlord | 0 |
+| Tribe | High Muckamuck | Warlord | 0 |
 | Tribal Council | High-Chief | Council Elder | 1 |
 | Exarchate | Exarch | Lord | 5 |
 | Clan | Chief | Warlord | 0 |
+| Clanlands | Great Chief | Warlord | 0 |
 | Principality | Grand-Prince | Lord | 5 |
 | Margravite | Margrave | Champion | 5 |
 | Masterdom | Great Master | Master | 0 |
 | Sultanate | Sultan | Emir | 4 |
-| Consortium | King | Lord | 5 |
 | Sultanate | Grand Vizier | Vizier | 5 |
-| Clanlands | Great Chief | Warlord | 0 |
+| Caliphate | Caliph | Warlord | 3 |
+| Consortium | King | Lord | 5 |
 | Shogunate | Shogun | Daimyo| 4 |
 | Imamate | Imam | Lord | 4 |
 | Theocracy | High-Priest | Priest | 3 |
@@ -78,6 +84,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Earldom | Earl | Lord | 5 |
 | Fiefdom | King | Lord | 4 |
 | Poohbahdom| Grand Poohbah | Lord | 4 |
+| Bokonate | Granfalloon | Lord | 3 |
 
 # Rare Kingdom Types and Lord Titles
 
