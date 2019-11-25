@@ -44,6 +44,8 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Colony | Lord | Low-Lord | 4 |
 | Colonies | King | Lord | 5 |
 | Tribe | High Chief | Chief | 0 |
+| Tribe | Chieftain | Warlord | 0 |
+| Tribal Council | High-Chief | Council Elder | 3 |
 | Exarchate | Exarch | Lord | 5 |
 | Clan | Chief | Warlord | 0 |
 | Principality | Grand-Prince | Lord | 5 |
