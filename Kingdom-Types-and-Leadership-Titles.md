@@ -4,12 +4,12 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 
 | Kingdom Name     | Leader Title | Lord Title| Civ Lvl Req |
 | --------------- |:---------------:|------------|------------|
-| Kingdom          | King  | Lord | 4 |
+| Kingdom | King  | Lord | 4 |
 | Kingdom | Archon | Lord | 6 |
-| Kingdom | Elder | Warlord | 3 |
 | Kingdom | King | Sir | 4 |
 | Kingdom | God-King | Low-King | 4 |
 | Kingdom | King | Landgrave | 5 |
+| Elderdom | Elder | Warlord | 3 |
 | Land | Lord | Low-Lord | 4 |
 | Land | Captain | Sub-Captain | 0 |
 | Land | Overseer | Lord | 3 |
@@ -53,16 +53,17 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Consortium | King | Lord | 5 |
 | Sultanate | Grand Vizier | Vizier | 5 |
 | Clanlands | Great Chief | Warlord | 0 |
-| Shogunate | Shogun | Samurai-Lord | 4 |
+| Shogunate | Shogun | Daimyo| 4 |
 | Imamate | Imam | Lord | 4 |
-| Theocracy | High-Priest | Lord | 3 |
+| Theocracy | High-Priest | Priest | 3 |
+| Theocracy | God-King | Low-King | 3 |
 | Archbishopric | Archbishop | Bishop | 4 |
 | Confederacy | Commander | Captain | 4 |
 | Viceroyalty | Viceroy | Lord | 4 |
 | Order | Grand-Master | Master | 5 |
 | Blood Clan | Blood-Chief | Blood-Champion | 2 |
 | Triarchy | Triarch | Lord | 4 |
-| Republic | Emperor | Senator | 5 |
+| Republic | High-Consul | Consul | 5 |
 | Overland | Overlord | Lord | 5 |
 | Underland | Underlord | Lord | 3 |
 | Archonate | Archon | Justiciar | 6 |
