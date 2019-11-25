@@ -237,7 +237,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Divine   | +30 Battlescore |   |   | Good |   |
 | Deatheater   | +5 Battlescore |   |   |   | Race gains +1 Battlescore per 100 kills in battle (this gets out of hand if left unchecked) |
 | Demonic   | +60 Battlescore |   |   |   | Supports the demon horde with troops each turn |
-| Eldritch  | x5 Battlescore | -5 Pop Lvl | Civ Lvl set to 1 | Evil | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
+| Eldritch  | x5 Battlescore | -5 Pop Lvl | Civ Lvl set to 1 | Evil | Four sets of eyes and three mouths and purple skin |
 | Elite   | +40 Battlescore | Half Pop |   |   | Most of their units are of the best of their troop tree |
 | Ever-Young   | Half Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
 | Eyeless   | -12 Battlescore | -10 Pop Lvl  |   |   | No eye part on their face |
@@ -301,7 +301,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Magic   | +30 Battlescore |   | +1 Civ Lvl |   | INACTIVE MAGIC CODE |
 | Mystic   | +20 Battlescore |   | +1 Civ Lvl |   | INACTIVE MAGIC CODE |
 | Mouthless   | -8 Battlescore |   | -1 Civ Lvl |   | Mouth part of face is removed |
-| Monstrous   | 3x Battlescore | Half Pop | Civ Lvl set to 1 | Evil | Three sets of eyes and three mouths |
+| Monstrous   | 3x Battlescore | Half Pop | Civ Lvl set to 1 | Evil | Four sets of eyes and three mouths |
 | Marauding   | +8 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
 | Marauder   | +8 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
 | Mercantile   |   |   | +1 Civ Lvl |   | Leaders always Mercantile personality |
@@ -314,7 +314,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Northwestern   |   |   |   |   |   |
 | Northeastern   |   |   |   |   |   |
 | Northern   |   |   |   |   |   |
-| Nightmare   | 4x Battlescore | /3 Pop Lvl | Civ Lvl set to 1 | Evil | Three sets of eyes and three mouths and red skin |
+| Nightmare   | 4x Battlescore | /3 Pop Lvl | Civ Lvl set to 1 | Evil | Four sets of eyes and three mouths and red skin |
 | Orange   |   |   |   |   | Orange Skin |
 | Psychotic   | +21 Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions |
 | Purple   |   |   |   |   | Purple Skin |
