@@ -17,7 +17,9 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Land | Lord | Low-Lord | 4 |
 | Land | Captain | Sub-Captain | 0 |
 | Land | Overseer | Lord | 3 |
+| Land | Great-Protector | Lord | 4 |
 | Land | Marshal | Warlord | 4 |
+| Regency | Regent | Lord | 4 |
 | Empire | Emperor | Legate | 4 |
 | Empire | Imperator  | General | 4 |
 | Empire | Kaiser  | Lord | 4 |
@@ -36,17 +38,21 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Commonwealth | King | Lord | 4 |
 | Province | King | Lord | 3 |
 | State | General | Commander | 3 |
+| State | Governor-General | Commander | 4 |
 | Principality | Prince | Lord | 4 |
 | Territory | High-Warlord | Warlord | 0 |
 | Nation | King | Lord | 3 |
 | Chiefdom | High Chief | Chief | 0 |
 | Hold | Jarl | Theign | 4 |
 | Shahdom | Shah | Lord | 4 |
+| Emirate | Emir | Lord | 4 |
 | Khanate | Khan | Warlord | 3 |
+| Grand Khanate | Great Khan | Warlord | 3 |
 | Barony | Baron | Lord | 5 |
 | Duchy | Grand-Duke | Lord | 5 |
 | Council | High-Chancellor | Chancellor | 6 |
 | Dynasty | Emperor | Lord | 4 |
+| Dynasty | Pharaoh | Vizier | 3 |
 | Tsardom | Tsar | Boyar | 4 |
 | Dynasties | Emperor | Lord | 5 |
 | Colony | Lord | Low-Lord | 4 |
@@ -54,12 +60,15 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Tribe | High Chief | Chief | 0 |
 | Tribe | Chieftain | Warlord | 0 |
 | Tribe | Alpha | Warlord | 0 |
+| Tribe | Tu'i | Warchief | 0 |
+| Tribe | Amenukal | Warlord | 0 |
 | Tribe | High Muckamuck | Warlord | 0 |
 | Tribal Council | High-Chief | Council Elder | 1 |
 | Exarchate | Exarch | Lord | 5 |
 | Clan | Chief | Warlord | 0 |
 | Clanlands | Great Chief | Warlord | 0 |
 | Principality | Grand-Prince | Lord | 5 |
+| Principality | Prince-Bishop | Lord | 4 |
 | Margravite | Margrave | Champion | 5 |
 | Masterdom | Great Master | Master | 0 |
 | Sultanate | Sultan | Emir | 4 |
