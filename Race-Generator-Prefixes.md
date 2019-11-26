@@ -182,6 +182,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | --------------- |:---------------:|------------|------------|-----------|--------------|
 | Academic |   |   | +4 Civ Lvl |   | They will have a grand library location in their kingdoms locations menu |
 | Abyssal   | x3 Battlescore | /2 Pop Lvl | -3 Civ Lvl | Evil | Leaders always Hostile personality |
+| Advanced   | x2 Battlescore | x2 Pop Lvl | +1 Civ Lvl |  |  |
 | Ancient   | x5 Battlescore | /4 Pop Lvl |   |   |   |
 | Ascended   | x2 Battlescore |   | Civ Lvl set to 10 (Max) | Good | Leaders always Neutral personality |
 | Aerial  |   |   |   |   |   |
@@ -219,6 +220,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Childlike   | Half Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
 | Cold   | +5 Battlescore |   |   |   | Blue Skin |
 | Common   |   |   |   |   |   |
+| Camouflage   | +20 Battlescore | /2 Pop |   |   | Character portraits are invisible (unless special artifact is found which can help see ghosts and the invisible) |
 | Corsair   | +7 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
 | Colossal   | 9x Battlescore  | /10 Pop Lvl |   |   |   |
 | Cursed   | Quarter Battlescore |   |   |   | Cursed to be weak, Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
@@ -326,6 +328,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Purging   | +3 Battlescore |   |   | Evil |   |
 | Pygmy   | -50 Battlescore | +100 Pop Lvl |   |   | Tiny Faces |
 | Pirate   | +6 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
+| Pillaging   | +5 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
 | Paragon   | +15 Battlescore | +3 Pop Lvl | +2 Civ Lvl |   | Most of their units are of the best of their troop tree |
 | Pacifist   | -10 Battlescore |   |   |   | Will never attack (will still defend) |
 | Pale   |   |   |   |   | White skin |
