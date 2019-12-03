@@ -12,6 +12,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Kingdom | Rex | Dominus | 4 |
 | Kingdom | God-King | Low-King | 4 |
 | Kingdom | King | Landgrave | 5 |
+| Kingdom | High-King| Jarl | 3 |
 | Divine-Kingdom | Pope | Cardinal | 4 |
 | Elderdom | Elder | Warlord | 3 |
 | Land | Lord | Low-Lord | 4 |
@@ -91,6 +92,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Underland | Underlord | Lord | 3 |
 | Archonate | Archon | Justiciar | 6 |
 | Earldom | Earl | Lord | 5 |
+| Jarldom | High-Jarl | Thane | 3 |
 | Fiefdom | King | Lord | 4 |
 | Poohbahdom| Grand Poohbah | Lord | 4 |
 | Bokonate | Granfalloon | Lord | 3 |
