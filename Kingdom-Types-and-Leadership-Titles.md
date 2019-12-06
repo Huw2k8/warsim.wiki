@@ -13,17 +13,22 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Kingdom | God-King | Low-King | 4 |
 | Kingdom | King | Landgrave | 5 |
 | Kingdom | High-King| Jarl | 3 |
-| Divine-Kingdom | Pope | Cardinal | 4 |
+| High-Kingdom | High-King | Petty King | 4 |
+| Heavenly Kingdom | Son of Heaven | High-Lord | 5 |
+| Divine-Kingdom | God-King | Low-King | 4 |
+| Papacy | Pope | Cardinal | 4 |
 | Elderdom | Elder | Warlord | 3 |
 | Land | Lord | Low-Lord | 4 |
 | Land | Captain | Sub-Captain | 0 |
 | Land | Overseer | Lord | 3 |
 | Land | Great-Protector | Lord | 4 |
 | Land | Marshal | Warlord | 4 |
+| Captaincy | Captain | Lieutenant | 3 |
 | Regency | Regent | Lord | 4 |
 | Empire | Emperor | Legate | 4 |
 | Empire | Imperator  | General | 4 |
 | Empire | Kaiser  | Lord | 4 |
+| Celestial Empire | Celestial Emperor | High-Prince | 6 |
 | Commune | Leader | Lord | 4 |
 | Communes | Leader | Lord | 4 |
 | Community | Master | Follower | 0 |
@@ -48,6 +53,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Shahdom | Shah | Lord | 4 |
 | Emirate | Emir | Lord | 4 |
 | Khanate | Khan | Warlord | 3 |
+| Khaganate | Khagan | Khan | 3 |
 | Grand Khanate | Great Khan | Warlord | 3 |
 | Barony | Baron | Lord | 5 |
 | Duchy | Grand-Duke | Lord | 5 |
@@ -75,13 +81,15 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Sultanate | Sultan | Emir | 4 |
 | Sultanate | Grand Vizier | Vizier | 5 |
 | Caliphate | Caliph | Warlord | 3 |
-| Consortium | King | Lord | 5 |
+| Consortium | Chairman | Parner | 5 |
 | Shogunate | Shogun | Daimyo| 4 |
 | Imamate | Imam | Lord | 4 |
 | Theocracy | High-Priest | Priest | 3 |
 | Theocracy | God-King | Low-King | 3 |
-| Theocracy | Patriarch | Pious-Lord | 3 |
+| Theocracy | Priest-King | Priest-Lord | 3 |
+| Patriarchate | Patriarch | Lord | 3 |
 | Archbishopric | Archbishop | Bishop | 4 |
+| Prince-Bishopric | Prince-Bishop | Lord-Bishop | 4 |
 | Confederacy | Commander | Captain | 4 |
 | Viceroyalty | Viceroy | Lord | 4 |
 | Order | Grand-Master | Master | 5 |
@@ -93,9 +101,11 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Archonate | Archon | Justiciar | 6 |
 | Earldom | Earl | Lord | 5 |
 | Jarldom | High-Jarl | Thane | 3 |
-| Fiefdom | King | Lord | 4 |
+| Fiefdom | Low-King | Lord | 4 |
 | Poohbahdom| Grand Poohbah | Lord | 4 |
 | Bokonate | Granfalloon | Lord | 3 |
+| Mormaerdom | Moarmer | Toiseach | 3 |
+| Teyrnas | Brenin | Arglwydd | 3 |
 
 # Rare Kingdom Types and Lord Titles
 
