@@ -107,6 +107,9 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Mormaerdom | Moarmer | Toiseach | 3 |
 | Teyrnas | Brenin | Arglwydd | 3 |
 
+
+| Teyrnas | Brenin | Arglwydd | 3 |
+
 # Rare Kingdom Types and Lord Titles
 
 These are titles that have a 1 in 60 chance of being used when a faction is spawned, however they will only replace the kingdom name and leave the previous king and lord title as they were.
