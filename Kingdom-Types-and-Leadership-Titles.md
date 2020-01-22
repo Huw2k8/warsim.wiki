@@ -106,9 +106,38 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Bokonate | Granfalloon | Lord | 3 |
 | Mormaerdom | Moarmer | Toiseach | 3 |
 | Teyrnas | Brenin | Arglwydd | 3 |
-
-
-| Teyrnas | Brenin | Arglwydd | 3 |
+| Shire | Eolderman | Theign | 3 |
+| Shire | Shire Reeve | Reeve | 3 |
+| Shrievalty | High Sheriff | Constable | 3 |
+| Sheriffdom | Chief Sheriff | Constable | 3 |
+| County | Sheriff | Deputy | 3 |
+| Admiralty | Grand Admiral | Admiral | 4 |
+| Admiralty | Admiral | Captain | 4 |
+| See | High-Seer | Seer | 2 |
+| Parish | High Vicar | Priest | 4 |
+| Madrasa | Grand Mufti | Mufti | 4 |
+| Rectorate | Rector | Warden | 4 |
+| Principality | Principal | High-Warden | 4 |
+| Hermitage | Chief Hermit | Hermit | 3 |
+| Vizierate | Grand Vizier | Vizier | 4 |
+| Nomarchdom | Nomarch | Vizier | 3 |
+| Malikate | Malik | Shiek | 4 |
+| Khedivate | Khedive | Vali | 3 |
+| Vilayet | Vali | Bey | 3 |
+| Consulate | Consul-General | Consul | 4 |
+| Legation | Chief Legate | Legate | 4 |
+| Family | Greatfather | Father | 2 |
+| Junta | High-General | General | 3 |
+| Host | High Warlord | Warlord | 0 |
+| Host | Hetman | Otaman | 3 |
+| Hunt | Huntmarshal | High Hunter | 2 |
+| Ministry | High Minister| Minister | 5 |
+| Court | King | Courtier | 3 |
+| Blood-Court | Crimson-King | Courtier | 3 |
+| Directorate | Director| Councilor | 5 |
+| Diarchy | Diarch| Lord| 4 |
+| Retinue | King | Retainer | 3 |
+| Great-Host | Great-Warlord | Warlord | 0 |
 
 # Rare Kingdom Types and Lord Titles
 
