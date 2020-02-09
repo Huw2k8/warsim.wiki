@@ -1,4 +1,4 @@
-These are the 16 currently available taverns, and one ruined tavern in Warsim.
+These are the 18 currently available taverns, and one ruined tavern in Warsim.
 
 # Northern Taverns
 
@@ -28,3 +28,4 @@ These are the 16 currently available taverns, and one ruined tavern in Warsim.
 * [The Ox Head](https://github.com/Huw2k8/warsim/wiki/The-Ox-Head) (Smallhaven, Denland)
 * [Human's Toe Tavern](https://github.com/Huw2k8/warsim/wiki/Humans-Toe-Tavern) (Market District, Goblinwood, Wildwood)
 * [Rusty Dagger Inn](https://github.com/Huw2k8/warsim/wiki/Rusty-Dagger-Inn) (Warriors District, Goblinwood, Wildwood)
+* [The Golden Lily Pad](https://github.com/Huw2k8/warsim/wiki/Golden-Lily-Pad) (Darkmarsh)
