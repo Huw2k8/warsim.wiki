@@ -68,4 +68,8 @@ Sleeping events are things that happen to you if you get the 'fall asleep' or 'r
 * Awoken by a goblin poking you in the face
 * You awake next to a big lady troll
 * You awake with a blanket over you
+* You ran around like a naked fool
+* You climed a table and sang a song
+* You tried to fight everyone
 * You awake holding a random artifact of random value
+* You killed one of your knights
