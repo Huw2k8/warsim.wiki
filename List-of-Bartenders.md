@@ -1,4 +1,4 @@
-There are 15 taverns in Warsim and most of them have bartenders each with their own personalities and dialogues, some appear in special events and so on.
+There are 18 taverns in Warsim and most of them have bartenders each with their own personalities and dialogues, some appear in special events and so on.
 
 # Northern Taverns
 
@@ -28,3 +28,4 @@ There are 15 taverns in Warsim and most of them have bartenders each with their 
 * [Karald One-Eye](https://github.com/Huw2k8/warsim/wiki/Karald) is the bartender of [The Ox Head](https://github.com/Huw2k8/warsim/wiki/The-Ox-Head)
 * [Gboo](https://github.com/Huw2k8/warsim/wiki/Gboo) is the bartender of the [Human's Toe Tavern](https://github.com/Huw2k8/warsim/wiki/Humans-Toe-Tavern)
 * An unknown goblin is the bartender of the [Rusty Dagger Inn](https://github.com/Huw2k8/warsim/wiki/Rusty-Dagger-Inn)
+* [Maktap](https://github.com/Huw2k8/warsim/wiki/Maktap) is the bartender of the [Golden Lily Pad](https://github.com/Huw2k8/warsim/wiki/Golden-Lily-Pad)
