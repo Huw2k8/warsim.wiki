@@ -28,6 +28,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Empire | Emperor | Legate | 4 |
 | Empire | Imperator  | General | 4 |
 | Empire | Kaiser  | Lord | 4 |
+| Tempire | Temperor | Temperator | 4 |
 | Celestial Empire | Celestial Emperor | High-Prince | 6 |
 | Commune | Leader | Lord | 4 |
 | Communes | Leader | Lord | 4 |
