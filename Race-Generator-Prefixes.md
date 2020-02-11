@@ -249,7 +249,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Evil   | +6 Battlescore |   |   | Evil | Leaders always Hostile personality |
 | Free   |   |   |   |   | INACTIVE ANTI-SLAVERY CODE |
 | Free   | +5 Battlescore  |   |   |   | INACTIVE ANTI-SLAVERY CODE  |
-| Faceless   |   |   |   |   |   |
+| Faceless   |   |   |   |   | People of this race have completely blank faces |
 | Feral   | +7 Battlescore |   | Civ Lvl set to 1 |   |   |
 | Frozen   | -10 Battlescore | Half Pop |   |   | Head is frozen in ice in graphic |
 | Fake   |   |   |   |   | 50/50 chance of spawning as demon supporters |
@@ -394,7 +394,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Tribal   | +3 Battlescore |   | Civ lvl set to 2 |   |   |
 | Three-Eyed   | +25 Battlescore |   |   |   |   |
 | Ugly  | -2 Battlescore | Half Pop |  |   | Faces missing a random part |
-| Unborn   |   |   |   |   |   |
+| Unborn   |   |   |   |   | People of this race have completely blank faces |
 | Ungovernable   |   |   | -1 Civ Lvl |   | Every turn this race will get rid of its incumbent leader and replace them with a different leader who in turn will be removed the year following |
 | Undead   | -10 Battlescore |   | Civ lvl set to 1 | Evil |   |
 | Unholy   | -5 Battlescore |   |   | Evil |   |
