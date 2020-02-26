@@ -24,6 +24,8 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Land | Great-Protector | Lord | 4 |
 | Land | Marshal | Warlord | 4 |
 | Captaincy | Captain | Lieutenant | 3 |
+| Voivodship | Voivode | Knyaz | 2 |
+| Despotate | Despot | Lord | 3 |
 | Regency | Regent | Lord | 4 |
 | Empire | Emperor | Legate | 4 |
 | Empire | Imperator  | General | 4 |
