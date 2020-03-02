@@ -41,14 +41,14 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Autumn   |   |   |   |   |   |
 | Ash   |   |   |   |   |   |
 | Bog   |   |   |   |   |   |
-| Blood-   | x2 Battlescore  |   |   | Evil | Leaders always Hostile personality & Dark Red Skin |
+| Blood-   | x2 Battlescore  |   |   | Evil | Leaders always Hostile personality & Dark Red Skin, will be slightly less likely to accept peace |
 | Boulder   | +4 Battlescore |   |   |   |   |
 | Bogland |   |   |   |   |   |
-| Battle | +35 Battlescore |   |   |   |   |
+| Battle | +35 Battlescore |   |   |   | will be slightly less likely to accept peace |
 | Bone  | +5 Battlescore |   |   | Evil | White Skin |
 | Bush | Half Battlescore | Half Pop |   |   | Tiny Faces |
 | Bridge   | -2 Battlescore  |   |   |   |   |
-| Combat  | +34 Battlescore |   |   |   |   |
+| Combat  | +34 Battlescore |   |   |   | will be slightly less likely to accept peace |
 | Chasm  | +12 Battlescore |   |   |   |   |
 | Cliff | +1 Battlescore |   |   |   |   |
 | Cave | +5 Battlescore  |   |   |   |   |
@@ -60,15 +60,15 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Crater | +2 Battlescore |   |   |   |   |
 | Clockwork | +10 Battlescore |   |   |   | INACTIVE CLOCKWORK CODE |
 | Canyon |   |   |   |   |   |
-| Chaos | x2 Battlescore |   |   | Evil | Support the Demon Horde |
+| Chaos | x2 Battlescore |   |   | Evil | Support the Demon Horde, will never accept peace offers |
 | Deep   | +15 Battlescore |   |   |   |   |
 | Dust   |   |   |   |   |   |
 | Desert   | +7 Battlescore | -5 Population Level |   |   |   |
 | Dune   |   |   |   |   |   |
 | Ditch  | -4 Battlescore |   |   |   |   |
 | Day |   |   |   |   |   |
-| Dark | +4 Battlescore |   |   | Evil | Leaders always Hostile personality |
-| Death | +50 Battlescore |   |   | Evil | 50/50 chance of spawning as demon supporters |
+| Dark | +4 Battlescore |   |   | Evil | Leaders always Hostile personality, will be slightly less likely to accept peace |
+| Death | +50 Battlescore |   |   | Evil | 50/50 chance of spawning as demon supporters, Will never accept peace offers |
 | Dire | +36 Battlescore |   |   |   |   |
 | Dusk | +2 Battlescore |   |   |   |   |
 | Dawn | +5 Battlescore |   |   |   |   |
@@ -88,7 +88,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Golden   | +20 Battlescore |   |   |   | Yellow Skin |
 | Garden   | 3/ Battlescore | Half Population |   |   | Green Coloured Smaller Faces |
 | High   | +5 Battlescore |   | +1 Civ Lvl |   |   |
-| Hell   | +55 Battlescore |   | Lowest Civ Lvl | Evil | 50/50 chance of spawning as demon supporters |
+| Hell   | +55 Battlescore |   | Lowest Civ Lvl | Evil | 50/50 chance of spawning as demon supporters, Extremely unlikely to accept peace |
 | Hill   |   |   |   |   |   |
 | Hive   |   |   |   |   | Tiny Faces |
 | Hedge | -5 Battlescore |   |   |   |   |
@@ -102,7 +102,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Low   |   |   | -1 Civ Lvl |   |   |
 | Lunar   |   |   |   |   |   |
 | Lightning   | +11 Battlescore |   |   |   | Yellow Skin |
-| Light   |   |   |   | Good |   |
+| Light   |   |   |   | Good | Much more likely to accept peace if you have 35+ public opinion |
 | Lake  |   |   |   |   |   |
 | Lowland   |   |   |   |   |   |
 | Mire   |   |   |   |   |   |
@@ -163,7 +163,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Tideland   |   |   |   |   |   |
 | Tree   |   |   |   |   |   |
 | Treetop   |   |   |   |   |   |
-| Underworld   | +15 Battlescore |   |   | Evil |   |
+| Underworld   | +15 Battlescore |   |   | Evil | will be much less likely to accept peace |
 | Underground   | +2 Battlescore |   |   |   |   |
 | Underpass   |   |   |   |   |   |
 | Volcanic   | +34 Battlescore |   |   |   | Dark Red Skin |
@@ -181,7 +181,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Prefix Name     | Strength Change | Pop Change | Civ Change | Alignment | Bonus Effect |
 | --------------- |:---------------:|------------|------------|-----------|--------------|
 | Academic |   |   | +4 Civ Lvl |   | They will have a grand library location in their kingdoms locations menu |
-| Abyssal   | x3 Battlescore | /2 Pop Lvl | -3 Civ Lvl | Evil | Leaders always Hostile personality |
+| Abyssal   | x3 Battlescore | /2 Pop Lvl | -3 Civ Lvl | Evil | Leaders always Hostile personality, Extremely unlikely to accept peace |
 | Advanced   | x2 Battlescore | x2 Pop Lvl | +1 Civ Lvl |  |  |
 | Ancient   | x5 Battlescore | /4 Pop Lvl |   |   |   |
 | Ascended   | x2 Battlescore |   | Civ Lvl set to 10 (Max) | Good | Leaders always Neutral personality |
@@ -199,7 +199,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Beastly  | +10 Battlescore | -2 Pop Lvl | -2 Civ Lvl |   |   |
 | Barbaric  | +9 Battlescore |   | -2 Civ Lvl |  |   |
 | Brutish  | +6 Battlescore |   | -1 Civ Lvl |  | Has slightly bigger head |
-| Berserk   | +11 Battlescore |   | Civ Lvl set to 2 |   |   |
+| Berserk   | +11 Battlescore |   | Civ Lvl set to 2 |   | will be slightly less likely to accept peace |
 | Behemoth   | x12 Battlescore | /15 Pop Lvl |   |   |   |
 | Big-Eared   | +1 Battlescore |   |   |   |   |
 | Baby   | /2 Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
@@ -214,9 +214,9 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Chanting   | +4 Battlescore |   | +1 Civ Lvl |   | Before battle when attacked they will chant, displaying a unique screen for them |
 | Cackling   | +5 Battlescore |   |   |   | Before battle when attacked they will laugh, displayed a unique screen for them |
 | Cretinous  | -10 Battlescore |   |   | Evil |   |
-| Corrupt   | +2 Battlescore |   |   | Evil | Leaders always Hostile personality |
+| Corrupt   | +2 Battlescore |   |   | Evil | Leaders always Hostile personality, will be much less likely to accept peace |
 | Crested  |   |   |   |   |   |
-| Cowardly   | -15 Battlescore |   |   |   |   |
+| Cowardly   | -15 Battlescore |   |   |   | Will be more likely to accept peace |
 | Childlike   | Half Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
 | Cold   | +5 Battlescore |   |   |   | Blue Skin |
 | Common   |   |   |   |   |   |
@@ -226,9 +226,9 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Cursed   | Quarter Battlescore |   |   |   | Cursed to be weak, Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
 | Cursed   |   |   |   | Evil | Cursed to be evil, Date is set in the future where the civ will collapse and die completely leaving all their lands barren  |
 | Cursed   |   |   | Civ Lvl set to 1 |   | Cursed to be savage, Date is set in the future where the civ will collapse and die completely leaving all their lands barren  |
-| Cruel   |   |   |   | Evil | Leaders always Hostile personality |
+| Cruel   |   |   |   | Evil | Leaders always Hostile personality, will be slightly less likely to accept peace |
 | Celibate  | +2 Battlescore | /5 Pop Lvl |   |  |  |
-| Chaotic   | 4x Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions |
+| Chaotic   | 4x Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions, will be less likely to accept peace |
 | Confused   | -3 Battlescore |   |   |   | Every turn forget and randomise realtions with all factions |
 | Conjoined   | +5 Battlescore | Half Pop |   |   | Has Two-Heads |
 | Doomed  |   |   |   |   | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
@@ -241,12 +241,12 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Divine   | +30 Battlescore |   |   | Good |   |
 | Deatheater   | +5 Battlescore |   |   |   | Race gains +1 Battlescore per 100 kills in battle (this gets out of hand if left unchecked) |
 | Demonic   | +60 Battlescore |   |   |   | Supports the demon horde with troops each turn |
-| Eldritch  | x5 Battlescore | -5 Pop Lvl | Civ Lvl set to 1 | Evil | Four sets of eyes and three mouths and purple skin |
+| Eldritch  | x5 Battlescore | -5 Pop Lvl | Civ Lvl set to 1 | Evil | Four sets of eyes and three mouths and purple skin, Extremely unlikely to accept peace |
 | Elite   | +40 Battlescore | Half Pop |   |   | Most of their units are of the best of their troop tree |
 | Ever-Young   | Half Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
 | Eyeless   | -12 Battlescore | -10 Pop Lvl  |   |   | No eye part on their face |
 | Eastern   |   |   |   |   |   |
-| Evil   | +6 Battlescore |   |   | Evil | Leaders always Hostile personality |
+| Evil   | +6 Battlescore |   |   | Evil | Leaders always Hostile personality, will be less likely to accept peace |
 | Free   |   |   |   |   | INACTIVE ANTI-SLAVERY CODE |
 | Free   | +5 Battlescore  |   |   |   | INACTIVE ANTI-SLAVERY CODE  |
 | Faceless   |   |   |   |   | People of this race have completely blank faces |
@@ -263,20 +263,20 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Glowing   | +5 Battlescore |   |   |   |   |
 | Ghostly   | +10 Battlescore |   |   |   | White Skin |
 | Goliath   | 11x Battlescore | /15 Pop Lvl |   |   |   |
-| Gentle   | -10 Battlescore |   |   |   |   |
+| Gentle   | -10 Battlescore |   |   |   | Will be more likely to accept peace |
 | Grey   |   |   |   |   | Dark-Grey Skin  |
 | Green   |   |   |   |   | Light-Green Skin |
 | Gold   | +12 Battlescore |   |   |   | Yellow Skin |
 | Grim   | +5 Battlescore |   |   |   | Supports the demon horde with troops each turn |
 | Hairless   |   |   |   |   |   |
-| Happy   |   | +5 Pop Lvl |   | Good | Leaders always Friendly personality |
+| Happy   |   | +5 Pop Lvl |   | Good | Leaders always Friendly personality, Much more likely to accept peace if you have 35+ public opinion |
 | Horned   | +16 Battlescore |   |   |   | Pair of horns |
 | Horned   | +19 Battlescore  |   |   |   | Covered with horns |
 | Horned   | +23 Battlescore  |   |   |   | Covered with large horns |
 | Hulking   | +10 Battlescore |   |   |   | Has slightly bigger head |
 | Hermit   | -10 Battlescore |   |   |   | Half as much yearly income |
-| Harmless   | Half Battlescore |   |   |   |   |
-| Holy   | 2x Battlescore |   | +1 Civ Lvl | Good |   |
+| Harmless   | Half Battlescore |   |   |   | Will be more likely to accept peace |
+| Holy   | 2x Battlescore |   | +1 Civ Lvl | Good | Much more likely to accept peace if you have 35+ public opinion |
 | Hollow   | -10 Battlescore |   | Civ Lvl set to 2 | Evil | Leaders always Hostile personality |
 | Inbred  | Half Battlescore | Double Pop | -2 Civ Lvl |   | Faces missing a random part |
 | Invincible   | 9x Battlescore | Quarter Pop |   |   |   |
@@ -305,7 +305,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Magic   | +30 Battlescore |   | +1 Civ Lvl |   | INACTIVE MAGIC CODE |
 | Mystic   | +20 Battlescore |   | +1 Civ Lvl |   | INACTIVE MAGIC CODE |
 | Mouthless   | -8 Battlescore |   | -1 Civ Lvl |   | Mouth part of face is removed |
-| Monstrous   | 3x Battlescore | Half Pop | Civ Lvl set to 1 | Evil | Four sets of eyes and three mouths |
+| Monstrous   | 3x Battlescore | Half Pop | Civ Lvl set to 1 | Evil | Four sets of eyes and three mouths, will be much less likely to accept peace |
 | Marauding   | +8 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
 | Marauder   | +8 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
 | Mercantile   |   |   | +1 Civ Lvl |   | Leaders always Mercantile personality |
@@ -318,9 +318,9 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Northwestern   |   |   |   |   |   |
 | Northeastern   |   |   |   |   |   |
 | Northern   |   |   |   |   |   |
-| Nightmare   | 4x Battlescore | /3 Pop Lvl | Civ Lvl set to 1 | Evil | Four sets of eyes and three mouths and red skin |
+| Nightmare   | 4x Battlescore | /3 Pop Lvl | Civ Lvl set to 1 | Evil | Four sets of eyes and three mouths and red skin, Extremely unlikely to accept peace |
 | Orange   |   |   |   |   | Orange Skin |
-| Psychotic   | +21 Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions |
+| Psychotic   | +21 Battlescore |   | -1 Civ Lvl | Evil | Every turn randomise relation with all factions, will be much less likely to accept peace |
 | Purple   |   |   |   |   | Purple Skin |
 | Primal   | +10 Battlescore |   | Civ Lvl set to 1 |   |   |
 | Primordial   |   |   |   |   |   |
@@ -330,7 +330,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Pirate   | +6 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
 | Pillaging   | +5 Battlescore |   |   | Evil | Has ability to raid you like a bandit group |
 | Paragon   | +15 Battlescore | +3 Pop Lvl | +2 Civ Lvl |   | Most of their units are of the best of their troop tree |
-| Pacifist   | -10 Battlescore |   |   |   | Will never attack (will still defend) |
+| Pacifist   | -10 Battlescore |   |   |   | Will never attack (will still defend), Will always accept peace offers|
 | Pale   |   |   |   |   | White skin |
 | Quiet   | -5 Battlescore |   |   |   |   |
 | Red   |   |   |   |   | Red Skin |
@@ -396,25 +396,25 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Ugly  | -2 Battlescore | Half Pop |  |   | Faces missing a random part |
 | Unborn   |   |   |   |   | People of this race have completely blank faces |
 | Ungovernable   |   |   | -1 Civ Lvl |   | Every turn this race will get rid of its incumbent leader and replace them with a different leader who in turn will be removed the year following |
-| Undead   | -10 Battlescore |   | Civ lvl set to 1 | Evil |   |
+| Undead   | -10 Battlescore |   | Civ lvl set to 1 | Evil | Extremely unlikely to accept peace |
 | Unholy   | -5 Battlescore |   |   | Evil |   |
-| Vile   | +2 Battlescore |   | -1 Civ Lvl | Evil | Leaders always Hostile personality |
+| Vile   | +2 Battlescore |   | -1 Civ Lvl | Evil | Leaders always Hostile personality, will be slightly less likely to accept peace |
 | Violet   |   |   |   |   | Purple Skin |
 | Vicious   | +29 Battlescore |   | -1 Civ Lvl | Evil |   |
-| Warborn   | +18 Battlescore | +5 Pop Lvl |   |   |   |
+| Warborn   | +18 Battlescore | +5 Pop Lvl |   |   | will be less likely to accept peace |
 | Weeping   | -5 Battlescore |   |   |   | Before battle when attacked they will cry, displaying a unique screen for them |
 | White  |   |   |   |   | White Skin |
 | Wasting   | -5 Battlescore | -5 Pop Lvl |   |   | Date is set in the future where the civ will collapse and die completely leaving all their lands barren & 1 in 3 chance of losing a territory per turn to a special wasting event, lost territory becomes barren and claimable by the player |
 | Winged   | +15 Battlescore |   |   |   |   |
 | Wandering   | +2 Battlescore |   |   |   |   |
-| Warped   |   |   |   | Evil | Every turn randomise relation with all factions |
+| Warped   |   |   |   | Evil | Every turn randomise relation with all factions, will be much less likely to accept peace |
 | Warty   |   |   |   | Evil |   |
-| Weak   | Half Battlescore |   |   |   |   |
+| Weak   | Half Battlescore |   |   |   | Will be more likely to accept peace |
 | Wise   | +2 Battlescore | -2 Pop Lvl | +3 Civ Lvl |   |   |
-| Warrior   | +19 Battlescore |   |   |   |   |
+| Warrior   | +19 Battlescore |   |   |   | will be less likely to accept peace |
 | Wild   |   |   | Civ lvl set to 2 |   |   |
 | Western   |   |   |   |   |   |
-| Wretched   | +1 Battlescore |   | -1 Civ Lvl | Evil | Leaders always Hostile personality |
-| Wraith   | +25 Battlescore |   |   | Evil | Leaders always Hostile personality |
+| Wretched   | +1 Battlescore |   | -1 Civ Lvl | Evil | Leaders always Hostile personality, will be slightly less likely to accept peace |
+| Wraith   | +25 Battlescore |   |   | Evil | Leaders always Hostile personality, Extremely unlikely to accept peace |
 | Yellow   |   |   |   |   | Yellow Skin |
 | Youthful   | Half Battlescore |   | -1 Civ Lvl |   | Tiny Faces |
