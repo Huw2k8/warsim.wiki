@@ -247,8 +247,8 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Eyeless   | -12 Battlescore | -10 Pop Lvl  |   |   | No eye part on their face |
 | Eastern   |   |   |   |   |   |
 | Evil   | +6 Battlescore |   |   | Evil | Leaders always Hostile personality, will be less likely to accept peace |
-| Free   |   |   |   |   | INACTIVE ANTI-SLAVERY CODE |
-| Free   | +5 Battlescore  |   |   |   | INACTIVE ANTI-SLAVERY CODE  |
+| Free   |   |   |   |   | INACTIVE ANTI-SLAVERY CODE & Will only accept peace with slavers if they give up all slaves |
+| Free   | +5 Battlescore  |   |   |   | INACTIVE ANTI-SLAVERY CODE & Will only accept peace with slavers if they give up all slaves |
 | Faceless   |   |   |   |   | People of this race have completely blank faces |
 | Feral   | +7 Battlescore |   | Civ Lvl set to 1 |   |   |
 | Frozen   | -10 Battlescore | Half Pop |   |   | Head is frozen in ice in graphic |
