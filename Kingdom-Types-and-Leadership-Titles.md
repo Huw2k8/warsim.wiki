@@ -63,6 +63,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Council | High-Chancellor | Chancellor | 6 |
 | Dynasty | Emperor | Lord | 4 |
 | Dynasty | Pharaoh | Vizier | 3 |
+| Dynasty | Atabeg | Warlord | 4 |
 | Tsardom | Tsar | Boyar | 4 |
 | Dynasties | Emperor | Lord | 5 |
 | Colony | Lord | Low-Lord | 4 |
