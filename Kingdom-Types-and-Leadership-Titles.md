@@ -55,6 +55,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Hold | Jarl | Theign | 4 |
 | Shahdom | Shah | Lord | 4 |
 | Emirate | Emir | Lord | 4 |
+| Satrapy | Satrap | Warlord | 4 | 
 | Khanate | Khan | Warlord | 3 |
 | Khaganate | Khagan | Khan | 3 |
 | Grand Khanate | Great Khan | Warlord | 3 |
