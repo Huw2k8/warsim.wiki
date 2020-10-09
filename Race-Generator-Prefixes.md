@@ -234,7 +234,7 @@ And finally the last variable is the bonus effect '21' in this case. There are m
 | Doomed  |   |   |   |   | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
 | Damned   | -5 Battlescore |   |   |   | Date is set in the future where the civ will collapse and die completely leaving all their lands barren |
 | Dastardly   | +4 Battlescore |   |   |   | Has ability to raid you like a bandit group |
-| Dirty   | -2 Battlescore |   |   |   | Brown Skin |
+| Dirty   | -2 Battlescore |   |   |   | Dark Yellow Skin |
 | Deformed   | -5 Battlescore | Half Pop | -1 Civ Lvl |   | Faces missing a random part |
 | Disfigured   | -10 Battlescore |   |   |   | Faces missing a random part |
 | Dreaded   | +35 Battlescore |   | -1 Civ Lvl | Evil |   |
