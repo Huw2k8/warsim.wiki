@@ -11,7 +11,7 @@ There are numerous game modes for Warsim that can be accessed in the difficulty 
 | Solid mode      | 1 lands  | 100 | 25 | 1 | 250 gold | 250 | Throne lv1, Militia units +4 cost, Goblin units +3 cost | x4 |
 | Insane mode     | 1 lands  | 20 | 3 | 0 | 50 gold | 0 | Public opinion set to 3, Throne lv1, Militia units +5 cost, Goblin units +4 cost | x5 |
 
-Easy and Casaul mode also have a rare chance of starting and having the city of Darkdale declare you their rightful ruler.
+Easy and Casual mode also have a rare chance of starting and having the city of Darkdale declare you their rightful ruler.
 
 ***
 
