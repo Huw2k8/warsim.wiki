@@ -1,12 +1,15 @@
 There are numerous game modes for Warsim that can be accessed in the difficulty choice screen that will give the player differing game starts.
 
-**The Five Default are,**
+**The Six Default are,**
 
-* 1  - Easy Mode
-* 2  - Normal Mode
-* 3  - Hard Mode
-* 4  - Solid Mode
-* 5  - Insane Mode
+* 1  - Casual Mode (29 lands, 5000 peasants, 1000 soldiers, 25 knights, 50000 gold, Palisades lv2, Throne room lv4, Trade post lv1, Roads lv5, Bank gold 1000-10999)
+* 2  - Easy Mode (10 lands, 1500 peasants, 500 soldiers, 15 knights, 10000 gold, Palisades lv2, Throne room lv4, Trade post lv1, Roads lv4, Bank gold 800-8799)
+* 3  - Normal Mode (5 lands, 500 peasants, 200 soldiers, 5 knights, 2000 gold, Palisades lv1, Throne room lv3, Trade post lv1, Roads lv1, Bank gold 500-5499, Difficulty modified x2)
+* 4  - Hard Mode (3 lands, 300 peasants, 75 soldiers, 3 knights, 750 gold, Throne room lv2, Bank gold 250-2749, Goblin and militia cost +2 gold, Difficulty modified x3)
+* 5  - Solid Mode (1 land, 100 peasants, 25 soldiers, 1 knight, 250 gold, Throne room lv1, Bank gold 250, Militia cost +4 gold, Goblin cost +3 gold, Difficulty modified x4)
+* 6  - Insane Mode (1 land, 20 peasants, 3 soldiers, 50 gold, public opinion set to 3, Throne room lv1, Militia unit cost +5 gold, Goblin cost +4 gold, Difficulty modified x5)
+
+Easy and Casaul mode also have a rare chance of starting and having the city of Darkdale declare you their rightful ruler.
 
 ***
 
