@@ -1,8 +1,6 @@
 There are numerous game modes for Warsim that can be accessed in the difficulty choice screen that will give the player differing game starts.
 
-**The Six Default are,**
-
-# Primary Prefixes
+# The Main Difficulty Choices
 
 | Difficulty     | Lands | Peasants | Soldiers | Knights | Gold | Bank Gold | Kingdom upgrades | Difficulty Modifier |
 | --------------- |:---------------:|------------|------------|-----------|-----------|--------------|--------------|-----------|
