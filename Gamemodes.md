@@ -7,6 +7,7 @@ There are numerous game modes for Warsim that can be accessed in the difficulty 
 * 3  - Hard Mode
 * 4  - Solid Mode
 * 5  - Insane Mode
+
 ***
 
 
