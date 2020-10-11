@@ -6,10 +6,11 @@ There are numerous game modes for Warsim that can be accessed in the difficulty 
 
 | Difficulty     | Lands | Peasants | Soldiers | Knights | Gold | Bank Gold | Kingdom upgrades |
 | --------------- |:---------------:|------------|------------|-----------|-----------|--------------|--------------|
-| Casual mode     | 29 lands  | 5000 | 1000 | 25 | 50000 gold | 1000-10999 |       |
+| Casual mode     | 29 lands  | 5000 | 1000 | 25 | 50000 gold | 1000-10999 | Palisades lv2, Throne lv4, Tradepost lv1, Roads lv5      |
+| Easy mode       | 10 lands  | 1500 | 500 | 15 | 10000 gold | 800-8799 |       |
 
 
-| Easy mode          | 10 lands |      |       |       | White Skin      |
+
 | Normal mode | 5 lands |   |   |   |   |
 | Hard mode   | 3 lands  |   |   |   | Blue Skin   |
 | Solid mode   | 1 land  |   |   |   | Blue Skin   |
