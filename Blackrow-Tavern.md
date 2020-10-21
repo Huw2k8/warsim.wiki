@@ -34,7 +34,7 @@ The Blackrow Tavern can be effected by many different world events, if you own t
 
 The Brawling event will not happen if you put a chaos orb in the Blackmarket sewer walls as everyone feels more calm.
 
-You won't find the slaver in the tavern if Slaver is banned in the Blackmarket, be it banned by you or one the incumbent Blackmarket King.
+You won't find the slaver in the tavern if Slavery is banned in the Blackmarket, be it banned by you or one the incumbent Blackmarket Kings.
 
 You will not be able to initiate the Blackmarket Assassination quest here if you own the market or if the chaos orb has been placed in the sewer walls.
 
