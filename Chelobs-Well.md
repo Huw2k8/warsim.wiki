@@ -5,9 +5,9 @@ The quiz gets very meta and is therefore very very difficult, only a handful of 
 ### Chelob's Quiz
 * First question: What race am I?
 * Second question: What is the battlescore of a knight?
-* Third question: How does one explore all while never moving
-* Fourth question: What version of time was it that the Cthuul race arrived! use no fullstops/periods and skip the first 0
-* Fifth question: In the same vein as before... what version of time was out when we celebrated with gifts use no fullstops/periods and skip the first 0
+* Third question: Numerically... How does one explore the world?
+* Fourth question: Where is the great city of Shaian located?
+* Fifth question: What is the combined battlescore of the lowest tier units from the 1st, 3rd, and 5th independent kingdoms in your world.
 
 ### Trivia
 * The developer himself had to look at the code to figure out the answers as he forgot them and couldn't pass the quiz (hope that fills you with confidence)
