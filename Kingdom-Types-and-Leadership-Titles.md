@@ -5,7 +5,10 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Kingdom Name     | Leader Title | Lord Title| Civ Lvl Req |
 | --------------- |:---------------:|------------|------------|
 | Kingdom | King  | Lord | 4 |
+| Kingdom | Kindins  | Warlord | 0 |
+| Kingdom | Qore | Warlord | 4 |
 | Kingdom | Steward | Lord | 3 |
+| Kingdom | Zilath  | Warlord | 4 |
 | Kingdom | Majesty | Lord | 4 |
 | Kingdom | Archon | Lord | 6 |
 | Kingdom | King | Sir | 4 |
@@ -30,6 +33,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Empire | Emperor | Legate | 4 |
 | Empire | Imperator  | General | 4 |
 | Empire | Kaiser  | Lord | 4 |
+| Empire | Basileus | Lord | 4 |
 | Tempire | Temperor | Temperator | 4 |
 | Celestial Empire | Celestial Emperor | High-Prince | 6 |
 | Commune | Leader | Lord | 4 |
@@ -143,6 +147,8 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Diarchy | Diarch| Lord| 4 |
 | Retinue | King | Retainer | 3 |
 | Great-Host | Great-Warlord | Warlord | 0 |
+| Realm | Shophet | Hakham | 4 |
+| Hegemony | Hegemon | Lord | 4 |
 
 # Rare Kingdom Types and Lord Titles
 
