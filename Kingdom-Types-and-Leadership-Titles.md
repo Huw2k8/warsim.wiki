@@ -54,6 +54,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | State | Governor-General | Commander | 4 |
 | Principality | Prince | Lord | 4 |
 | Territory | High-Warlord | Warlord | 0 |
+| Territory | Overlord | Herzog | 4 |
 | Nation | King | Lord | 3 |
 | Chiefdom | High Chief | Chief | 0 |
 | Hold | Jarl | Theign | 4 |
