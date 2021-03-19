@@ -67,6 +67,7 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Barony | Baron | Lord | 5 |
 | Duchy | Grand-Duke | Lord | 5 |
 | Council | High-Chancellor | Chancellor | 6 |
+| Council | Archmage | High Mage | 6 |
 | Dynasty | Emperor | Lord | 4 |
 | Dynasty | Pharaoh | Vizier | 3 |
 | Dynasty | Atabeg | Warlord | 4 |
