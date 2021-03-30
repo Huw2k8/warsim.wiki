@@ -21,6 +21,10 @@ In Warsim's kingdom generator a wide array of different kingdoms of kingdoms can
 | Divine-Kingdom | God-King | Low-King | 4 |
 | Papacy | Pope | Cardinal | 4 |
 | Elderdom | Elder | Warlord | 3 |
+| Pact | Grand Master | Pact Maker | 3 |
+| Alliance | Overseer | Guardian | 4 |
+| Tyranny | Tyrant | Underling | 3 |
+| Cult | Great One | Worshipper | 3 |
 | Land | Lord | Low-Lord | 4 |
 | Land | Captain | Sub-Captain | 0 |
 | Land | Overseer | Lord | 3 |
@@ -179,6 +183,8 @@ Rare lord titles, each of these has a one in 1000 chance of being spawned so the
 | N/A | The God of War | N/A | 0 |
 | N/A | The God of Love | N/A | 0 |
 | N/A | The God of Luck | N/A | 0 |
+| N/A | The Sleeping God | N/A | 0 |
+| N/A | The Dead God | N/A | 0 |
 
 # Special override titles
 
